@@ -1,0 +1,12 @@
+# Bölümler we baplar
+
+- 1-nji bap. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- 2-nji bap. KARZ BIRLEŞMESINIŇ DÖREDILMEGI, ÜÝTGEDILIP GURALMAGY, IŞINI BES ETMEGI WE ÝATYRYLMAGY ([art-005](art-005.md))
+- 3-nji bap. KARZ BIRLEŞMESINDE AGZALYK ([art-008](art-008.md))
+- 4-nji bap. KARZ BIRLEŞMESINIŇ HYZMATLARYNYŇ GÖRNÜŞLERI WE OLARDAN PEÝDALANYJYLAR ([art-011](art-011.md))
+- 5-nji bap. KARZ BIRLEŞMESINIŇ MAÝASY ([art-014](art-014.md))
+- 6-njy bap. KARZ BIRLEŞMESINIŇ WE ONUŇ GATNAŞYJYLARYNYŇ HUKUKLARY, BORÇLARY WE JOGAPKÄRÇILIGI ([art-016](art-016.md))
+- 7-nji bap. KARZ BIRLEŞMESINI DOLANDYRMAK. ([art-019](art-019.md))
+- 8-nji bap. KARZ BIRLEŞMELERINDE HASABA ALYŞ WE HASABATLYLYK ([art-024](art-024.md))
+- 9-njy bap. AUDIT WE KARZ BIRLEŞMESINIŇ IŞINIŇ BARLAGY ([art-026](art-026.md))
+- 10-njy bap. JEMLEÝJI DÜZGÜNLER ([art-028](art-028.md))
