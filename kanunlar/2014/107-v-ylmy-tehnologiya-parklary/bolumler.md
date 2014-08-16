@@ -1,0 +1,7 @@
+# Bölümler we baplar
+
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- II BAP. YLMY-TEHNOLOGIÝA PARKLARYNYŇ DÖREDILMEGI WE IŞI ([art-003](art-003.md))
+- III BAP. YLMY-TEHNOLOGIÝA PARKLARYNY ([art-010](art-010.md))
+- IV BAP. YLMY-TEHNOLOGIÝA PARKLARYNYŇ ([art-014](art-014.md))
+- V BAP. JEMLEÝJI DÜZGÜNLER ([art-020](art-020.md))
