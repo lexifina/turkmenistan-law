@@ -1,0 +1,9 @@
+# Bölümler we baplar
+
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- II BAP. SÖWDA-SENAGAT EDARASYNYŇ ([art-005](art-005.md))
+- III BAP. SÖWDA-SENAGAT EDARASYNYŇ EÝEÇILIGI, HUKUKLARY WE BORÇLARY ([art-011](art-011.md))
+- IV BAP. SÖWDA-SENAGAT EDARASYNYŇ DÜZÜMI ([art-014](art-014.md))
+- V BAP. HALKARA TÄJIRÇILIK ARBITRAŽY ([art-016](art-016.md))
+- VI BAP. SÖWDA-SENAGAT EDARASYNYŇ ([art-018](art-018.md))
+- VII BAP. JEMLEÝJI DÜZGÜNLER ([art-019](art-019.md))
