@@ -1,0 +1,7 @@
+# Bölümler we baplar
+
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- II BAP. BOSGUN STATUSYNYŇ, GOŞMAÇA WE ([art-007](art-007.md))
+- III BAP. BOSGUN STATUSY, GOŞMAÇA WE ([art-015](art-015.md))
+- IV BAP. BOSGUNLARYŇ MESELELERI BOÝUNÇA TÜRKMENISTANYŇ DÖWLET EDARALARYNYŇ YGTYÝARLYKLARY ([art-018](art-018.md))
+- V BAP. JEMLEÝJI DÜZGÜNLER ([art-019](art-019.md))
