@@ -1,0 +1,9 @@
+# Bölümler we baplar
+
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- II BAP. MAHABATA WE MAHABAT IŞINE BOLAN ([art-005](art-005.md))
+- III BAP. MAHABATY ÝAÝRATMAGYŇ AÝRY-AÝRY USULLARYNYŇ AÝRATYNLYKLARY ([art-015](art-015.md))
+- IV BAP. HARYTLARYŇ, IŞLERIŇ WE HYZMATLARYŇ ([art-023](art-023.md))
+- V BAP. GÖWNEJAÝ BOLMADYK MAHABAT ([art-027](art-027.md))
+- VI BAP. MAHABAT ÇYGRYNDA DÖWLET ([art-032](art-032.md))
+- VII BAP. JEMLEÝJI DÜZGÜNLER ([art-038](art-038.md))
