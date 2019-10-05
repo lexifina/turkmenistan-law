@@ -1,0 +1,6 @@
+# Bölümler we baplar
+
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- II BAP. DÖWLET GULLUKÇYLARYNYŇ GULLUK ÖZÜNI ALYP BARŞYNYŇ ÝÖRELGELERI WE DÜZGÜNLERI ([art-005](art-005.md))
+- III BAP. DÖWLET GULLUKÇYLARYNYŇ GULLUK ([art-012](art-012.md))
+- IV BAP. JEMLEÝJI DÜZGÜNLER ([art-014](art-014.md))
