@@ -1,0 +1,11 @@
+# Bölümler we baplar
+
+- I bap. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- II BAP. SÖWDA IŞINIŇ DÖWLET ([art-008](art-008.md))
+- III BAP. SÖWDA IŞINIŇ GÖRNÜŞLERI WE ÝÖRITELEŞDIRILMEGI. SÖWDANYŇ AMALA AŞYRYLMAGYNYŇ GÖRNÜŞLERI ([art-016](art-016.md))
+- IV BAP. SÖWDA IŞINIŇ GURALMAGY. ([art-019](art-019.md))
+- V BAP. SÖWDA IŞINIŇ AMALA AŞYRYLMAGY ([art-026](art-026.md))
+- VII BAP. HARYTLARYŇ SATYN ALMAK- SATMAK ŞERTNAMASY ([art-036](art-036.md))
+- IX BAP. SÖWDA IŞINIŇ ÇYGRYNDAKY ZÄHMET ([art-049](art-049.md))
+- X BAP. SÖWDA IŞINIŇ ÇYGRYNDAKY GÖZEGÇILIK ([art-051](art-051.md))
+- XI BAP. JEMJEÝJI DÜZGÜNLER ([art-055](art-055.md))
