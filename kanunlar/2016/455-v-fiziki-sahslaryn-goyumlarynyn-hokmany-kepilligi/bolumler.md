@@ -1,0 +1,8 @@
+# Bölümler we baplar
+
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- II BAP. FIZIKI ŞAHSLARYŇ GOÝUMLARYNYŇ ([art-007](art-007.md))
+- III BAP. TÜRKMENISTANYŇ MERKEZI BANKYNYŇ GOÝUMLARYŇ HÖKMANY KEPILLENDIRILIŞ ([art-010](art-010.md))
+- IV BAP. BANKLARYŇ GOÝUMLARYŇ HÖKMANY ([art-012](art-012.md))
+- V BAP. KEPILLIK ÖWEZ DOLMANYŇ TÖLENILIŞ ([art-018](art-018.md))
+- VI BAP. JEMLEÝJI DÜZGÜNLER ([art-022](art-022.md))
