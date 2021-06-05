@@ -1,0 +1,10 @@
+# Bölümler we baplar
+
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- II BAP. DÖWLET WE DIN ([art-007](art-007.md))
+- III BAP. DÖWLET TARAPYNDAN DIN IŞINIŇ DÜZGÜNLEŞDIRILIŞI ([art-010](art-010.md))
+- IV BAP. DINI GURAMALARYŇ DÖREDILMEGI WE ([art-013](art-013.md))
+- V BAP. DINI GURAMALARYŇ IŞINI TOGTATMAK, ([art-019](art-019.md))
+- VI BAP. DINI GURAMALARYŇ EMLÄK ÝAGDAÝY ([art-022](art-022.md))
+- VII BAP. DINI GURAMALARYŇ DIN IŞI WE ([art-025](art-025.md))
+- VIII BAP. DINI GURAMALARDA ZÄHMET ([art-028](art-028.md))
