@@ -148,3 +148,5 @@ Konstitusiýa · 1 versions, from 2023-01-21 (latest in force: 2023-01-21) · <h
 | 142-nji madda | [art-142.md](art-142.md) | 0 |  |
 | Bölümler we baplar | [bolumler.md](bolumler.md) | 0 |  |
 | Preambula | [preambula.md](preambula.md) | 0 |  |
+
+`notes.json`: official publication and amendment notes from the Mejlis page, and provisions the page marks as repealed (rebuilt by `tools/constitution/append.py --notes`).

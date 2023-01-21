@@ -9,6 +9,14 @@ Downloads the PDFs (or reads res50-80.pdf / res69-285.pdf from PDFDIR), extracts
 OUTDIR/international/<name>/{README.md, preamble.md, paragraph-N.md, footnotes.md}. Only part A of resolution
 50/80 is taken (part B onwards concerns other subjects). Every written paragraph is checked to occur in the
 extracted source text (whitespace-normalised) and N/N match is printed. Commit with Kind: reference.
+
+    python tools/constitution/append.py --notes OUTDIR [HTMLFILE]
+
+Reads the Constitution page of the Mejlis (https://mejlis.gov.tm/single-law/107?lang=tm) and writes
+OUTDIR/konstitusiya/notes.json: the official publication note of Constitutional Law No 448-V of 14 September 2016
+that approved the revised Constitution, its entry-into-force article, the list of amending Constitutional Laws given
+on the page, and every article the page marks as repealed ("... güýjüni ýitiren diýip ykrar edilen"). Each quoted
+note is checked against the page text (N/N match). Commit with Kind: documentation.
 """
 import os, re, subprocess, sys, urllib.request
 from pathlib import Path
@@ -111,5 +119,52 @@ def main():
     print(f'{ok}/{tot} match')
 
 
+MEJLIS = 'https://mejlis.gov.tm/single-law/107?lang=tm'
+
+
+def notes(out, htmlfile=None):
+    import html, json
+    if htmlfile:
+        s = Path(htmlfile).read_text(encoding='utf-8')
+    else:
+        req = urllib.request.Request(MEJLIS, headers={'User-Agent': 'Mozilla/5.0'})
+        s = urllib.request.urlopen(req, timeout=60).read().decode('utf-8')
+    t = html.unescape(re.sub(r'<[^>]+>', '\n', s))
+    L = [x for x in (norm(y) for y in t.split('\n')) if x]
+    pub = next(x for x in L if x.startswith('(Türkmenistanyň Mejlisiniň Maglumatlary'))
+    amend = next(x for x in L if 'Konstitusion kanunlary esasynda girizilen' in x)
+    i = L.index('3-nji madda')
+    eif = L[i + 1].lstrip('. ')
+    signed = ' '.join(L[i + 4:i + 7])
+    status, ntes = [], []
+    for k, x in enumerate(L):
+        if 'güýjüni ýitiren diýip ykrar edilen' in x:
+            j = k
+            while not re.search(r'madda$', L[j]):
+                j -= 1
+            art = (L[j - 1] + ' ' + L[j]) if L[j] == 'madda' else L[j]
+            note = ' '.join(L[j + 1:k + 1])
+            m = re.search(r'(\d\d)\.(\d\d)\.(\d{4}) ý\. № ([\w-]+)', note)
+            status.append({'provision': art, 'state': 'repealed',
+                           'by': f'Türkmenistanyň Konstitusion kanuny № {m.group(4)}',
+                           'date': f'{m.group(3)}-{m.group(2)}-{m.group(1)}', 'note': note, 'source': MEJLIS})
+    ntes.append({'provision': 'Konstitusion kanun № 448-V (2016-09-14), Türkmenistanyň Konstitusiýasyny rejelenen '
+                 'görnüşde tassyklamak hakynda', 'note': pub, 'source': MEJLIS})
+    ntes.append({'provision': 'Konstitusion kanun № 448-V, 3-nji madda', 'note': eif, 'source': MEJLIS})
+    ntes.append({'provision': 'Konstitusion kanun № 448-V, signature', 'note': signed, 'source': MEJLIS})
+    ntes.append({'provision': 'Türkmenistanyň Konstitusiýasy', 'note': amend, 'source': MEJLIS})
+    page = norm(' '.join(L))
+    quoted = [n['note'] for n in ntes] + [st['note'] for st in status]
+    ok = sum(q in page for q in quoted)
+    d = Path(out) / 'konstitusiya'
+    d.mkdir(parents=True, exist_ok=True)
+    (d / 'notes.json').write_text(json.dumps({'status': status, 'notes': ntes}, ensure_ascii=False, indent=2) + '\n',
+                                  encoding='utf-8', newline='\n')
+    print(f'{len(status)} status, {len(ntes)} notes; {ok}/{len(quoted)} match')
+
+
 if __name__ == '__main__':
-    main()
+    if sys.argv[1] == '--notes':
+        notes(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
+    else:
+        main()
