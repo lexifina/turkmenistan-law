@@ -1,0 +1,8 @@
+# Bölümler we baplar
+
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- II BAP. DESSIN-AGTARYŞ IŞINI AMALA AŞYRÝAN ([art-007](art-007.md))
+- III BAP. DESSIN-AGTARYŞ ÇÄRELERINI GEÇIRMEK ([art-011](art-011.md))
+- IV BAP. DESSIN-AGTARYŞ IŞINIŇ SUBÝEKTLERINIŇ ([art-024](art-024.md))
+- V BAP. DESSIN-AGTARYŞ IŞINI MALIÝE WE ([art-026](art-026.md))
+- VI BAP. DESSIN-AGTARYŞ IŞINE GÖZEGÇILIK ([art-028](art-028.md))
