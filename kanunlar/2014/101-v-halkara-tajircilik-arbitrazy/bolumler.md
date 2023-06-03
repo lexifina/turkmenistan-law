@@ -1,0 +1,11 @@
+# Bölümler we baplar
+
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- II BAP. ARBITRAŽ YLALAŞYGY ([art-007](art-007.md))
+- III BAP. ARBITRAŽ KAZYÝETINIŇ DÜZÜMI ([art-010](art-010.md))
+- IV BAP. ARBITRAŽ KAZYÝETINIŇ YGTYÝARLYLYGY ([art-016](art-016.md))
+- V BAP. ÜPJÜNÇILIK ÇÄRELERI WE DESLAPKY ([art-017](art-017.md))
+- VI BAP. ARBITRAŽ SELJERIŞINI ALYP BARMAK ([art-028](art-028.md))
+- VII BAP. ARBITRAŽ ÇÖZGÜDINI ÇYKARMAK WE ([art-038](art-038.md))
+- VIII BAP. ARBITRAŽ ÇÖZGÜDINE ŞIKAÝAT ETMEK ([art-045](art-045.md))
+- IX BAP. ARBITRAŽ ÇÖZGÜTLERINI YKRAR ETMEK WE ÝERINE ÝETIRMEK ([art-046](art-046.md))
