@@ -1,0 +1,11 @@
+# Bölümler we baplar
+
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- II BAP. BINAGÄRLIK IŞINIŇ DÖWLET TARAPYNDAN ([art-004](art-004.md))
+- III BAP. BINAGÄRLIK IŞINIŇ OBÝEKTLERI WE ([art-009](art-009.md))
+- IV BAP. BINAGÄRLER, BINAGÄRLER ([art-011](art-011.md))
+- V BAP. BINAGÄRLIK IŞINIŇ GURALYŞY ([art-013](art-013.md))
+- VI BAP. BINAGÄRLIK IŞINE BILDIRILÝÄN ([art-023](art-023.md))
+- VII BAP. BINAGÄRLIK IŞINIŇ SUBÝEKTLERINIŇ HUKUKLARY WE BORÇLARY ([art-029](art-029.md))
+- VIII BAP. BINAGÄRLIK ESERLERINE ([art-035](art-035.md))
+- IX BAP. JEMLEÝJI DÜZGÜNLER ([art-037](art-037.md))
