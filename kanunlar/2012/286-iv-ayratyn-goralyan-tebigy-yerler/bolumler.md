@@ -1,0 +1,15 @@
+# Bölümler we baplar
+
+- I bap. Umumy düzgünler ([art-001](art-001.md))
+- II bap. Aýratyn goralýan tebigy ýerler babatda döwlet DÜZGÜNLEŞDIRIŞI we gözegçiligi ([art-014](art-014.md))
+- III bap. Döwlet tebigy goraghanalary ([art-020](art-020.md))
+- IV bap. Döwlet biosfera goraghanalary ([art-026](art-026.md))
+- V bap. Milli tebigy seýilgähler ([art-029](art-029.md))
+- VI bap. Döwlet tebigy ÇÄKLi goraghanalar ([art-034](art-034.md))
+- VII bap. Döwlet tebigy ýadygärlikleri ([art-037](art-037.md))
+- VIII bap. Sagaldyş maksatly tebigy ýerler ([art-040](art-040.md))
+- IX bap. Döwlet botanika baglary ([art-045](art-045.md))
+- X bap. Döwlet zoologiýa seýilgähleri ([art-048](art-048.md))
+- XI bap. Ekologiýa ulgamynyň elementleri ([art-052](art-052.md))
+- XII bap. Aýratyn goralýan tebigy ýerleri goramak ([art-054](art-054.md))
+- XIII bap. Jemleýji düzgünler ([art-059](art-059.md))
