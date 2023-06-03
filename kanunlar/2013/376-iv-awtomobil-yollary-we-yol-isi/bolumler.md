@@ -1,0 +1,16 @@
+# Bölümler we baplar
+
+- I BÖLÜM. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- 1-nji bap. Esasy düzgünler ([art-001](art-001.md))
+- 2-nji bap. Awtomobil ýollary we ýol işi çygrynda döwlet tarapyndan düzgünleşdirmek we dolandyrmak ([art-006](art-006.md))
+- II BÖLÜM. AWTOMOBIL ÝOLLARY ([art-010](art-010.md))
+- 1-nji bap. Umumy düzgünler ([art-010](art-010.md))
+- 2-nji bap. Awtomobil ýollarynyň ady, san belgisi we dowamlylygynyň hasaplanylyşy ([art-012](art-012.md))
+- 3-nji bap. Awtomobil ýollarynyň peýdalanylmagy ([art-015](art-015.md))
+- III BÖLÜM. ÝOL IŞI ([art-019](art-019.md))
+- 1-nji bap. Umumy düzgünler ([art-019](art-019.md))
+- 2-nji bap. Awtomobil ýollarynyň taslamalaşdyrylmagy, gurluşygy, durkunyň täzelenilmegi, abatlanylmagy we saklanylmagy ([art-022](art-022.md))
+- IV BÖLÜM. AWTOMOBIL ÝOLLARYNY ([art-029](art-029.md))
+- 1-nji bap. Awtomobil ýollaryny peýdalanyjylaryň esasy hukuklary we borçlary ([art-029](art-029.md))
+- 2-nji bap. Ýol edaralarynyň esasy hukuklary we borçlary ([art-031](art-031.md))
+- V BÖLÜM. JEMLEÝJI DÜZGÜNLER ([art-033](art-033.md))
