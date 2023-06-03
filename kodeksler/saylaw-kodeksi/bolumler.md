@@ -1,0 +1,22 @@
+# Bölümler we baplar
+
+- I bölüm. Umumy düzgünler
+- II bölüm. Raýatlaryň saýlaw hukuklarynyň kepillikleri ([art-007](art-007.md))
+- III bölüm. Saýlaw toparlary ([art-017](art-017.md))
+- I bap. Umumy düzgünler ([art-017](art-017.md))
+- II bap. Merkezi saýlaw topary ([art-021](art-021.md))
+- III bap. Welaýat, etrap, şäher, okrug, etrapdaky şäher, şäherçe, ([art-032](art-032.md))
+- IV bölüm. Saýlaw okruglary we uçastoklary ([art-038](art-038.md))
+- V bölüm. Saýlawçylaryň sanawlary ([art-041](art-041.md))
+- VI bölüm. Dalaşgärleri hödürlemek we bellige almak ([art-044](art-044.md))
+- VII bölüm. Dalaşgärleriň işiniň kepillendirilmegi ([art-051](art-051.md))
+- VIII bölüm. Sala salşygyň meseleleri ([art-053](art-053.md))
+- IX bölüm. Saýlawlaryň we sala salşyklaryň maglumat ([art-061](art-061.md))
+- X bölüm. Ses bermegiň we saýlawlaryň, sala salşygyň ([art-069](art-069.md))
+- XI bölüm. Gaýtadan ses bermek. Gaýtadan saýlawlaryň ([art-079](art-079.md))
+- XII bölüm. Ygtyýarlyklaryň ykrar edilmegi ([art-081](art-081.md))
+- XIII bölüm. Sala salşygyň jemleri boýunça çözgütler ([art-083](art-083.md))
+- XIV bölüm. Mejlisiň çykyp giden deputatynyň, welaýat, etrap, şäher halk maslahatynyň we Geňeşiň çykyp giden ([art-085](art-085.md))
+- XV bölüm. Saýlawlaryň möhletinden öň geçirilmegi. ([art-086](art-086.md))
+- XVI bölüm. Saýlawlaryň, sala salşyklaryň maliýeleşdirilmegi ([art-088](art-088.md))
+- XVII bölüm. Jemleýji düzgünler ([art-090](art-090.md))
