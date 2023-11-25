@@ -1,0 +1,9 @@
+# Bölümler we baplar
+
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- II BAP. DÖWLET SERHEDINIŇ DÜZGÜNINI ([art-009](art-009.md))
+- III BAP. HALKARA GATNAW ÝOLLARYNDA ([art-019](art-019.md))
+- IV BAP. SERHET DÜZGÜNI ([art-023](art-023.md))
+- V BAP. DÖWLET SERHEDINI GORAP SAKLAMAGA DÖWLET HÄKIMIÝET EDARALARYNYŇ ([art-027](art-027.md))
+- VI BAP. ŞU KANUNYŇ BOZULMAGY ÜÇIN ([art-033](art-033.md))
+- VII BAP. JEMLEÝJI DÜZGÜNLER ([art-034](art-034.md))
