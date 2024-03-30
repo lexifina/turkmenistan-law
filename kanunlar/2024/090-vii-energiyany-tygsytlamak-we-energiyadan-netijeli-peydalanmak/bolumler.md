@@ -1,0 +1,10 @@
+# Bölümler we baplar
+
+- I BAP. UMUMY DÜZGÜNLER
+- II BAP. ENERGIÝANY TYGŞYTLAMAK WE ([art-007](art-007.md))
+- III BAP. ENERGIÝANY TYGŞYTLAMAK WE ENERGIÝADAN ([art-011](art-011.md))
+- IV BAP. ENERGIÝANY TYGŞYTLAMAK WE ([art-018](art-018.md))
+- V BAP. ENERGETIKI BARLAG ([art-023](art-023.md))
+- VI BAP. ENERGIÝANY TYGŞYTLAMAK WE ([art-033](art-033.md))
+- VII BAP. ENERGIÝANY TYGŞYTLAMAK WE ([art-038](art-038.md))
+- VIII BAP. JEMLEÝJI DÜZGÜNLER ([art-042](art-042.md))
