@@ -1,0 +1,23 @@
+# Bölümler we baplar
+
+- I bap. Esasy düzgünler
+- II bap. Türkmenistanyň ýer gaznasy ([art-006](art-006.md))
+- III bap. Ýer gatnaşyklary babatda döwlet kadalaşdyryşy ([art-009](art-009.md))
+- IV bap. Şahsy adamlara, Türkmenistanyň we daşary ýurt döwletleriniň edara görnüşindäki taraplaryna, şeýle hem daşary ýurt döwletlerine we halkara guramalaryna ýer böleklerini bermek ([art-016](art-016.md))
+- V bap. Ýere eýeçilik ([art-022](art-022.md))
+- VI bap. Ýerden peýdalanmak ([art-031](art-031.md))
+- VII bap. Ýerleriň kärendesi ([art-044](art-044.md))
+- VIII bap. Ýer bölekleriniň eýeleriniň, ýerden peýdalanyjylaryň we ýer kärendeçileriniň hukuklaryny goramak ([art-052](art-052.md))
+- IX bap. Ýer üçin töleg we ýer üçin kärende tölegi hem-de gelip gowuşýan serişdeleri peýdalanmak ([art-055](art-055.md))
+- X bap. Oba hojalyk maksatly ýerler ([art-057](art-057.md))
+- XI bap. Tokaý gaznasynyň, suw gaznasynyň ýerleri ([art-068](art-068.md))
+- XII bap. Ilatly ýerleriň (şäherleriň, şäherçeleriň ([art-072](art-072.md))
+- XIII bap. Senagat, ulag, aragatnaşyk, energetika, ([art-084](art-084.md))
+- XIV bap. Tebigaty goraýyş, sagaldyş, dynç alyş ([art-086](art-086.md))
+- XV bap. Döwlet ýer gurluşygy ([art-090](art-090.md))
+- XVI bap. Döwlet ýer kadastry ([art-094](art-094.md))
+- XIX bap. Ýer bölekleriniň eýelerine, ýerden peýdalanyjylara we ýer kärendeçilerine ýetirilen zyýanyň, şeýle hem oba hojalyk we tokaý hojalyk önümçiliginiň ýitgileriniň öwezini dolmak ([art-111](art-111.md))
+- XX bap. Ýer jedellerini çözmek ([art-113](art-113.md))
+- XXI bap. Türkmenistanyň ýer kanunçylygynyň ([art-116](art-116.md))
+- I. Türkmenistanyň Jenaýat bitewi kanunyna aşakdaky mazmunly 181-1-nji, 181-2-nji, 317-1-nji maddalary goşmaly:
+- II. Türkmenistanyň Edara ediş hukuk tertibiniň bozulmalary hakyndaky bitewi kanuna şu mazmundaky 52-1-nji maddany goşmaly:
