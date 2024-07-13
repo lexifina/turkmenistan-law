@@ -1,0 +1,7 @@
+# Bölümler we baplar
+
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- II BAP. TÜRKMENISTANYŇ DOPINGE GARŞY GÖREŞ BARADA MILLI AGENTLIGI ([art-005](art-005.md))
+- III BAP. DOPING GÖZEGÇILIGINI GEÇIRMEK. ([art-009](art-009.md))
+- IV BAP. DOPINGE GARŞY KADALARYŇ ([art-013](art-013.md))
+- V BAP. JEMLEÝJI DÜZGÜNLER ([art-016](art-016.md))
