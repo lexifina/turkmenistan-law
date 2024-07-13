@@ -1,0 +1,11 @@
+# Bölümler we baplar
+
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- II BAP. DÖWLET YLMY-TEHNIKI SYÝASATY ([art-003](art-003.md))
+- III BAP. YLMY IŞIŇ SUBÝEKTLERI WE OLARYŇ ([art-008](art-008.md))
+- IV BAP. YLMYŇ WE TEHNIKANYŇ ÖSÜŞINI ([art-016](art-016.md))
+- V BAP. DÖWLET YLMY-TEHNIKI BILERMENLER SELJERMESI ([art-022](art-022.md))
+- VI BAP. YLMY IŞIŇ NETIJELERINE BAHA BERMEK ([art-028](art-028.md))
+- VII BAP. YLMY-TEHNIKI ÇYGRYNY ([art-032](art-032.md))
+- VIII BAP. YLYM WE TEHNIKA BABATDA ([art-038](art-038.md))
+- IX BAP. JEMLEÝJI DÜZGÜNLER ([art-041](art-041.md))
