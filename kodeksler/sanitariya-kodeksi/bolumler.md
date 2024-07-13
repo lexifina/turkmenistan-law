@@ -1,0 +1,17 @@
+# Bölümler we baplar
+
+- I BÖLÜM. UMUMY DÜZGÜNLER ([art-005](art-005.md))
+- II BÖLÜM. ILATYŇ SANITARIÝA-EPIDEMIOLOGIÝA TAÝDAN ABADANÇYLYGYNY ÜPJÜN ETMEK BABATYNDA DÖWLET TARAPYNDAN DÜZGÜNLEŞDIRMEK ([art-008](art-008.md))
+- III BÖLÜM. DÖWLET HÄKIMIÝET EDARALARYNYŇ WE ÝERLI ÖZ-ÖZÜŇI DOLANDYRYŞ EDARALARYNYŇ, ÝURIDIK WE FIZIKI ŞAHSLARYŇ ILATYŇ SANITARIÝA-EPIDEMIOLOGIÝA TAÝDAN ABADANÇYLYGYNY ÜPJÜN ETMEK BOÝUNÇA HUKUKLARY ([art-012](art-012.md))
+- I bap. Döwlet häkimiýet edaralarynyň we ýerli öz-özüňi dolandyryş edaralarynyň, ýuridik we fiziki şahslaryň ilatyň sanitariýa-epidemiologiýa taýdan abadançylygyny üpjün etmek boýunça hukuklary ([art-012](art-012.md))
+- II bap. Döwlet häkimiýet edaralarynyň we ýerli öz-özüňi dolandyryş edaralarynyň, ýuridik we fiziki şahslaryň ilatyň sanitariýa-epidemiologiýa taýdan abadançylygyny üpjün etmek boýunça borçlary ([art-017](art-017.md))
+- IV BÖLÜM. TÜRKMENISTANYŇ DÖWLET ARASSAÇYLYK WE KESELLERIŇ ÝAÝRAMAGYNA GARŞY GÖREŞMEK GULLUGY ([art-041](art-041.md))
+- V BÖLÜM. HASABA ALMAK WE STATISTIKA ([art-045](art-045.md))
+- VI BÖLÜM. ÇAKLAMAK ([art-047](art-047.md))
+- VII BÖLÜM. SANITARIÝA-GIGIÝENA TAÝDAN ([art-050](art-050.md))
+- VIII BÖLÜM. SANITARIÝA-GIGIÝENA BILERMENLER ([art-060](art-060.md))
+- IX BÖLÜM. DURMUŞ-GIGIÝENA MONITORINGI ([art-070](art-070.md))
+- X BÖLÜM. DÖWLET SANITARIÝA GÖZEGÇILIK ([art-073](art-073.md))
+- XI BÖLÜM. ILATYŇ SANITARIÝA-EPIDEMIOLOGIÝA ([art-089](art-089.md))
+- XII BÖLÜM. GIGIÝENA TERBIÝESI, BILIM, YLMY ([art-090](art-090.md))
+- XIII BÖLÜM. TÜRKMENISTANYŇ SANITARIÝA ([art-093](art-093.md))
