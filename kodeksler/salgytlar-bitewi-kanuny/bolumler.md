@@ -1,0 +1,76 @@
+# Bölümler we baplar
+
+- I bölüm. Umumy düzgünler
+- 1-nji bap. Esasy düzgünler
+- 2-nji bap. Türkmenistanda salgytlar
+- II bölüm. Salgyt hukuk gatnaşyklary we olara gatnaşyjylar
+- 1-nji bap. Salgyt hukuk gatnaşyklaryna gatnaşyjylar
+- 2-nji bap. Salgyt töleýjiler
+- 1-nji paragraf. Salgyt töleýji fiziki şahslar
+- 2-nji paragraf. Salgyt töleýji ýuridik şahslar
+- 3-nji bap. Salgyt töleýjiniň adyndan salgyt hukuk gatnaşyklaryna gatnaşýan taraplar
+- 4-nji bap. Salgyt töleýjiniň hukuklary we borçlary
+- III bölüm. Salgyt töleýjileri hasaba almak
+- IV bölüm. Salgydy hasaplamak we tölemek
+- 1-nji bap. Salgyt salmak maksady bilen hasaba almak we hasabatlylyk
+- 2-nji bap. Salgydy hasaplamak we salgyt habarnamasyny bermek
+- 1-nji paragraf. Salgydyň möçberini hasaplamak we bellemek
+- 2-nji paragraf. Salgyt habarnamasynyň görkezilmegi
+- 3-nji bap. Salgydy tölemek
+- 1-nji paragraf. Salgydy tölemek borjy we ony ýerine ýetirmek
+- 2-nji paragraf. Salgytlary, maliýe jerimelerini we puşmana töleglerini tölemegiň, hasapdan öçürmegiň möhletlerini üýtgetmek
+- V bölüm. Türkmenistanyň salgyt edaralary
+- VI bölüm. Salgyt barlaglary
+- VII bölüm. Salgyt edarasynyň çözgütlerine, onuň wezipeli adamlarynyň we gullukçylarynyň hereketlerine şikaýat etmek
+- VIII bölüm. Salgyt hukuk bozmalary üçin maliýe jerimeleri
+- II bölek
+- 2-nji Bap. Goşmaça töleg
+- 3-nji bap. Ýerasty baýlyklardan peýdalanmak üçin salgyt
+- 4-nji bap. Emläk üçin salgyt
+- 5-nji bap. Ýuridik şahsyň peýdasyndan (girdejisinden) alynýan salgyt
+- 1-nji paragraf. Türkmenistanyň dahyllylaryna salgyt salmak
+- 2-nji paragraf. Türkmenistanyň dahyllylary bolup durmaýan ýuridik şahslara salgyt salmak
+- 6-njy bap. Fiziki şahslardan alynýan girdeji salgydy
+- 7-nji bap. Ýerli ýygymlar
+- 1-nji paragraf. Mahabatlandyrma üçin ýygym
+- 2-nji paragraf. Şäherleriň, şäherçeleriň we oba ýerleriniň çäklerini abadanlaşdyrmak üçin belli bir maksada gönükdirilen ýygym
+- 3-nji paragraf. Awtoduralgalaryň eýelerinden alynýan ýygym
+- 4-nji paragraf. Awtomobilleriň ýerlenilmegi üçin ýygym
+- 5-nji paragraf. Awtoulag serişdeleriniň eýelerinden alynýan ýygym
+- I bölüm. Umumy düzgünler
+- 1-nji bap. Esasy düzgünler
+- 2-nji bap. Türkmenistanda salgytlar ([art-007](art-007.md))
+- II bölüm. Salgyt hukuk gatnaşyklary we olara gatnaşyjylar ([art-010](art-010.md))
+- 1-nji bap. Salgyt hukuk gatnaşyklaryna gatnaşyjylar ([art-010](art-010.md))
+- 2-nji bap. Salgyt töleýjiler ([art-014](art-014.md))
+- 1-nji paragraf. Salgyt töleýji fiziki şahslar ([art-014](art-014.md))
+- 2-nji paragraf. Salgyt töleýji ýuridik şahslar ([art-017](art-017.md))
+- 3-nji bap. Salgyt töleýjiniň adyndan salgyt hukuk gatnaşyklaryna gatnaşýan taraplar ([art-019](art-019.md))
+- 4-nji bap. Salgyt töleýjiniň hukuklary we borçlary ([art-022](art-022.md))
+- III bölüm. Salgyt töleýjileri hasaba almak ([art-024](art-024.md))
+- IV bölüm. Salgydy hasaplamak we tölemek ([art-029](art-029.md))
+- 1-nji bap. Salgyt salmak maksady bilen hasaba almak we hasabatlylyk ([art-029](art-029.md))
+- 2-nji bap. Salgydy hasaplamak we salgyt habarnamasyny bermek ([art-034](art-034.md))
+- 1-nji paragraf. Salgydyň möçberini hasaplamak we bellemek ([art-034](art-034.md))
+- 2-nji paragraf. Salgyt habarnamasynyň görkezilmegi ([art-041](art-041.md))
+- 3-nji bap. Salgydy tölemek ([art-043](art-043.md))
+- 1-nji paragraf. Salgydy tölemek borjy we ony ýerine ýetirmek ([art-043](art-043.md))
+- 2-nji paragraf. Salgytlary, maliýe jerimelerini we puşmana töleglerini tölemegiň, hasapdan öçürmegiň möhletlerini üýtgetmek ([art-054](art-054.md))
+- V bölüm. Türkmenistanyň salgyt edaralary ([art-071](art-071.md))
+- VI bölüm. Salgyt barlaglary ([art-080](art-080.md))
+- VII bölüm. Salgyt edarasynyň çözgütlerine, onuň wezipeli adamlarynyň we gullukçylarynyň hereketlerine şikaýat etmek ([art-085](art-085.md))
+- VIII bölüm. Salgyt hukuk bozmalary üçin maliýe jerimeleri ([art-088](art-088.md))
+- II bölek ([art-095](art-095.md))
+- 2-nji Bap. Goşmaça töleg ([art-114](art-114.md))
+- 3-nji bap. Ýerasty baýlyklardan peýdalanmak üçin salgyt ([art-129](art-129.md))
+- 4-nji bap. Emläk üçin salgyt ([art-138](art-138.md))
+- 5-nji bap. Ýuridik şahsyň peýdasyndan ([art-147](art-147.md))
+- 1-nji paragraf. Türkmenistanyň dahyllylaryna salgyt salmak ([art-149](art-149.md))
+- 2-nji paragraf. Türkmenistanyň dahyllylary bolup durmaýan ýuridik şahslara salgyt salmak ([art-179](art-179.md))
+- 6-njy bap. Fiziki şahslardan alynýan girdeji salgydy ([art-182](art-182.md))
+- 7-nji bap. Ýerli ýygymlar ([art-201](art-201.md))
+- 1-nji paragraf. Mahabatlandyrma üçin ýygym ([art-201](art-201.md))
+- 2-nji paragraf. Şäherleriň, şäherçeleriň we oba ýerleriniň çäklerini abadanlaşdyrmak üçin belli bir maksada gönükdirilen ýygym ([art-207](art-207.md))
+- 3-nji paragraf. Awtoduralgalaryň eýelerinden alynýan ýygym ([art-210](art-210.md))
+- 4-nji paragraf. Awtomobilleriň ýerlenilmegi üçin ýygym ([art-216](art-216.md))
+- 5-nji paragraf. Awtoulag serişdeleriniň eýelerinden alynýan ([art-220](art-220.md))
