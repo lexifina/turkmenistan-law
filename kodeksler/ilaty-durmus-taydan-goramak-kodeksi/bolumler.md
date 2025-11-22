@@ -1,0 +1,66 @@
+# Bölümler we baplar
+
+- I bölüm. UMUMY DÜZGüNLER
+- II BÖLÜM. DÖWLET PENSIÝA ÜPJÜNÇILIGI
+- 1-nji bap. umumy düzgünler
+- 2-nji bap. TÜRKMENISTANYŇ PENSIÝA ULGAMYNYŇ DOLANDYRYLMAGY
+- 3-nji bap. Pensiýa maýasy
+- 4-nji bap. PENSIÝALARYŇ GÖRNÜŞLERI. PENSIÝA BOLAN HUKUK
+- 5-nji bap. Iş döwri, gulluk döwri we olaryŇ hasaplaNYLMAGY
+- 6-njy bap. Pensiýa belleNILmeGI üçin ýüz tutmak. PensiýanyŇ
+- 7-nji bap. PENSIÝALARYŇ, PENSIÝA TOPLAMALARYNYŇ WE BIRWAGTLAÝYN PUL SYLAGLARYNYŇ TÖLENILMEGI
+- 8-nji bap. Pensiýadan tutup galmak. jedelleriŇ çözÜLIŞI
+- III bölüm. DÖwlet kÖmek pulLARy. DÖWLET GOLDAWY
+- 9-njy bap. Döwlet kömek pulLARYNYŇ görnüşleri
+- 10-njy bap. Döwlet kömek pulUna hukuk
+- 11-nji bap. Döwlet kömek pulunyň bellenilmegi üçin ýüz tutULMAGY. Döwlet kömek pulunyŇ belleNILmeGI
+- 12-nji bap. Döwlet kömek pulunyň möçberiniŇ hasaplaNYLmaGY
+- 13-nji bap. Döwlet kömek pulLARYnyŇ töleNILmeGI
+- 14-nji bap. Döwlet kömek pulundan tutup galmak. Jedelleri çözmek
+- IV bölüm. Durmuş hyzmatlary
+- 15-nji bap. Umumy düzgünler
+- 16-njy bap. Durmuş hyzmatlaryny peýdalanmaga bolan hukuk
+- V bölüm. WETERANLARYŇ HUKUK ÝAGDAÝY
+- 17-nji bap. Weteranlaryň hukuk ýagdaýy
+- VI BÖLÜM. WETERANLARYŇ, MAÝYPLYGY BOLAN ADAMLARYŇ we ata-enesiniň howandarlygyndan galan çagalaryň DURMUŞ TAÝDAN GORALMAGY
+- 18-nji bap. WETERANLARYŇ we ata-enesiniň howandarlygyndan galan çagalaryň DURMUŞ TAÝDAN GORALMAGY
+- 19-njy bap. Weteranlary durmuş taýdan goramak boýunça çäreleri maliýeleşdirmegiň çeşmeleri. weteranlaryň jemgyýetçilik birleşikleri
+- 20-nji bap. MaýypLYGY BOLAN ADAMlaryň durmuş TAÝDAN goralmagy
+- 21-nji bap. MaýypLYGY BOLAN ADAMlaryň jemgyýetçilik birleşikleri
+- 22-nji bap. MaýypLYGY BOLAN ADAMlaryň saglygynyŇ dikelDILMEGI
+- 23-nji bap. MaýypLYGY BOLAN ADAMlaryŇ işe ýerleşdirILmeGI, OLARA bilim berILmeGI we hünär taýýarlYGY
+- 24-nji bap. Durmuş amatlyklarynyň maýypLYGY BOLAN ADAMlar üçin elýeterliligi
+- 25-nji bap. MaýypLYGY BOLAN ADAMlara durmuş kömegi
+- VII BÖLÜM. HASABA ALYŞ WE HASABATLYLYK. DURMUŞ TÖLEGLERINIŇ ÇYKDAJYLARYNY maliýeleşdirmek. ILATY DURMUŞ TAÝDAN GORAMAK BABATDA KANUNÇYLYGYŇ BOZULANDYGY ÜÇIN JOGAPKÄRÇILIK
+- I bölüm. UMUMY DÜZGüNLER
+- II BÖLÜM. DÖWLET PENSIÝA ÜPJÜNÇILIGI ([art-009](art-009.md))
+- 1-nji bap. umumy düzgünler ([art-009](art-009.md))
+- 2-nji bap. TÜRKMENISTANYŇ PENSIÝA ([art-012](art-012.md))
+- 3-nji bap. Pensiýa maýasy ([art-014](art-014.md))
+- 4-nji bap. PENSIÝALARYŇ GÖRNÜŞLERI. ([art-021](art-021.md))
+- 5-nji bap. Iş döwri, gulluk döwri we olaryŇ ([art-029](art-029.md))
+- 6-njy bap. Pensiýa belleNILmeGI üçin ([art-033](art-033.md))
+- 7-nji bap. PENSIÝALARYŇ, PENSIÝA ([art-043](art-043.md))
+- 8-nji bap. Pensiýadan tutup galmak. ([art-052](art-052.md))
+- III bölüm. DÖwlet kÖmek pulLARy. ([art-055](art-055.md))
+- 9-njy bap. Döwlet kömek pulLARYNYŇ ([art-055](art-055.md))
+- 10-njy bap. Döwlet kömek pulUna hukuk ([art-058](art-058.md))
+- 11-nji bap. Döwlet kömek pulunyň ([art-067](art-067.md))
+- 12-nji bap. Döwlet kömek pulunyň möçberiniŇ ([art-073](art-073.md))
+- 13-nji bap. Döwlet kömek pulLARYnyŇ ([art-081](art-081.md))
+- 14-nji bap. Döwlet kömek pulundan tutup ([art-093](art-093.md))
+- IV bölüm. Durmuş hyzmatlary ([art-096](art-096.md))
+- 15-nji bap. Umumy düzgünler ([art-096](art-096.md))
+- 16-njy bap. Durmuş hyzmatlaryny peýdalanmaga bolan hukuk ([art-103](art-103.md))
+- V bölüm. WETERANLARYŇ HUKUK ÝAGDAÝY ([art-106](art-106.md))
+- 17-nji bap. Weteranlaryň hukuk ýagdaýy ([art-106](art-106.md))
+- VI BÖLÜM. WETERANLARYŇ, MAÝYPLYGY ([art-114](art-114.md))
+- 18-nji bap. WETERANLARYŇ we ata-enesiniň ([art-114](art-114.md))
+- 19-njy bap. Weteranlary durmuş taýdan ([art-122](art-122.md))
+- 20-nji bap. MaýypLYGY BOLAN ADAMlaryň durmuş TAÝDAN goralmagy ([art-124](art-124.md))
+- 21-nji bap. MaýypLYGY BOLAN ADAMlaryň jemgyýetçilik birleşikleri ([art-127](art-127.md))
+- 22-nji bap. MaýypLYGY BOLAN ADAMlaryň saglygynyŇ dikelDILMEGI ([art-129](art-129.md))
+- 23-nji bap. MaýypLYGY BOLAN ADAMlaryŇ işe ýerleşdirILmeGI, OLARA bilim berILmeGI ([art-131](art-131.md))
+- 24-nji bap. Durmuş amatlyklarynyň ([art-140](art-140.md))
+- 25-nji bap. MaýypLYGY BOLAN ADAMlara durmuş kömegi ([art-147](art-147.md))
+- VII BÖLÜM. HASABA ALYŞ WE HASABATLYLYK. ([art-153](art-153.md))
