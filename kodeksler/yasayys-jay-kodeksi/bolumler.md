@@ -1,0 +1,48 @@
+# Bölümler we baplar
+
+- I BÖLÜM. UMUMY DÜZGÜNLER
+- 1-nji bap. Esasy düzgünler
+- 2-nji bap. Ýaşaýyş jaý gatnaşyklarynyň obýektleri. Ýaşaýyş jaý gaznasy
+- II BÖLÜM. HUSUSY ÝAŞAÝYŞ JAÝ GAZNASY
+- 3-nji bap. Ýaşaýyş jaýyna hususy eýeçilik hukugyny edinmek
+- 4-nji bap. Hususy ýaşaýyş jaýlaryndan peýdalanmak
+- 5-nji bap. Hususy ýaşaýyş jaýy gaznasyna degişli ýaşaýyş jaýlaryny kireýine bermek
+- 6-njy bap. Ýaşaýyş jaý şereketleri
+- 7-nji bap. Köp öýli ýaşaýyş jaýynyň gozgalmaýan we beýleki emlägine umumy eýeçilik hukugy. Ýaşaýyş jaý eýeleriniň şereketi
+- 8-nji bap. Ýaşaýyş jaýyna eýeçilik hukugynyň bes edilmegi
+- III BÖLÜM. DÖWLET ÝAŞAÝYŞ JAÝ GAZNASY
+- 9-njy bap. Döwlet ýaşaýyş jaý gaznasyna degişli ýaşaýyş jaýyny bermek
+- 10-njy bap. Döwlet ýaşaýyş jaý gaznasyna degişli ýaşaýyş jaýyny kireýine almak-bermek şertnamasy. Kireýine alyjynyň we kömekçi kireýine alyjylaryň hukuklary we borçlary
+- 11-nji bap. Döwlet ýaşaýyş jaý gaznasyna degişli ýaşaýyş jaýynyň we jemagat hyzmatlarynyň tölegi
+- 12-nji bap. Döwlet ýaşaýyş jaý gaznasyna degişli ýaşaýyş jaýyndan peýdalanmagyň aýratynlyklary
+- 13-nji bap. Döwlet ýaşaýyş jaý gaznasyna degişli ýaşaýyş jaýyndan peýdalanmak hukugynyň bes edilmegi we ondan çykarylmagy
+- IV BÖLÜM. ÝAŞAÝYŞ JAÝ GAZNASYNY DOLANDYRMAK, ONUŇ SAKLANYLMAGYNY ÜPJÜN ETMEK, ULANMAK WE ABATLAMAK
+- 14-nji bap. Ýaşaýyş jaý gaznasyny dolandyrmak we onuň saklanylmagyny üpjün etmek
+- 15-nji bap. Ýaşaýyş jaý gaznasyny ulanmak we onda abatlaýyş işlerini geçirmek
+- V BÖLÜM. ÝAŞAÝYŞ JAÝ KANUNÇYLYGYNYŇ BOZULMAGY ÜÇIN JOGAPKÄRÇILIK
+- 16-njy bap. Ýaşaýyş jaý gaznasynyň göwnejaý peýdalanylmazlygy üçin jogapkärçilik we ýaşaýyş jaý gaznasyna ýetirilen zyýanyň öwezini dolmak
+- VI BÖLÜM. GEÇIŞ DÜZGÜNLERI
+- 17-nji bap. Döwlet ýaşaýyş jaý gaznasyna degişli ýaşaýyş jaýlaryny bermegiň nobatlylygyny saklamak
+- I BÖLÜM. UMUMY DÜZGÜNLER
+- 1-nji bap. Esasy düzgünler
+- 2-nji bap. Ýaşaýyş jaý gatnaşyklarynyň obýektleri. ([art-011](art-011.md))
+- II BÖLÜM. HUSUSY ÝAŞAÝYŞ JAÝ GAZNASY ([art-023](art-023.md))
+- 3-nji bap. Ýaşaýyş jaýyna hususy eýeçilik ([art-023](art-023.md))
+- 4-nji bap. Hususy ýaşaýyş jaýlaryndan ([art-032](art-032.md))
+- 5-nji bap. Hususy ýaşaýyş jaýy gaznasyna degişli ([art-038](art-038.md))
+- 6-njy bap. Ýaşaýyş jaý şereketleri ([art-043](art-043.md))
+- 7-nji bap. Köp öýli ýaşaýyş jaýynyň gozgalmaýan we ([art-054](art-054.md))
+- 8-nji bap. Ýaşaýyş jaýyna eýeçilik ([art-058](art-058.md))
+- III BÖLÜM. DÖWLET ÝAŞAÝYŞ JAÝ GAZNASY ([art-061](art-061.md))
+- 9-njy bap. Döwlet ýaşaýyş jaý gaznasyna degişli ([art-061](art-061.md))
+- 10-njy bap. Döwlet ýaşaýyş jaý gaznasyna degişli ýaşaýyş ([art-074](art-074.md))
+- 11-nji bap. Döwlet ýaşaýyş jaý gaznasyna degişli ýaşaýyş ([art-097](art-097.md))
+- 12-nji bap. Döwlet ýaşaýyş jaý gaznasyna degişli ýaşaýyş ([art-102](art-102.md))
+- 13-nji bap. Döwlet ýaşaýyş jaý gaznasyna ([art-107](art-107.md))
+- IV BÖLÜM. ÝAŞAÝYŞ JAÝ GAZNASYNY DOLANDYRMAK, ([art-116](art-116.md))
+- 14-nji bap. Ýaşaýyş jaý gaznasyny dolandyrmak ([art-116](art-116.md))
+- 15-nji bap. Ýaşaýyş jaý gaznasyny ulanmak ([art-119](art-119.md))
+- V BÖLÜM. ÝAŞAÝYŞ JAÝ KANUNÇYLYGYNYŇ ([art-124](art-124.md))
+- 16-njy bap. Ýaşaýyş jaý gaznasynyň göwnejaý ([art-124](art-124.md))
+- VI BÖLÜM. GEÇIŞ DÜZGÜNLERI ([art-126](art-126.md))
+- 17-nji bap. Döwlet ýaşaýyş jaý gaznasyna degişli ýaşaýyş ([art-126](art-126.md))
