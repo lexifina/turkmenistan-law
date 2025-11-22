@@ -1,0 +1,7 @@
+# Bölümler we baplar
+
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- II BAP. MEÝLETINÇILIK IŞINIŇ ESASY GÖRNÜŞLERI. MEÝLETINÇILIK IŞINI AMALA AŞYRMAGYŇ ([art-006](art-006.md))
+- III BAP. MEÝLETINÇINIŇ, MEÝLETINÇILIK ([art-013](art-013.md))
+- IV BAP. MEÝLETINÇILIGIŇ DÖWLET TARAPYNDAN DÜZGÜNLEŞDIRILIŞI ([art-017](art-017.md))
+- V BAP. JEMLEÝJI DÜZGÜNLER ([art-023](art-023.md))
