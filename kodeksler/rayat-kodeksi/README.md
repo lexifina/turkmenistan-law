@@ -1,1350 +1,1354 @@
 # Türkmenistanyň Raýat kodeksi
 
-RK · 1 versions, from 2026-01-01 (latest in force: 2026-01-01) · <https://mejlis.gov.tm/single-code/6?lang=tm>
+Türkmenistanyň Mejlisi: https://mejlis.gov.tm/single-code/6?lang=tm
 
-| Provision | File | Changes | Last changed |
-| --- | --- | ---: | --- |
-| 1-nji madda | [art-001.md](art-001.md) | 0 |  |
-| 2-nji madda | [art-002.md](art-002.md) | 0 |  |
-| 3-nji madda | [art-003.md](art-003.md) | 0 |  |
-| 4-nji madda | [art-004.md](art-004.md) | 0 |  |
-| 5-nji madda | [art-005.md](art-005.md) | 0 |  |
-| 6-nji madda | [art-006.md](art-006.md) | 0 |  |
-| 7-nji madda | [art-007.md](art-007.md) | 0 |  |
-| 8-nji madda | [art-008.md](art-008.md) | 0 |  |
-| 9-nji madda | [art-009.md](art-009.md) | 0 |  |
-| 10-nji madda | [art-010.md](art-010.md) | 0 |  |
-| 11-nji madda | [art-011.md](art-011.md) | 0 |  |
-| 12-nji madda | [art-012.md](art-012.md) | 0 |  |
-| 13-nji madda | [art-013.md](art-013.md) | 0 |  |
-| 14-nji madda | [art-014.md](art-014.md) | 0 |  |
-| 15-nji madda | [art-015.md](art-015.md) | 0 |  |
-| 16-nji madda | [art-016.md](art-016.md) | 0 |  |
-| 17-nji madda | [art-017.md](art-017.md) | 0 |  |
-| 18-nji madda | [art-018.md](art-018.md) | 0 |  |
-| 19-nji madda | [art-019.md](art-019.md) | 0 |  |
-| 20-nji madda | [art-020.md](art-020.md) | 0 |  |
-| 21-nji madda | [art-021.md](art-021.md) | 0 |  |
-| 22-nji madda | [art-022.md](art-022.md) | 0 |  |
-| 23-nji madda | [art-023.md](art-023.md) | 0 |  |
-| 24-nji madda | [art-024.md](art-024.md) | 0 |  |
-| 25-nji madda | [art-025.md](art-025.md) | 0 |  |
-| 26-nji madda | [art-026.md](art-026.md) | 0 |  |
-| 27-nji madda | [art-027.md](art-027.md) | 0 |  |
-| 28-nji madda | [art-028.md](art-028.md) | 0 |  |
-| 29-nji madda | [art-029.md](art-029.md) | 0 |  |
-| 30-nji madda | [art-030.md](art-030.md) | 0 |  |
-| 31-nji madda | [art-031.md](art-031.md) | 0 |  |
-| 32-nji madda | [art-032.md](art-032.md) | 0 |  |
-| 33-nji madda | [art-033.md](art-033.md) | 0 |  |
-| 34-nji madda | [art-034.md](art-034.md) | 0 |  |
-| 35-nji madda | [art-035.md](art-035.md) | 0 |  |
-| 36-nji madda | [art-036.md](art-036.md) | 0 |  |
-| 37-nji madda | [art-037.md](art-037.md) | 0 |  |
-| 38-nji madda | [art-038.md](art-038.md) | 0 |  |
-| 39-nji madda | [art-039.md](art-039.md) | 0 |  |
-| 40-nji madda | [art-040.md](art-040.md) | 0 |  |
-| 41-nji madda | [art-041.md](art-041.md) | 0 |  |
-| 42-nji madda | [art-042.md](art-042.md) | 0 |  |
-| 43-nji madda | [art-043.md](art-043.md) | 0 |  |
-| 44-nji madda | [art-044.md](art-044.md) | 0 |  |
-| 45-nji madda | [art-045.md](art-045.md) | 0 |  |
-| 46-nji madda | [art-046.md](art-046.md) | 0 |  |
-| 47-nji madda | [art-047.md](art-047.md) | 0 |  |
-| 48-nji madda | [art-048.md](art-048.md) | 0 |  |
-| 49-nji madda | [art-049.md](art-049.md) | 0 |  |
-| 50-nji madda | [art-050.md](art-050.md) | 0 |  |
-| 51-nji madda | [art-051.md](art-051.md) | 0 |  |
-| 52-nji madda | [art-052.md](art-052.md) | 0 |  |
-| 53-nji madda | [art-053.md](art-053.md) | 0 |  |
-| 54-nji madda | [art-054.md](art-054.md) | 0 |  |
-| 55-nji madda | [art-055.md](art-055.md) | 0 |  |
-| 56-nji madda | [art-056.md](art-056.md) | 0 |  |
-| 57-nji madda | [art-057.md](art-057.md) | 0 |  |
-| 58-nji madda | [art-058.md](art-058.md) | 0 |  |
-| 59-nji madda | [art-059.md](art-059.md) | 0 |  |
-| 60-nji madda | [art-060.md](art-060.md) | 0 |  |
-| 61-nji madda | [art-061.md](art-061.md) | 0 |  |
-| 62-nji madda | [art-062.md](art-062.md) | 0 |  |
-| 63-nji madda | [art-063.md](art-063.md) | 0 |  |
-| 64-nji madda | [art-064.md](art-064.md) | 0 |  |
-| 65-nji madda | [art-065.md](art-065.md) | 0 |  |
-| 66-nji madda | [art-066.md](art-066.md) | 0 |  |
-| 67-nji madda | [art-067.md](art-067.md) | 0 |  |
-| 68-nji madda | [art-068.md](art-068.md) | 0 |  |
-| 69-nji madda | [art-069.md](art-069.md) | 0 |  |
-| 70-nji madda | [art-070.md](art-070.md) | 0 |  |
-| 71-nji madda | [art-071.md](art-071.md) | 0 |  |
-| 72-nji madda | [art-072.md](art-072.md) | 0 |  |
-| 73-nji madda | [art-073.md](art-073.md) | 0 |  |
-| 74-nji madda | [art-074.md](art-074.md) | 0 |  |
-| 75-nji madda | [art-075.md](art-075.md) | 0 |  |
-| 76-nji madda | [art-076.md](art-076.md) | 0 |  |
-| 77-nji madda | [art-077.md](art-077.md) | 0 |  |
-| 78-nji madda | [art-078.md](art-078.md) | 0 |  |
-| 79-nji madda | [art-079.md](art-079.md) | 0 |  |
-| 80-nji madda | [art-080.md](art-080.md) | 0 |  |
-| 81-nji madda | [art-081.md](art-081.md) | 0 |  |
-| 82-nji madda | [art-082.md](art-082.md) | 0 |  |
-| 83-nji madda | [art-083.md](art-083.md) | 0 |  |
-| 84-nji madda | [art-084.md](art-084.md) | 0 |  |
-| 85-nji madda | [art-085.md](art-085.md) | 0 |  |
-| 86-nji madda | [art-086.md](art-086.md) | 0 |  |
-| 87-nji madda | [art-087.md](art-087.md) | 0 |  |
-| 88-nji madda | [art-088.md](art-088.md) | 0 |  |
-| 89-nji madda | [art-089.md](art-089.md) | 0 |  |
-| 90-nji madda | [art-090.md](art-090.md) | 0 |  |
-| 91-nji madda | [art-091.md](art-091.md) | 0 |  |
-| 92-nji madda | [art-092.md](art-092.md) | 0 |  |
-| 93-nji madda | [art-093.md](art-093.md) | 0 |  |
-| 94-nji madda | [art-094.md](art-094.md) | 0 |  |
-| 95-nji madda | [art-095.md](art-095.md) | 0 |  |
-| 96-nji madda | [art-096.md](art-096.md) | 0 |  |
-| 97-nji madda | [art-097.md](art-097.md) | 0 |  |
-| 98-nji madda | [art-098.md](art-098.md) | 0 |  |
-| 99-nji madda | [art-099.md](art-099.md) | 0 |  |
-| 100-nji madda | [art-100.md](art-100.md) | 0 |  |
-| 1000-nji madda | [art-1000.md](art-1000.md) | 0 |  |
-| 1001-nji madda | [art-1001.md](art-1001.md) | 0 |  |
-| 1002-nji madda | [art-1002.md](art-1002.md) | 0 |  |
-| 1003-nji madda | [art-1003.md](art-1003.md) | 0 |  |
-| 1004-nji madda | [art-1004.md](art-1004.md) | 0 |  |
-| 1005-nji madda | [art-1005.md](art-1005.md) | 0 |  |
-| 1006-nji madda | [art-1006.md](art-1006.md) | 0 |  |
-| 1007-nji madda | [art-1007.md](art-1007.md) | 0 |  |
-| 1008-nji madda | [art-1008.md](art-1008.md) | 0 |  |
-| 1009-nji madda | [art-1009.md](art-1009.md) | 0 |  |
-| 101-nji madda | [art-101.md](art-101.md) | 0 |  |
-| 1010-nji madda | [art-1010.md](art-1010.md) | 0 |  |
-| 1011-nji madda | [art-1011.md](art-1011.md) | 0 |  |
-| 1012-nji madda | [art-1012.md](art-1012.md) | 0 |  |
-| 1013-nji madda | [art-1013.md](art-1013.md) | 0 |  |
-| 1014-nji madda | [art-1014.md](art-1014.md) | 0 |  |
-| 1015-nji madda | [art-1015.md](art-1015.md) | 0 |  |
-| 1016-nji madda | [art-1016.md](art-1016.md) | 0 |  |
-| 1017-nji madda | [art-1017.md](art-1017.md) | 0 |  |
-| 1018-nji madda | [art-1018.md](art-1018.md) | 0 |  |
-| 1019-nji madda | [art-1019.md](art-1019.md) | 0 |  |
-| 102-nji madda | [art-102.md](art-102.md) | 0 |  |
-| 1020-nji madda | [art-1020.md](art-1020.md) | 0 |  |
-| 1021-nji madda | [art-1021.md](art-1021.md) | 0 |  |
-| 1022-nji madda | [art-1022.md](art-1022.md) | 0 |  |
-| 1023-nji madda | [art-1023.md](art-1023.md) | 0 |  |
-| 1024-nji madda | [art-1024.md](art-1024.md) | 0 |  |
-| 1025-nji madda | [art-1025.md](art-1025.md) | 0 |  |
-| 1026-nji madda | [art-1026.md](art-1026.md) | 0 |  |
-| 1027-nji madda | [art-1027.md](art-1027.md) | 0 |  |
-| 1028-nji madda | [art-1028.md](art-1028.md) | 0 |  |
-| 1029-nji madda | [art-1029.md](art-1029.md) | 0 |  |
-| 103-nji madda | [art-103.md](art-103.md) | 0 |  |
-| 1030-nji madda | [art-1030.md](art-1030.md) | 0 |  |
-| 1031-nji madda | [art-1031.md](art-1031.md) | 0 |  |
-| 1032-nji madda | [art-1032.md](art-1032.md) | 0 |  |
-| 1033-nji madda | [art-1033.md](art-1033.md) | 0 |  |
-| 1034-nji madda | [art-1034.md](art-1034.md) | 0 |  |
-| 1035-nji madda | [art-1035.md](art-1035.md) | 0 |  |
-| 1036-nji madda | [art-1036.md](art-1036.md) | 0 |  |
-| 1037-nji madda | [art-1037.md](art-1037.md) | 0 |  |
-| 1038-nji madda | [art-1038.md](art-1038.md) | 0 |  |
-| 1039-nji madda | [art-1039.md](art-1039.md) | 0 |  |
-| 104-nji madda | [art-104.md](art-104.md) | 0 |  |
-| 1040-nji madda | [art-1040.md](art-1040.md) | 0 |  |
-| 1041-nji madda | [art-1041.md](art-1041.md) | 0 |  |
-| 1042-nji madda | [art-1042.md](art-1042.md) | 0 |  |
-| 1043-nji madda | [art-1043.md](art-1043.md) | 0 |  |
-| 1044-nji madda | [art-1044.md](art-1044.md) | 0 |  |
-| 1045-nji madda | [art-1045.md](art-1045.md) | 0 |  |
-| 1046-nji madda | [art-1046.md](art-1046.md) | 0 |  |
-| 1047-nji madda | [art-1047.md](art-1047.md) | 0 |  |
-| 1048-nji madda | [art-1048.md](art-1048.md) | 0 |  |
-| 1049-nji madda | [art-1049.md](art-1049.md) | 0 |  |
-| 105-nji madda | [art-105.md](art-105.md) | 0 |  |
-| 1050-nji madda | [art-1050.md](art-1050.md) | 0 |  |
-| 1051-nji madda | [art-1051.md](art-1051.md) | 0 |  |
-| 1052-nji madda | [art-1052.md](art-1052.md) | 0 |  |
-| 1053-nji madda | [art-1053.md](art-1053.md) | 0 |  |
-| 1054-nji madda | [art-1054.md](art-1054.md) | 0 |  |
-| 1055-nji madda | [art-1055.md](art-1055.md) | 0 |  |
-| 1056-nji madda | [art-1056.md](art-1056.md) | 0 |  |
-| 1057-nji madda | [art-1057.md](art-1057.md) | 0 |  |
-| 1058-nji madda | [art-1058.md](art-1058.md) | 0 |  |
-| 1059-nji madda | [art-1059.md](art-1059.md) | 0 |  |
-| 106-nji madda | [art-106.md](art-106.md) | 0 |  |
-| 1060-nji madda | [art-1060.md](art-1060.md) | 0 |  |
-| 1061-nji madda | [art-1061.md](art-1061.md) | 0 |  |
-| 1062-nji madda | [art-1062.md](art-1062.md) | 0 |  |
-| 1063-nji madda | [art-1063.md](art-1063.md) | 0 |  |
-| 1064-nji madda | [art-1064.md](art-1064.md) | 0 |  |
-| 1065-nji madda | [art-1065.md](art-1065.md) | 0 |  |
-| 1066-nji madda | [art-1066.md](art-1066.md) | 0 |  |
-| 1067-nji madda | [art-1067.md](art-1067.md) | 0 |  |
-| 1068-nji madda | [art-1068.md](art-1068.md) | 0 |  |
-| 1069-nji madda | [art-1069.md](art-1069.md) | 0 |  |
-| 107-nji madda | [art-107.md](art-107.md) | 0 |  |
-| 1070-nji madda | [art-1070.md](art-1070.md) | 0 |  |
-| 1071-nji madda | [art-1071.md](art-1071.md) | 0 |  |
-| 1072-nji madda | [art-1072.md](art-1072.md) | 0 |  |
-| 1073-nji madda | [art-1073.md](art-1073.md) | 0 |  |
-| 1074-nji madda | [art-1074.md](art-1074.md) | 0 |  |
-| 1075-nji madda | [art-1075.md](art-1075.md) | 0 |  |
-| 1076-nji madda | [art-1076.md](art-1076.md) | 0 |  |
-| 1077-nji madda | [art-1077.md](art-1077.md) | 0 |  |
-| 1078-nji madda | [art-1078.md](art-1078.md) | 0 |  |
-| 1079-nji madda | [art-1079.md](art-1079.md) | 0 |  |
-| 108-nji madda | [art-108.md](art-108.md) | 0 |  |
-| 1080-nji madda | [art-1080.md](art-1080.md) | 0 |  |
-| 1081-nji madda | [art-1081.md](art-1081.md) | 0 |  |
-| 1082-nji madda | [art-1082.md](art-1082.md) | 0 |  |
-| 1083-nji madda | [art-1083.md](art-1083.md) | 0 |  |
-| 1084-nji madda | [art-1084.md](art-1084.md) | 0 |  |
-| 1085-nji madda | [art-1085.md](art-1085.md) | 0 |  |
-| 1086-nji madda | [art-1086.md](art-1086.md) | 0 |  |
-| 1088-nji madda | [art-1088.md](art-1088.md) | 0 |  |
-| 1089-nji madda | [art-1089.md](art-1089.md) | 0 |  |
-| 109-nji madda | [art-109.md](art-109.md) | 0 |  |
-| 1090-nji madda | [art-1090.md](art-1090.md) | 0 |  |
-| 1091-nji madda | [art-1091.md](art-1091.md) | 0 |  |
-| 1092-nji madda | [art-1092.md](art-1092.md) | 0 |  |
-| 1093-nji madda | [art-1093.md](art-1093.md) | 0 |  |
-| 1094-nji madda | [art-1094.md](art-1094.md) | 0 |  |
-| 1095-nji madda | [art-1095.md](art-1095.md) | 0 |  |
-| 1096-nji madda | [art-1096.md](art-1096.md) | 0 |  |
-| 1097-nji madda | [art-1097.md](art-1097.md) | 0 |  |
-| 1098-nji madda | [art-1098.md](art-1098.md) | 0 |  |
-| 1099-nji madda | [art-1099.md](art-1099.md) | 0 |  |
-| 110-nji madda | [art-110.md](art-110.md) | 0 |  |
-| 1100-nji madda | [art-1100.md](art-1100.md) | 0 |  |
-| 1101-nji madda | [art-1101.md](art-1101.md) | 0 |  |
-| 1102-nji madda | [art-1102.md](art-1102.md) | 0 |  |
-| 1103-nji madda | [art-1103.md](art-1103.md) | 0 |  |
-| 1104-nji madda | [art-1104.md](art-1104.md) | 0 |  |
-| 1105-nji madda | [art-1105.md](art-1105.md) | 0 |  |
-| 1106-nji madda | [art-1106.md](art-1106.md) | 0 |  |
-| 1107-nji madda | [art-1107.md](art-1107.md) | 0 |  |
-| 1108-nji madda | [art-1108.md](art-1108.md) | 0 |  |
-| 1109-nji madda | [art-1109.md](art-1109.md) | 0 |  |
-| 111-nji madda | [art-111.md](art-111.md) | 0 |  |
-| 1110-nji madda | [art-1110.md](art-1110.md) | 0 |  |
-| 1111-nji madda | [art-1111.md](art-1111.md) | 0 |  |
-| 1112-nji madda | [art-1112.md](art-1112.md) | 0 |  |
-| 1113-nji madda | [art-1113.md](art-1113.md) | 0 |  |
-| 1114-nji madda | [art-1114.md](art-1114.md) | 0 |  |
-| 1115-nji madda | [art-1115.md](art-1115.md) | 0 |  |
-| 1116-nji madda | [art-1116.md](art-1116.md) | 0 |  |
-| 1117-nji madda | [art-1117.md](art-1117.md) | 0 |  |
-| 1118-nji madda | [art-1118.md](art-1118.md) | 0 |  |
-| 1119-nji madda | [art-1119.md](art-1119.md) | 0 |  |
-| 112-nji madda | [art-112.md](art-112.md) | 0 |  |
-| 1120-nji madda | [art-1120.md](art-1120.md) | 0 |  |
-| 1121-nji madda | [art-1121.md](art-1121.md) | 0 |  |
-| 1122-nji madda | [art-1122.md](art-1122.md) | 0 |  |
-| 1123-nji madda | [art-1123.md](art-1123.md) | 0 |  |
-| 1124-nji madda | [art-1124.md](art-1124.md) | 0 |  |
-| 1125-nji madda | [art-1125.md](art-1125.md) | 0 |  |
-| 1126-nji madda | [art-1126.md](art-1126.md) | 0 |  |
-| 1127-nji madda | [art-1127.md](art-1127.md) | 0 |  |
-| 1128-nji madda | [art-1128.md](art-1128.md) | 0 |  |
-| 1129-nji madda | [art-1129.md](art-1129.md) | 0 |  |
-| 113-nji madda | [art-113.md](art-113.md) | 0 |  |
-| 1130-nji madda | [art-1130.md](art-1130.md) | 0 |  |
-| 1131-nji madda | [art-1131.md](art-1131.md) | 0 |  |
-| 1132-nji madda | [art-1132.md](art-1132.md) | 0 |  |
-| 1133-nji madda | [art-1133.md](art-1133.md) | 0 |  |
-| 1134-nji madda | [art-1134.md](art-1134.md) | 0 |  |
-| 1135-nji madda | [art-1135.md](art-1135.md) | 0 |  |
-| 1136-nji madda | [art-1136.md](art-1136.md) | 0 |  |
-| 1137-nji madda | [art-1137.md](art-1137.md) | 0 |  |
-| 1138-nji madda | [art-1138.md](art-1138.md) | 0 |  |
-| 1139-nji madda | [art-1139.md](art-1139.md) | 0 |  |
-| 114-nji madda | [art-114.md](art-114.md) | 0 |  |
-| 1140-nji madda | [art-1140.md](art-1140.md) | 0 |  |
-| 1141-nji madda | [art-1141.md](art-1141.md) | 0 |  |
-| 1142-nji madda | [art-1142.md](art-1142.md) | 0 |  |
-| 1143-nji madda | [art-1143.md](art-1143.md) | 0 |  |
-| 1144-nji madda | [art-1144.md](art-1144.md) | 0 |  |
-| 1145-nji madda | [art-1145.md](art-1145.md) | 0 |  |
-| 1146-nji madda | [art-1146.md](art-1146.md) | 0 |  |
-| 1147-nji madda | [art-1147.md](art-1147.md) | 0 |  |
-| 1148-nji madda | [art-1148.md](art-1148.md) | 0 |  |
-| 1149-nji madda | [art-1149.md](art-1149.md) | 0 |  |
-| 115-nji madda | [art-115.md](art-115.md) | 0 |  |
-| 1150-nji madda | [art-1150.md](art-1150.md) | 0 |  |
-| 1151-nji madda | [art-1151.md](art-1151.md) | 0 |  |
-| 1152-nji madda | [art-1152.md](art-1152.md) | 0 |  |
-| 1153-nji madda | [art-1153.md](art-1153.md) | 0 |  |
-| 1154-nji madda | [art-1154.md](art-1154.md) | 0 |  |
-| 1155-nji madda | [art-1155.md](art-1155.md) | 0 |  |
-| 1156-nji madda | [art-1156.md](art-1156.md) | 0 |  |
-| 1157-nji madda | [art-1157.md](art-1157.md) | 0 |  |
-| 1158-nji madda | [art-1158.md](art-1158.md) | 0 |  |
-| 1159-nji madda | [art-1159.md](art-1159.md) | 0 |  |
-| 116-nji madda | [art-116.md](art-116.md) | 0 |  |
-| 1160-nji madda | [art-1160.md](art-1160.md) | 0 |  |
-| 1161-nji madda | [art-1161.md](art-1161.md) | 0 |  |
-| 1162-nji madda | [art-1162.md](art-1162.md) | 0 |  |
-| 1163-nji madda | [art-1163.md](art-1163.md) | 0 |  |
-| 1164-nji madda | [art-1164.md](art-1164.md) | 0 |  |
-| 1165-nji madda | [art-1165.md](art-1165.md) | 0 |  |
-| 1166-nji madda | [art-1166.md](art-1166.md) | 0 |  |
-| 1167-nji madda | [art-1167.md](art-1167.md) | 0 |  |
-| 1168-nji madda | [art-1168.md](art-1168.md) | 0 |  |
-| 1169-nji madda | [art-1169.md](art-1169.md) | 0 |  |
-| 117-nji madda | [art-117.md](art-117.md) | 0 |  |
-| 1170-nji madda | [art-1170.md](art-1170.md) | 0 |  |
-| 1171-nji madda | [art-1171.md](art-1171.md) | 0 |  |
-| 1172-nji madda | [art-1172.md](art-1172.md) | 0 |  |
-| 1173-nji madda | [art-1173.md](art-1173.md) | 0 |  |
-| 1174-nji madda | [art-1174.md](art-1174.md) | 0 |  |
-| 1175-nji madda | [art-1175.md](art-1175.md) | 0 |  |
-| 1176-nji madda | [art-1176.md](art-1176.md) | 0 |  |
-| 1177-nji madda | [art-1177.md](art-1177.md) | 0 |  |
-| 1178-nji madda | [art-1178.md](art-1178.md) | 0 |  |
-| 1179-nji madda | [art-1179.md](art-1179.md) | 0 |  |
-| 118-nji madda | [art-118.md](art-118.md) | 0 |  |
-| 1180-nji madda | [art-1180.md](art-1180.md) | 0 |  |
-| 1181-nji madda | [art-1181.md](art-1181.md) | 0 |  |
-| 1182-nji madda | [art-1182.md](art-1182.md) | 0 |  |
-| 1183-nji madda | [art-1183.md](art-1183.md) | 0 |  |
-| 1184-nji madda | [art-1184.md](art-1184.md) | 0 |  |
-| 1185-nji madda | [art-1185.md](art-1185.md) | 0 |  |
-| 1186-nji madda | [art-1186.md](art-1186.md) | 0 |  |
-| 1187-nji madda | [art-1187.md](art-1187.md) | 0 |  |
-| 1188-nji madda | [art-1188.md](art-1188.md) | 0 |  |
-| 1189-nji madda | [art-1189.md](art-1189.md) | 0 |  |
-| 119-nji madda | [art-119.md](art-119.md) | 0 |  |
-| 1190-nji madda | [art-1190.md](art-1190.md) | 0 |  |
-| 1191-nji madda | [art-1191.md](art-1191.md) | 0 |  |
-| 1192-nji madda | [art-1192.md](art-1192.md) | 0 |  |
-| 1193-nji madda | [art-1193.md](art-1193.md) | 0 |  |
-| 1194-nji madda | [art-1194.md](art-1194.md) | 0 |  |
-| 1195-nji madda | [art-1195.md](art-1195.md) | 0 |  |
-| 1196-nji madda | [art-1196.md](art-1196.md) | 0 |  |
-| 1197-nji madda | [art-1197.md](art-1197.md) | 0 |  |
-| 1198-nji madda | [art-1198.md](art-1198.md) | 0 |  |
-| 1199-nji madda | [art-1199.md](art-1199.md) | 0 |  |
-| 120-nji madda | [art-120.md](art-120.md) | 0 |  |
-| 1200-nji madda | [art-1200.md](art-1200.md) | 0 |  |
-| 1201-nji madda | [art-1201.md](art-1201.md) | 0 |  |
-| 1202-nji madda | [art-1202.md](art-1202.md) | 0 |  |
-| 1203-nji madda | [art-1203.md](art-1203.md) | 0 |  |
-| 1204-nji madda | [art-1204.md](art-1204.md) | 0 |  |
-| 1205-nji madda | [art-1205.md](art-1205.md) | 0 |  |
-| 1206-nji madda | [art-1206.md](art-1206.md) | 0 |  |
-| 1207-nji madda | [art-1207.md](art-1207.md) | 0 |  |
-| 1208-nji madda | [art-1208.md](art-1208.md) | 0 |  |
-| 1209-nji madda | [art-1209.md](art-1209.md) | 0 |  |
-| 121-nji madda | [art-121.md](art-121.md) | 0 |  |
-| 1210-nji madda | [art-1210.md](art-1210.md) | 0 |  |
-| 1211-nji madda | [art-1211.md](art-1211.md) | 0 |  |
-| 1212-nji madda | [art-1212.md](art-1212.md) | 0 |  |
-| 1213-nji madda | [art-1213.md](art-1213.md) | 0 |  |
-| 1214-nji madda | [art-1214.md](art-1214.md) | 0 |  |
-| 1215-nji madda | [art-1215.md](art-1215.md) | 0 |  |
-| 1216-nji madda | [art-1216.md](art-1216.md) | 0 |  |
-| 1217-nji madda | [art-1217.md](art-1217.md) | 0 |  |
-| 1218-nji madda | [art-1218.md](art-1218.md) | 0 |  |
-| 1219-nji madda | [art-1219.md](art-1219.md) | 0 |  |
-| 122-nji madda | [art-122.md](art-122.md) | 0 |  |
-| 1220-nji madda | [art-1220.md](art-1220.md) | 0 |  |
-| 1221-nji madda | [art-1221.md](art-1221.md) | 0 |  |
-| 1222-nji madda | [art-1222.md](art-1222.md) | 0 |  |
-| 1223-nji madda | [art-1223.md](art-1223.md) | 0 |  |
-| 1224-nji madda | [art-1224.md](art-1224.md) | 0 |  |
-| 1225-nji madda | [art-1225.md](art-1225.md) | 0 |  |
-| 1226-nji madda | [art-1226.md](art-1226.md) | 0 |  |
-| 1227-nji madda | [art-1227.md](art-1227.md) | 0 |  |
-| 1228-nji madda | [art-1228.md](art-1228.md) | 0 |  |
-| 1229-nji madda | [art-1229.md](art-1229.md) | 0 |  |
-| 123-nji madda | [art-123.md](art-123.md) | 0 |  |
-| 1230-nji madda | [art-1230.md](art-1230.md) | 0 |  |
-| 1231-nji madda | [art-1231.md](art-1231.md) | 0 |  |
-| 1232-nji madda | [art-1232.md](art-1232.md) | 0 |  |
-| 1233-nji madda | [art-1233.md](art-1233.md) | 0 |  |
-| 1234-nji madda | [art-1234.md](art-1234.md) | 0 |  |
-| 1235-nji madda | [art-1235.md](art-1235.md) | 0 |  |
-| 1236-nji madda | [art-1236.md](art-1236.md) | 0 |  |
-| 1237-nji madda | [art-1237.md](art-1237.md) | 0 |  |
-| 1238-nji madda | [art-1238.md](art-1238.md) | 0 |  |
-| 1239-nji madda | [art-1239.md](art-1239.md) | 0 |  |
-| 124-nji madda | [art-124.md](art-124.md) | 0 |  |
-| 1240-nji madda | [art-1240.md](art-1240.md) | 0 |  |
-| 1241-nji madda | [art-1241.md](art-1241.md) | 0 |  |
-| 1242-nji madda | [art-1242.md](art-1242.md) | 0 |  |
-| 1243-nji madda | [art-1243.md](art-1243.md) | 0 |  |
-| 1244-nji madda | [art-1244.md](art-1244.md) | 0 |  |
-| 1245-nji madda | [art-1245.md](art-1245.md) | 0 |  |
-| 1246-nji madda | [art-1246.md](art-1246.md) | 0 |  |
-| 1247-nji madda | [art-1247.md](art-1247.md) | 0 |  |
-| 1248-nji madda | [art-1248.md](art-1248.md) | 0 |  |
-| 1249-nji madda | [art-1249.md](art-1249.md) | 0 |  |
-| 125-nji madda | [art-125.md](art-125.md) | 0 |  |
-| 1250-nji madda | [art-1250.md](art-1250.md) | 0 |  |
-| 1251-nji madda | [art-1251.md](art-1251.md) | 0 |  |
-| 1252-nji madda | [art-1252.md](art-1252.md) | 0 |  |
-| 1253-nji madda | [art-1253.md](art-1253.md) | 0 |  |
-| 1254-nji madda | [art-1254.md](art-1254.md) | 0 |  |
-| 1255-nji madda | [art-1255.md](art-1255.md) | 0 |  |
-| 1256-nji madda | [art-1256.md](art-1256.md) | 0 |  |
-| 1257-nji madda | [art-1257.md](art-1257.md) | 0 |  |
-| 1258-nji madda | [art-1258.md](art-1258.md) | 0 |  |
-| 1259-nji madda | [art-1259.md](art-1259.md) | 0 |  |
-| 126-nji madda | [art-126.md](art-126.md) | 0 |  |
-| 1260-nji madda | [art-1260.md](art-1260.md) | 0 |  |
-| 1261-nji madda | [art-1261.md](art-1261.md) | 0 |  |
-| 1262-nji madda | [art-1262.md](art-1262.md) | 0 |  |
-| 1263-nji madda | [art-1263.md](art-1263.md) | 0 |  |
-| 1264-nji madda | [art-1264.md](art-1264.md) | 0 |  |
-| 1265-nji madda | [art-1265.md](art-1265.md) | 0 |  |
-| 1266-nji madda | [art-1266.md](art-1266.md) | 0 |  |
-| 1267-nji madda | [art-1267.md](art-1267.md) | 0 |  |
-| 1268-nji madda | [art-1268.md](art-1268.md) | 0 |  |
-| 1269-nji madda | [art-1269.md](art-1269.md) | 0 |  |
-| 127-nji madda | [art-127.md](art-127.md) | 0 |  |
-| 1270-nji madda | [art-1270.md](art-1270.md) | 0 |  |
-| 1271-nji madda | [art-1271.md](art-1271.md) | 0 |  |
-| 1272-nji madda | [art-1272.md](art-1272.md) | 0 |  |
-| 1273-nji madda | [art-1273.md](art-1273.md) | 0 |  |
-| 1274-nji madda | [art-1274.md](art-1274.md) | 0 |  |
-| 1275-nji madda | [art-1275.md](art-1275.md) | 0 |  |
-| 1276-nji madda | [art-1276.md](art-1276.md) | 0 |  |
-| 1277-nji madda | [art-1277.md](art-1277.md) | 0 |  |
-| 1278-nji madda | [art-1278.md](art-1278.md) | 0 |  |
-| 1279-nji madda | [art-1279.md](art-1279.md) | 0 |  |
-| 128-nji madda | [art-128.md](art-128.md) | 0 |  |
-| 1280-nji madda | [art-1280.md](art-1280.md) | 0 |  |
-| 1281-nji madda | [art-1281.md](art-1281.md) | 0 |  |
-| 1282-nji madda | [art-1282.md](art-1282.md) | 0 |  |
-| 1283-nji madda | [art-1283.md](art-1283.md) | 0 |  |
-| 1284-nji madda | [art-1284.md](art-1284.md) | 0 |  |
-| 1285-nji madda | [art-1285.md](art-1285.md) | 0 |  |
-| 1286-nji madda | [art-1286.md](art-1286.md) | 0 |  |
-| 1287-nji madda | [art-1287.md](art-1287.md) | 0 |  |
-| 1288-nji madda | [art-1288.md](art-1288.md) | 0 |  |
-| 1289-nji madda | [art-1289.md](art-1289.md) | 0 |  |
-| 129-nji madda | [art-129.md](art-129.md) | 0 |  |
-| 1290-nji madda | [art-1290.md](art-1290.md) | 0 |  |
-| 1291-nji madda | [art-1291.md](art-1291.md) | 0 |  |
-| 1292-nji madda | [art-1292.md](art-1292.md) | 0 |  |
-| 1293-nji madda | [art-1293.md](art-1293.md) | 0 |  |
-| 1294-nji madda | [art-1294.md](art-1294.md) | 0 |  |
-| 1295-nji madda | [art-1295.md](art-1295.md) | 0 |  |
-| 1296-nji madda | [art-1296.md](art-1296.md) | 0 |  |
-| 1297-nji madda | [art-1297.md](art-1297.md) | 0 |  |
-| 1298-nji madda | [art-1298.md](art-1298.md) | 0 |  |
-| 1299-nji madda | [art-1299.md](art-1299.md) | 0 |  |
-| 130-nji madda | [art-130.md](art-130.md) | 0 |  |
-| 1300-nji madda | [art-1300.md](art-1300.md) | 0 |  |
-| 1301-nji madda | [art-1301.md](art-1301.md) | 0 |  |
-| 1302-nji madda | [art-1302.md](art-1302.md) | 0 |  |
-| 1303-nji madda | [art-1303.md](art-1303.md) | 0 |  |
-| 1304-nji madda | [art-1304.md](art-1304.md) | 0 |  |
-| 1305-nji madda | [art-1305.md](art-1305.md) | 0 |  |
-| 1306-nji madda | [art-1306.md](art-1306.md) | 0 |  |
-| 1307-nji madda | [art-1307.md](art-1307.md) | 0 |  |
-| 1308-nji madda | [art-1308.md](art-1308.md) | 0 |  |
-| 1309-nji madda | [art-1309.md](art-1309.md) | 0 |  |
-| 131-nji madda | [art-131.md](art-131.md) | 0 |  |
-| 1310-nji madda | [art-1310.md](art-1310.md) | 0 |  |
-| 1311-nji madda | [art-1311.md](art-1311.md) | 0 |  |
-| 1312-nji madda | [art-1312.md](art-1312.md) | 0 |  |
-| 1313-nji madda | [art-1313.md](art-1313.md) | 0 |  |
-| 1314-nji madda | [art-1314.md](art-1314.md) | 0 |  |
-| 1315-nji madda | [art-1315.md](art-1315.md) | 0 |  |
-| 1316-nji madda | [art-1316.md](art-1316.md) | 0 |  |
-| 1317-nji madda | [art-1317.md](art-1317.md) | 0 |  |
-| 1318-nji madda | [art-1318.md](art-1318.md) | 0 |  |
-| 1319-nji madda | [art-1319.md](art-1319.md) | 0 |  |
-| 132-nji madda | [art-132.md](art-132.md) | 0 |  |
-| 1320-nji madda | [art-1320.md](art-1320.md) | 0 |  |
-| 1321-nji madda | [art-1321.md](art-1321.md) | 0 |  |
-| 1322-nji madda | [art-1322.md](art-1322.md) | 0 |  |
-| 1323-nji madda | [art-1323.md](art-1323.md) | 0 |  |
-| 1324-nji madda | [art-1324.md](art-1324.md) | 0 |  |
-| 1325-nji madda | [art-1325.md](art-1325.md) | 0 |  |
-| 1326-nji madda | [art-1326.md](art-1326.md) | 0 |  |
-| 1327-nji madda | [art-1327.md](art-1327.md) | 0 |  |
-| 1328-nji madda | [art-1328.md](art-1328.md) | 0 |  |
-| 1329-nji madda | [art-1329.md](art-1329.md) | 0 |  |
-| 133-nji madda | [art-133.md](art-133.md) | 0 |  |
-| 1330-nji madda | [art-1330.md](art-1330.md) | 0 |  |
-| 1331-nji madda | [art-1331.md](art-1331.md) | 0 |  |
-| 1332-nji madda | [art-1332.md](art-1332.md) | 0 |  |
-| 1333-nji madda | [art-1333.md](art-1333.md) | 0 |  |
-| 1334-nji madda | [art-1334.md](art-1334.md) | 0 |  |
-| 1335-nji madda | [art-1335.md](art-1335.md) | 0 |  |
-| 1336-nji madda | [art-1336.md](art-1336.md) | 0 |  |
-| 1337-nji madda | [art-1337.md](art-1337.md) | 0 |  |
-| 1338-nji madda | [art-1338.md](art-1338.md) | 0 |  |
-| 1339-nji madda | [art-1339.md](art-1339.md) | 0 |  |
-| 134-nji madda | [art-134.md](art-134.md) | 0 |  |
-| 1340-nji madda | [art-1340.md](art-1340.md) | 0 |  |
-| 1341-nji madda | [art-1341.md](art-1341.md) | 0 |  |
-| 1342-nji madda | [art-1342.md](art-1342.md) | 0 |  |
-| 1343-nji madda | [art-1343.md](art-1343.md) | 0 |  |
-| 135-nji madda | [art-135.md](art-135.md) | 0 |  |
-| 136-nji madda | [art-136.md](art-136.md) | 0 |  |
-| 137-nji madda | [art-137.md](art-137.md) | 0 |  |
-| 138-nji madda | [art-138.md](art-138.md) | 0 |  |
-| 139-nji madda | [art-139.md](art-139.md) | 0 |  |
-| 140-nji madda | [art-140.md](art-140.md) | 0 |  |
-| 141-nji madda | [art-141.md](art-141.md) | 0 |  |
-| 142-nji madda | [art-142.md](art-142.md) | 0 |  |
-| 143-nji madda | [art-143.md](art-143.md) | 0 |  |
-| 144-nji madda | [art-144.md](art-144.md) | 0 |  |
-| 145-nji madda | [art-145.md](art-145.md) | 0 |  |
-| 146-nji madda | [art-146.md](art-146.md) | 0 |  |
-| 147-nji madda | [art-147.md](art-147.md) | 0 |  |
-| 148-nji madda | [art-148.md](art-148.md) | 0 |  |
-| 149-nji madda | [art-149.md](art-149.md) | 0 |  |
-| 150-nji madda | [art-150.md](art-150.md) | 0 |  |
-| 151-nji madda | [art-151.md](art-151.md) | 0 |  |
-| 152-nji madda | [art-152.md](art-152.md) | 0 |  |
-| 153-nji madda | [art-153.md](art-153.md) | 0 |  |
-| 154-nji madda | [art-154.md](art-154.md) | 0 |  |
-| 155-nji madda | [art-155.md](art-155.md) | 0 |  |
-| 156-nji madda | [art-156.md](art-156.md) | 0 |  |
-| 157-nji madda | [art-157.md](art-157.md) | 0 |  |
-| 158-nji madda | [art-158.md](art-158.md) | 0 |  |
-| 159-nji madda | [art-159.md](art-159.md) | 0 |  |
-| 160-nji madda | [art-160.md](art-160.md) | 0 |  |
-| 161-nji madda | [art-161.md](art-161.md) | 0 |  |
-| 162-nji madda | [art-162.md](art-162.md) | 0 |  |
-| 163-nji madda | [art-163.md](art-163.md) | 0 |  |
-| 164-nji madda | [art-164.md](art-164.md) | 0 |  |
-| 165-nji madda | [art-165.md](art-165.md) | 0 |  |
-| 166-nji madda | [art-166.md](art-166.md) | 0 |  |
-| 167-nji madda | [art-167.md](art-167.md) | 0 |  |
-| 168-nji madda | [art-168.md](art-168.md) | 0 |  |
-| 169-nji madda | [art-169.md](art-169.md) | 0 |  |
-| 170-nji madda | [art-170.md](art-170.md) | 0 |  |
-| 171-nji madda | [art-171.md](art-171.md) | 0 |  |
-| 172-nji madda | [art-172.md](art-172.md) | 0 |  |
-| 173-nji madda | [art-173.md](art-173.md) | 0 |  |
-| 174-nji madda | [art-174.md](art-174.md) | 0 |  |
-| 175-nji madda | [art-175.md](art-175.md) | 0 |  |
-| 176-nji madda | [art-176.md](art-176.md) | 0 |  |
-| 177-nji madda | [art-177.md](art-177.md) | 0 |  |
-| 178-nji madda | [art-178.md](art-178.md) | 0 |  |
-| 179-nji madda | [art-179.md](art-179.md) | 0 |  |
-| 180-nji madda | [art-180.md](art-180.md) | 0 |  |
-| 181-nji madda | [art-181.md](art-181.md) | 0 |  |
-| 182-nji madda | [art-182.md](art-182.md) | 0 |  |
-| 183-nji madda | [art-183.md](art-183.md) | 0 |  |
-| 184-nji madda | [art-184.md](art-184.md) | 0 |  |
-| 185-nji madda | [art-185.md](art-185.md) | 0 |  |
-| 186-nji madda | [art-186.md](art-186.md) | 0 |  |
-| 187-nji madda | [art-187.md](art-187.md) | 0 |  |
-| 188-nji madda | [art-188.md](art-188.md) | 0 |  |
-| 189-nji madda | [art-189.md](art-189.md) | 0 |  |
-| 190-nji madda | [art-190.md](art-190.md) | 0 |  |
-| 191-nji madda | [art-191.md](art-191.md) | 0 |  |
-| 192-nji madda | [art-192.md](art-192.md) | 0 |  |
-| 193-nji madda | [art-193.md](art-193.md) | 0 |  |
-| 194-nji madda | [art-194.md](art-194.md) | 0 |  |
-| 195-nji madda | [art-195.md](art-195.md) | 0 |  |
-| 196-nji madda | [art-196.md](art-196.md) | 0 |  |
-| 197-nji madda | [art-197.md](art-197.md) | 0 |  |
-| 198-nji madda | [art-198.md](art-198.md) | 0 |  |
-| 199-nji madda | [art-199.md](art-199.md) | 0 |  |
-| 200-nji madda | [art-200.md](art-200.md) | 0 |  |
-| 201-nji madda | [art-201.md](art-201.md) | 0 |  |
-| 202-nji madda | [art-202.md](art-202.md) | 0 |  |
-| 203-nji madda | [art-203.md](art-203.md) | 0 |  |
-| 204-nji madda | [art-204.md](art-204.md) | 0 |  |
-| 205-nji madda | [art-205.md](art-205.md) | 0 |  |
-| 206-nji madda | [art-206.md](art-206.md) | 0 |  |
-| 207-nji madda | [art-207.md](art-207.md) | 0 |  |
-| 208-nji madda | [art-208.md](art-208.md) | 0 |  |
-| 209-nji madda | [art-209.md](art-209.md) | 0 |  |
-| 210-nji madda | [art-210.md](art-210.md) | 0 |  |
-| 211-nji madda | [art-211.md](art-211.md) | 0 |  |
-| 212-nji madda | [art-212.md](art-212.md) | 0 |  |
-| 213-nji madda | [art-213.md](art-213.md) | 0 |  |
-| 214-nji madda | [art-214.md](art-214.md) | 0 |  |
-| 215-nji madda | [art-215.md](art-215.md) | 0 |  |
-| 216-nji madda | [art-216.md](art-216.md) | 0 |  |
-| 217-nji madda | [art-217.md](art-217.md) | 0 |  |
-| 218-nji madda | [art-218.md](art-218.md) | 0 |  |
-| 219-nji madda | [art-219.md](art-219.md) | 0 |  |
-| 220-nji madda | [art-220.md](art-220.md) | 0 |  |
-| 221-nji madda | [art-221.md](art-221.md) | 0 |  |
-| 222-nji madda | [art-222.md](art-222.md) | 0 |  |
-| 223-nji madda | [art-223.md](art-223.md) | 0 |  |
-| 224-nji madda | [art-224.md](art-224.md) | 0 |  |
-| 225-nji madda | [art-225.md](art-225.md) | 0 |  |
-| 226-nji madda | [art-226.md](art-226.md) | 0 |  |
-| 227-nji madda | [art-227.md](art-227.md) | 0 |  |
-| 228-nji madda | [art-228.md](art-228.md) | 0 |  |
-| 229-nji madda | [art-229.md](art-229.md) | 0 |  |
-| 230-nji madda | [art-230.md](art-230.md) | 0 |  |
-| 231-nji madda | [art-231.md](art-231.md) | 0 |  |
-| 232-nji madda | [art-232.md](art-232.md) | 0 |  |
-| 233-nji madda | [art-233.md](art-233.md) | 0 |  |
-| 234-nji madda | [art-234.md](art-234.md) | 0 |  |
-| 235-nji madda | [art-235.md](art-235.md) | 0 |  |
-| 236-nji madda | [art-236.md](art-236.md) | 0 |  |
-| 237-nji madda | [art-237.md](art-237.md) | 0 |  |
-| 238-nji madda | [art-238.md](art-238.md) | 0 |  |
-| 239-nji madda | [art-239.md](art-239.md) | 0 |  |
-| 240-nji madda | [art-240.md](art-240.md) | 0 |  |
-| 241-nji madda | [art-241.md](art-241.md) | 0 |  |
-| 242-nji madda | [art-242.md](art-242.md) | 0 |  |
-| 243-nji madda | [art-243.md](art-243.md) | 0 |  |
-| 244-nji madda | [art-244.md](art-244.md) | 0 |  |
-| 245-nji madda | [art-245.md](art-245.md) | 0 |  |
-| 246-nji madda | [art-246.md](art-246.md) | 0 |  |
-| 247-nji madda | [art-247.md](art-247.md) | 0 |  |
-| 248-nji madda | [art-248.md](art-248.md) | 0 |  |
-| 249-nji madda | [art-249.md](art-249.md) | 0 |  |
-| 250-nji madda | [art-250.md](art-250.md) | 0 |  |
-| 251-nji madda | [art-251.md](art-251.md) | 0 |  |
-| 252-nji madda | [art-252.md](art-252.md) | 0 |  |
-| 253-nji madda | [art-253.md](art-253.md) | 0 |  |
-| 254-nji madda | [art-254.md](art-254.md) | 0 |  |
-| 255-nji madda | [art-255.md](art-255.md) | 0 |  |
-| 256-nji madda | [art-256.md](art-256.md) | 0 |  |
-| 257-nji madda | [art-257.md](art-257.md) | 0 |  |
-| 258-nji madda | [art-258.md](art-258.md) | 0 |  |
-| 259-nji madda | [art-259.md](art-259.md) | 0 |  |
-| 260-nji madda | [art-260.md](art-260.md) | 0 |  |
-| 261-nji madda | [art-261.md](art-261.md) | 0 |  |
-| 262-nji madda | [art-262.md](art-262.md) | 0 |  |
-| 263-nji madda | [art-263.md](art-263.md) | 0 |  |
-| 264-nji madda | [art-264.md](art-264.md) | 0 |  |
-| 265-nji madda | [art-265.md](art-265.md) | 0 |  |
-| 266-nji madda | [art-266.md](art-266.md) | 0 |  |
-| 267-nji madda | [art-267.md](art-267.md) | 0 |  |
-| 268-nji madda | [art-268.md](art-268.md) | 0 |  |
-| 269-nji madda | [art-269.md](art-269.md) | 0 |  |
-| 270-nji madda | [art-270.md](art-270.md) | 0 |  |
-| 271-nji madda | [art-271.md](art-271.md) | 0 |  |
-| 272-nji madda | [art-272.md](art-272.md) | 0 |  |
-| 273-nji madda | [art-273.md](art-273.md) | 0 |  |
-| 274-nji madda | [art-274.md](art-274.md) | 0 |  |
-| 275-nji madda | [art-275.md](art-275.md) | 0 |  |
-| 276-nji madda | [art-276.md](art-276.md) | 0 |  |
-| 277-nji madda | [art-277.md](art-277.md) | 0 |  |
-| 278-nji madda | [art-278.md](art-278.md) | 0 |  |
-| 279-nji madda | [art-279.md](art-279.md) | 0 |  |
-| 280-nji madda | [art-280.md](art-280.md) | 0 |  |
-| 281-nji madda | [art-281.md](art-281.md) | 0 |  |
-| 282-nji madda | [art-282.md](art-282.md) | 0 |  |
-| 283-nji madda | [art-283.md](art-283.md) | 0 |  |
-| 284-nji madda | [art-284.md](art-284.md) | 0 |  |
-| 285-nji madda | [art-285.md](art-285.md) | 0 |  |
-| 286-nji madda | [art-286.md](art-286.md) | 0 |  |
-| 287-nji madda | [art-287.md](art-287.md) | 0 |  |
-| 288-nji madda | [art-288.md](art-288.md) | 0 |  |
-| 289-nji madda | [art-289.md](art-289.md) | 0 |  |
-| 290-nji madda | [art-290.md](art-290.md) | 0 |  |
-| 291-nji madda | [art-291.md](art-291.md) | 0 |  |
-| 292-nji madda | [art-292.md](art-292.md) | 0 |  |
-| 293-nji madda | [art-293.md](art-293.md) | 0 |  |
-| 294-nji madda | [art-294.md](art-294.md) | 0 |  |
-| 295-nji madda | [art-295.md](art-295.md) | 0 |  |
-| 296-nji madda | [art-296.md](art-296.md) | 0 |  |
-| 297-nji madda | [art-297.md](art-297.md) | 0 |  |
-| 298-nji madda | [art-298.md](art-298.md) | 0 |  |
-| 299-nji madda | [art-299.md](art-299.md) | 0 |  |
-| 300-nji madda | [art-300.md](art-300.md) | 0 |  |
-| 301-nji madda | [art-301.md](art-301.md) | 0 |  |
-| 302-nji madda | [art-302.md](art-302.md) | 0 |  |
-| 303-nji madda | [art-303.md](art-303.md) | 0 |  |
-| 304-nji madda | [art-304.md](art-304.md) | 0 |  |
-| 305-nji madda | [art-305.md](art-305.md) | 0 |  |
-| 306-nji madda | [art-306.md](art-306.md) | 0 |  |
-| 307-nji madda | [art-307.md](art-307.md) | 0 |  |
-| 308-nji madda | [art-308.md](art-308.md) | 0 |  |
-| 309-nji madda | [art-309.md](art-309.md) | 0 |  |
-| 310-nji madda | [art-310.md](art-310.md) | 0 |  |
-| 311-nji madda | [art-311.md](art-311.md) | 0 |  |
-| 312-nji madda | [art-312.md](art-312.md) | 0 |  |
-| 313-nji madda | [art-313.md](art-313.md) | 0 |  |
-| 314-nji madda | [art-314.md](art-314.md) | 0 |  |
-| 315-nji madda | [art-315.md](art-315.md) | 0 |  |
-| 316-nji madda | [art-316.md](art-316.md) | 0 |  |
-| 317-nji madda | [art-317.md](art-317.md) | 0 |  |
-| 318-nji madda | [art-318.md](art-318.md) | 0 |  |
-| 319-nji madda | [art-319.md](art-319.md) | 0 |  |
-| 320-nji madda | [art-320.md](art-320.md) | 0 |  |
-| 321-nji madda | [art-321.md](art-321.md) | 0 |  |
-| 322-nji madda | [art-322.md](art-322.md) | 0 |  |
-| 323-nji madda | [art-323.md](art-323.md) | 0 |  |
-| 324-nji madda | [art-324.md](art-324.md) | 0 |  |
-| 325-nji madda | [art-325.md](art-325.md) | 0 |  |
-| 326-nji madda | [art-326.md](art-326.md) | 0 |  |
-| 327-nji madda | [art-327.md](art-327.md) | 0 |  |
-| 328-nji madda | [art-328.md](art-328.md) | 0 |  |
-| 329-nji madda | [art-329.md](art-329.md) | 0 |  |
-| 330-nji madda | [art-330.md](art-330.md) | 0 |  |
-| 331-nji madda | [art-331.md](art-331.md) | 0 |  |
-| 332-nji madda | [art-332.md](art-332.md) | 0 |  |
-| 333-nji madda | [art-333.md](art-333.md) | 0 |  |
-| 334-nji madda | [art-334.md](art-334.md) | 0 |  |
-| 335-nji madda | [art-335.md](art-335.md) | 0 |  |
-| 336-nji madda | [art-336.md](art-336.md) | 0 |  |
-| 337-nji madda | [art-337.md](art-337.md) | 0 |  |
-| 338-nji madda | [art-338.md](art-338.md) | 0 |  |
-| 339-nji madda | [art-339.md](art-339.md) | 0 |  |
-| 340-nji madda | [art-340.md](art-340.md) | 0 |  |
-| 341-nji madda | [art-341.md](art-341.md) | 0 |  |
-| 342-nji madda | [art-342.md](art-342.md) | 0 |  |
-| 343-nji madda | [art-343.md](art-343.md) | 0 |  |
-| 344-nji madda | [art-344.md](art-344.md) | 0 |  |
-| 345-nji madda | [art-345.md](art-345.md) | 0 |  |
-| 346-nji madda | [art-346.md](art-346.md) | 0 |  |
-| 347-nji madda | [art-347.md](art-347.md) | 0 |  |
-| 348-nji madda | [art-348.md](art-348.md) | 0 |  |
-| 349-nji madda | [art-349.md](art-349.md) | 0 |  |
-| 350-nji madda | [art-350.md](art-350.md) | 0 |  |
-| 351-nji madda | [art-351.md](art-351.md) | 0 |  |
-| 352-nji madda | [art-352.md](art-352.md) | 0 |  |
-| 353-nji madda | [art-353.md](art-353.md) | 0 |  |
-| 354-nji madda | [art-354.md](art-354.md) | 0 |  |
-| 355-nji madda | [art-355.md](art-355.md) | 0 |  |
-| 356-nji madda | [art-356.md](art-356.md) | 0 |  |
-| 357-nji madda | [art-357.md](art-357.md) | 0 |  |
-| 358-nji madda | [art-358.md](art-358.md) | 0 |  |
-| 359-nji madda | [art-359.md](art-359.md) | 0 |  |
-| 360-nji madda | [art-360.md](art-360.md) | 0 |  |
-| 361-nji madda | [art-361.md](art-361.md) | 0 |  |
-| 362-nji madda | [art-362.md](art-362.md) | 0 |  |
-| 363-nji madda | [art-363.md](art-363.md) | 0 |  |
-| 364-nji madda | [art-364.md](art-364.md) | 0 |  |
-| 365-nji madda | [art-365.md](art-365.md) | 0 |  |
-| 366-nji madda | [art-366.md](art-366.md) | 0 |  |
-| 367-nji madda | [art-367.md](art-367.md) | 0 |  |
-| 368-nji madda | [art-368.md](art-368.md) | 0 |  |
-| 369-nji madda | [art-369.md](art-369.md) | 0 |  |
-| 370-nji madda | [art-370.md](art-370.md) | 0 |  |
-| 371-nji madda | [art-371.md](art-371.md) | 0 |  |
-| 372-nji madda | [art-372.md](art-372.md) | 0 |  |
-| 373-nji madda | [art-373.md](art-373.md) | 0 |  |
-| 374-nji madda | [art-374.md](art-374.md) | 0 |  |
-| 375-nji madda | [art-375.md](art-375.md) | 0 |  |
-| 376-nji madda | [art-376.md](art-376.md) | 0 |  |
-| 377-nji madda | [art-377.md](art-377.md) | 0 |  |
-| 378-nji madda | [art-378.md](art-378.md) | 0 |  |
-| 379-nji madda | [art-379.md](art-379.md) | 0 |  |
-| 380-nji madda | [art-380.md](art-380.md) | 0 |  |
-| 381-nji madda | [art-381.md](art-381.md) | 0 |  |
-| 382-nji madda | [art-382.md](art-382.md) | 0 |  |
-| 383-nji madda | [art-383.md](art-383.md) | 0 |  |
-| 384-nji madda | [art-384.md](art-384.md) | 0 |  |
-| 385-nji madda | [art-385.md](art-385.md) | 0 |  |
-| 386-nji madda | [art-386.md](art-386.md) | 0 |  |
-| 387-nji madda | [art-387.md](art-387.md) | 0 |  |
-| 388-nji madda | [art-388.md](art-388.md) | 0 |  |
-| 389-nji madda | [art-389.md](art-389.md) | 0 |  |
-| 390-nji madda | [art-390.md](art-390.md) | 0 |  |
-| 391-nji madda | [art-391.md](art-391.md) | 0 |  |
-| 392-nji madda | [art-392.md](art-392.md) | 0 |  |
-| 393-nji madda | [art-393.md](art-393.md) | 0 |  |
-| 394-nji madda | [art-394.md](art-394.md) | 0 |  |
-| 395-nji madda | [art-395.md](art-395.md) | 0 |  |
-| 396-nji madda | [art-396.md](art-396.md) | 0 |  |
-| 397-nji madda | [art-397.md](art-397.md) | 0 |  |
-| 398-nji madda | [art-398.md](art-398.md) | 0 |  |
-| 399-nji madda | [art-399.md](art-399.md) | 0 |  |
-| 400-nji madda | [art-400.md](art-400.md) | 0 |  |
-| 401-nji madda | [art-401.md](art-401.md) | 0 |  |
-| 402-nji madda | [art-402.md](art-402.md) | 0 |  |
-| 403-nji madda | [art-403.md](art-403.md) | 0 |  |
-| 404-nji madda | [art-404.md](art-404.md) | 0 |  |
-| 405-nji madda | [art-405.md](art-405.md) | 0 |  |
-| 406-nji madda | [art-406.md](art-406.md) | 0 |  |
-| 407-nji madda | [art-407.md](art-407.md) | 0 |  |
-| 408-nji madda | [art-408.md](art-408.md) | 0 |  |
-| 409-nji madda | [art-409.md](art-409.md) | 0 |  |
-| 410-nji madda | [art-410.md](art-410.md) | 0 |  |
-| 411-nji madda | [art-411.md](art-411.md) | 0 |  |
-| 412-nji madda | [art-412.md](art-412.md) | 0 |  |
-| 413-nji madda | [art-413.md](art-413.md) | 0 |  |
-| 414-nji madda | [art-414.md](art-414.md) | 0 |  |
-| 415-nji madda | [art-415.md](art-415.md) | 0 |  |
-| 416-nji madda | [art-416.md](art-416.md) | 0 |  |
-| 417-nji madda | [art-417.md](art-417.md) | 0 |  |
-| 418-nji madda | [art-418.md](art-418.md) | 0 |  |
-| 419-nji madda | [art-419.md](art-419.md) | 0 |  |
-| 420-nji madda | [art-420.md](art-420.md) | 0 |  |
-| 421-nji madda | [art-421.md](art-421.md) | 0 |  |
-| 422-nji madda | [art-422.md](art-422.md) | 0 |  |
-| 423-nji madda | [art-423.md](art-423.md) | 0 |  |
-| 424-nji madda | [art-424.md](art-424.md) | 0 |  |
-| 425-nji madda | [art-425.md](art-425.md) | 0 |  |
-| 426-nji madda | [art-426.md](art-426.md) | 0 |  |
-| 427-nji madda | [art-427.md](art-427.md) | 0 |  |
-| 428-nji madda | [art-428.md](art-428.md) | 0 |  |
-| 429-nji madda | [art-429.md](art-429.md) | 0 |  |
-| 430-nji madda | [art-430.md](art-430.md) | 0 |  |
-| 431-nji madda | [art-431.md](art-431.md) | 0 |  |
-| 432-nji madda | [art-432.md](art-432.md) | 0 |  |
-| 433-nji madda | [art-433.md](art-433.md) | 0 |  |
-| 434-nji madda | [art-434.md](art-434.md) | 0 |  |
-| 435-nji madda | [art-435.md](art-435.md) | 0 |  |
-| 436-nji madda | [art-436.md](art-436.md) | 0 |  |
-| 437-nji madda | [art-437.md](art-437.md) | 0 |  |
-| 438-nji madda | [art-438.md](art-438.md) | 0 |  |
-| 439-nji madda | [art-439.md](art-439.md) | 0 |  |
-| 440-nji madda | [art-440.md](art-440.md) | 0 |  |
-| 441-nji madda | [art-441.md](art-441.md) | 0 |  |
-| 442-nji madda | [art-442.md](art-442.md) | 0 |  |
-| 443-nji madda | [art-443.md](art-443.md) | 0 |  |
-| 444-nji madda | [art-444.md](art-444.md) | 0 |  |
-| 445-nji madda | [art-445.md](art-445.md) | 0 |  |
-| 446-nji madda | [art-446.md](art-446.md) | 0 |  |
-| 447-nji madda | [art-447.md](art-447.md) | 0 |  |
-| 448-nji madda | [art-448.md](art-448.md) | 0 |  |
-| 449-nji madda | [art-449.md](art-449.md) | 0 |  |
-| 450-nji madda | [art-450.md](art-450.md) | 0 |  |
-| 451-nji madda | [art-451.md](art-451.md) | 0 |  |
-| 452-nji madda | [art-452.md](art-452.md) | 0 |  |
-| 453-nji madda | [art-453.md](art-453.md) | 0 |  |
-| 454-nji madda | [art-454.md](art-454.md) | 0 |  |
-| 455-nji madda | [art-455.md](art-455.md) | 0 |  |
-| 456-nji madda | [art-456.md](art-456.md) | 0 |  |
-| 457-nji madda | [art-457.md](art-457.md) | 0 |  |
-| 458-nji madda | [art-458.md](art-458.md) | 0 |  |
-| 459-nji madda | [art-459.md](art-459.md) | 0 |  |
-| 460-nji madda | [art-460.md](art-460.md) | 0 |  |
-| 461-nji madda | [art-461.md](art-461.md) | 0 |  |
-| 462-nji madda | [art-462.md](art-462.md) | 0 |  |
-| 463-nji madda | [art-463.md](art-463.md) | 0 |  |
-| 464-nji madda | [art-464.md](art-464.md) | 0 |  |
-| 465-nji madda | [art-465.md](art-465.md) | 0 |  |
-| 466-nji madda | [art-466.md](art-466.md) | 0 |  |
-| 467-nji madda | [art-467.md](art-467.md) | 0 |  |
-| 468-nji madda | [art-468.md](art-468.md) | 0 |  |
-| 469-nji madda | [art-469.md](art-469.md) | 0 |  |
-| 470-nji madda | [art-470.md](art-470.md) | 0 |  |
-| 471-nji madda | [art-471.md](art-471.md) | 0 |  |
-| 472-nji madda | [art-472.md](art-472.md) | 0 |  |
-| 473-nji madda | [art-473.md](art-473.md) | 0 |  |
-| 474-nji madda | [art-474.md](art-474.md) | 0 |  |
-| 475-nji madda | [art-475.md](art-475.md) | 0 |  |
-| 476-nji madda | [art-476.md](art-476.md) | 0 |  |
-| 477-nji madda | [art-477.md](art-477.md) | 0 |  |
-| 478-nji madda | [art-478.md](art-478.md) | 0 |  |
-| 479-nji madda | [art-479.md](art-479.md) | 0 |  |
-| 480-nji madda | [art-480.md](art-480.md) | 0 |  |
-| 481-nji madda | [art-481.md](art-481.md) | 0 |  |
-| 482-nji madda | [art-482.md](art-482.md) | 0 |  |
-| 483-nji madda | [art-483.md](art-483.md) | 0 |  |
-| 484-nji madda | [art-484.md](art-484.md) | 0 |  |
-| 485-nji madda | [art-485.md](art-485.md) | 0 |  |
-| 486-nji madda | [art-486.md](art-486.md) | 0 |  |
-| 487-nji madda | [art-487.md](art-487.md) | 0 |  |
-| 488-nji madda | [art-488.md](art-488.md) | 0 |  |
-| 489-nji madda | [art-489.md](art-489.md) | 0 |  |
-| 490-nji madda | [art-490.md](art-490.md) | 0 |  |
-| 491-nji madda | [art-491.md](art-491.md) | 0 |  |
-| 492-nji madda | [art-492.md](art-492.md) | 0 |  |
-| 493-nji madda | [art-493.md](art-493.md) | 0 |  |
-| 494-nji madda | [art-494.md](art-494.md) | 0 |  |
-| 495-nji madda | [art-495.md](art-495.md) | 0 |  |
-| 496-nji madda | [art-496.md](art-496.md) | 0 |  |
-| 497-nji madda | [art-497.md](art-497.md) | 0 |  |
-| 498-nji madda | [art-498.md](art-498.md) | 0 |  |
-| 499-nji madda | [art-499.md](art-499.md) | 0 |  |
-| 500-nji madda | [art-500.md](art-500.md) | 0 |  |
-| 501-nji madda | [art-501.md](art-501.md) | 0 |  |
-| 502-nji madda | [art-502.md](art-502.md) | 0 |  |
-| 503-nji madda | [art-503.md](art-503.md) | 0 |  |
-| 504-nji madda | [art-504.md](art-504.md) | 0 |  |
-| 505-nji madda | [art-505.md](art-505.md) | 0 |  |
-| 506-nji madda | [art-506.md](art-506.md) | 0 |  |
-| 507-nji madda | [art-507.md](art-507.md) | 0 |  |
-| 508-nji madda | [art-508.md](art-508.md) | 0 |  |
-| 509-nji madda | [art-509.md](art-509.md) | 0 |  |
-| 510-nji madda | [art-510.md](art-510.md) | 0 |  |
-| 511-nji madda | [art-511.md](art-511.md) | 0 |  |
-| 512-nji madda | [art-512.md](art-512.md) | 0 |  |
-| 513-nji madda | [art-513.md](art-513.md) | 0 |  |
-| 514-nji madda | [art-514.md](art-514.md) | 0 |  |
-| 515-nji madda | [art-515.md](art-515.md) | 0 |  |
-| 516-nji madda | [art-516.md](art-516.md) | 0 |  |
-| 517-nji madda | [art-517.md](art-517.md) | 0 |  |
-| 518-nji madda | [art-518.md](art-518.md) | 0 |  |
-| 519-nji madda | [art-519.md](art-519.md) | 0 |  |
-| 520-nji madda | [art-520.md](art-520.md) | 0 |  |
-| 521-nji madda | [art-521.md](art-521.md) | 0 |  |
-| 522-nji madda | [art-522.md](art-522.md) | 0 |  |
-| 523-nji madda | [art-523.md](art-523.md) | 0 |  |
-| 524-nji madda | [art-524.md](art-524.md) | 0 |  |
-| 525-nji madda | [art-525.md](art-525.md) | 0 |  |
-| 526-nji madda | [art-526.md](art-526.md) | 0 |  |
-| 527-nji madda | [art-527.md](art-527.md) | 0 |  |
-| 528-nji madda | [art-528.md](art-528.md) | 0 |  |
-| 529-nji madda | [art-529.md](art-529.md) | 0 |  |
-| 530-nji madda | [art-530.md](art-530.md) | 0 |  |
-| 531-nji madda | [art-531.md](art-531.md) | 0 |  |
-| 532-nji madda | [art-532.md](art-532.md) | 0 |  |
-| 533-nji madda | [art-533.md](art-533.md) | 0 |  |
-| 534-nji madda | [art-534.md](art-534.md) | 0 |  |
-| 535-nji madda | [art-535.md](art-535.md) | 0 |  |
-| 536-nji madda | [art-536.md](art-536.md) | 0 |  |
-| 537-nji madda | [art-537.md](art-537.md) | 0 |  |
-| 538-nji madda | [art-538.md](art-538.md) | 0 |  |
-| 539-nji madda | [art-539.md](art-539.md) | 0 |  |
-| 540-nji madda | [art-540.md](art-540.md) | 0 |  |
-| 541-nji madda | [art-541.md](art-541.md) | 0 |  |
-| 542-nji madda | [art-542.md](art-542.md) | 0 |  |
-| 543-nji madda | [art-543.md](art-543.md) | 0 |  |
-| 544-nji madda | [art-544.md](art-544.md) | 0 |  |
-| 545-nji madda | [art-545.md](art-545.md) | 0 |  |
-| 546-nji madda | [art-546.md](art-546.md) | 0 |  |
-| 547-nji madda | [art-547.md](art-547.md) | 0 |  |
-| 548-nji madda | [art-548.md](art-548.md) | 0 |  |
-| 549-nji madda | [art-549.md](art-549.md) | 0 |  |
-| 550-nji madda | [art-550.md](art-550.md) | 0 |  |
-| 551-nji madda | [art-551.md](art-551.md) | 0 |  |
-| 552-nji madda | [art-552.md](art-552.md) | 0 |  |
-| 553-nji madda | [art-553.md](art-553.md) | 0 |  |
-| 554-nji madda | [art-554.md](art-554.md) | 0 |  |
-| 555-nji madda | [art-555.md](art-555.md) | 0 |  |
-| 556-nji madda | [art-556.md](art-556.md) | 0 |  |
-| 557-nji madda | [art-557.md](art-557.md) | 0 |  |
-| 558-nji madda | [art-558.md](art-558.md) | 0 |  |
-| 559-nji madda | [art-559.md](art-559.md) | 0 |  |
-| 560-nji madda | [art-560.md](art-560.md) | 0 |  |
-| 561-nji madda | [art-561.md](art-561.md) | 0 |  |
-| 562-nji madda | [art-562.md](art-562.md) | 0 |  |
-| 563-nji madda | [art-563.md](art-563.md) | 0 |  |
-| 564-nji madda | [art-564.md](art-564.md) | 0 |  |
-| 565-nji madda | [art-565.md](art-565.md) | 0 |  |
-| 566-nji madda | [art-566.md](art-566.md) | 0 |  |
-| 567-nji madda | [art-567.md](art-567.md) | 0 |  |
-| 568-nji madda | [art-568.md](art-568.md) | 0 |  |
-| 569-nji madda | [art-569.md](art-569.md) | 0 |  |
-| 570-nji madda | [art-570.md](art-570.md) | 0 |  |
-| 571-nji madda | [art-571.md](art-571.md) | 0 |  |
-| 572-nji madda | [art-572.md](art-572.md) | 0 |  |
-| 573-nji madda | [art-573.md](art-573.md) | 0 |  |
-| 574-nji madda | [art-574.md](art-574.md) | 0 |  |
-| 575-nji madda | [art-575.md](art-575.md) | 0 |  |
-| 576-nji madda | [art-576.md](art-576.md) | 0 |  |
-| 577-nji madda | [art-577.md](art-577.md) | 0 |  |
-| 578-nji madda | [art-578.md](art-578.md) | 0 |  |
-| 579-nji madda | [art-579.md](art-579.md) | 0 |  |
-| 580-nji madda | [art-580.md](art-580.md) | 0 |  |
-| 581-nji madda | [art-581.md](art-581.md) | 0 |  |
-| 582-nji madda | [art-582.md](art-582.md) | 0 |  |
-| 583-nji madda | [art-583.md](art-583.md) | 0 |  |
-| 584-nji madda | [art-584.md](art-584.md) | 0 |  |
-| 585-nji madda | [art-585.md](art-585.md) | 0 |  |
-| 586-nji madda | [art-586.md](art-586.md) | 0 |  |
-| 587-nji madda | [art-587.md](art-587.md) | 0 |  |
-| 588-nji madda | [art-588.md](art-588.md) | 0 |  |
-| 589-nji madda | [art-589.md](art-589.md) | 0 |  |
-| 590-nji madda | [art-590.md](art-590.md) | 0 |  |
-| 591-nji madda | [art-591.md](art-591.md) | 0 |  |
-| 592-nji madda | [art-592.md](art-592.md) | 0 |  |
-| 593-nji madda | [art-593.md](art-593.md) | 0 |  |
-| 594-nji madda | [art-594.md](art-594.md) | 0 |  |
-| 595-nji madda | [art-595.md](art-595.md) | 0 |  |
-| 596-nji madda | [art-596.md](art-596.md) | 0 |  |
-| 597-nji madda | [art-597.md](art-597.md) | 0 |  |
-| 598-nji madda | [art-598.md](art-598.md) | 0 |  |
-| 599-nji madda | [art-599.md](art-599.md) | 0 |  |
-| 600-nji madda | [art-600.md](art-600.md) | 0 |  |
-| 601-nji madda | [art-601.md](art-601.md) | 0 |  |
-| 602-nji madda | [art-602.md](art-602.md) | 0 |  |
-| 603-nji madda | [art-603.md](art-603.md) | 0 |  |
-| 604-nji madda | [art-604.md](art-604.md) | 0 |  |
-| 605-nji madda | [art-605.md](art-605.md) | 0 |  |
-| 606-nji madda | [art-606.md](art-606.md) | 0 |  |
-| 607-nji madda | [art-607.md](art-607.md) | 0 |  |
-| 608-nji madda | [art-608.md](art-608.md) | 0 |  |
-| 609-nji madda | [art-609.md](art-609.md) | 0 |  |
-| 610-nji madda | [art-610.md](art-610.md) | 0 |  |
-| 611-nji madda | [art-611.md](art-611.md) | 0 |  |
-| 612-nji madda | [art-612.md](art-612.md) | 0 |  |
-| 613-nji madda | [art-613.md](art-613.md) | 0 |  |
-| 614-nji madda | [art-614.md](art-614.md) | 0 |  |
-| 615-nji madda | [art-615.md](art-615.md) | 0 |  |
-| 616-nji madda | [art-616.md](art-616.md) | 0 |  |
-| 617-nji madda | [art-617.md](art-617.md) | 0 |  |
-| 618-nji madda | [art-618.md](art-618.md) | 0 |  |
-| 619-nji madda | [art-619.md](art-619.md) | 0 |  |
-| 620-nji madda | [art-620.md](art-620.md) | 0 |  |
-| 621-nji madda | [art-621.md](art-621.md) | 0 |  |
-| 622-nji madda | [art-622.md](art-622.md) | 0 |  |
-| 623-nji madda | [art-623.md](art-623.md) | 0 |  |
-| 624-nji madda | [art-624.md](art-624.md) | 0 |  |
-| 625-nji madda | [art-625.md](art-625.md) | 0 |  |
-| 626-nji madda | [art-626.md](art-626.md) | 0 |  |
-| 627-nji madda | [art-627.md](art-627.md) | 0 |  |
-| 628-nji madda | [art-628.md](art-628.md) | 0 |  |
-| 629-nji madda | [art-629.md](art-629.md) | 0 |  |
-| 630-nji madda | [art-630.md](art-630.md) | 0 |  |
-| 631-nji madda | [art-631.md](art-631.md) | 0 |  |
-| 632-nji madda | [art-632.md](art-632.md) | 0 |  |
-| 633-nji madda | [art-633.md](art-633.md) | 0 |  |
-| 634-nji madda | [art-634.md](art-634.md) | 0 |  |
-| 635-nji madda | [art-635.md](art-635.md) | 0 |  |
-| 636-nji madda | [art-636.md](art-636.md) | 0 |  |
-| 637-nji madda | [art-637.md](art-637.md) | 0 |  |
-| 638-nji madda | [art-638.md](art-638.md) | 0 |  |
-| 639-nji madda | [art-639.md](art-639.md) | 0 |  |
-| 640-nji madda | [art-640.md](art-640.md) | 0 |  |
-| 641-nji madda | [art-641.md](art-641.md) | 0 |  |
-| 642-nji madda | [art-642.md](art-642.md) | 0 |  |
-| 643-nji madda | [art-643.md](art-643.md) | 0 |  |
-| 644-nji madda | [art-644.md](art-644.md) | 0 |  |
-| 645-nji madda | [art-645.md](art-645.md) | 0 |  |
-| 646-nji madda | [art-646.md](art-646.md) | 0 |  |
-| 647-nji madda | [art-647.md](art-647.md) | 0 |  |
-| 648-nji madda | [art-648.md](art-648.md) | 0 |  |
-| 649-nji madda | [art-649.md](art-649.md) | 0 |  |
-| 650-nji madda | [art-650.md](art-650.md) | 0 |  |
-| 651-nji madda | [art-651.md](art-651.md) | 0 |  |
-| 652-nji madda | [art-652.md](art-652.md) | 0 |  |
-| 653-nji madda | [art-653.md](art-653.md) | 0 |  |
-| 654-nji madda | [art-654.md](art-654.md) | 0 |  |
-| 655-nji madda | [art-655.md](art-655.md) | 0 |  |
-| 656-nji madda | [art-656.md](art-656.md) | 0 |  |
-| 657-nji madda | [art-657.md](art-657.md) | 0 |  |
-| 658-nji madda | [art-658.md](art-658.md) | 0 |  |
-| 659-nji madda | [art-659.md](art-659.md) | 0 |  |
-| 660-nji madda | [art-660.md](art-660.md) | 0 |  |
-| 661-nji madda | [art-661.md](art-661.md) | 0 |  |
-| 662-nji madda | [art-662.md](art-662.md) | 0 |  |
-| 663-nji madda | [art-663.md](art-663.md) | 0 |  |
-| 664-nji madda | [art-664.md](art-664.md) | 0 |  |
-| 665-nji madda | [art-665.md](art-665.md) | 0 |  |
-| 666-nji madda | [art-666.md](art-666.md) | 0 |  |
-| 667-nji madda | [art-667.md](art-667.md) | 0 |  |
-| 668-nji madda | [art-668.md](art-668.md) | 0 |  |
-| 669-nji madda | [art-669.md](art-669.md) | 0 |  |
-| 670-nji madda | [art-670.md](art-670.md) | 0 |  |
-| 671-nji madda | [art-671.md](art-671.md) | 0 |  |
-| 672-nji madda | [art-672.md](art-672.md) | 0 |  |
-| 673-nji madda | [art-673.md](art-673.md) | 0 |  |
-| 674-nji madda | [art-674.md](art-674.md) | 0 |  |
-| 675-nji madda | [art-675.md](art-675.md) | 0 |  |
-| 676-nji madda | [art-676.md](art-676.md) | 0 |  |
-| 677-nji madda | [art-677.md](art-677.md) | 0 |  |
-| 678-nji madda | [art-678.md](art-678.md) | 0 |  |
-| 679-nji madda | [art-679.md](art-679.md) | 0 |  |
-| 680-nji madda | [art-680.md](art-680.md) | 0 |  |
-| 681-nji madda | [art-681.md](art-681.md) | 0 |  |
-| 682-nji madda | [art-682.md](art-682.md) | 0 |  |
-| 683-nji madda | [art-683.md](art-683.md) | 0 |  |
-| 684-nji madda | [art-684.md](art-684.md) | 0 |  |
-| 685-nji madda | [art-685.md](art-685.md) | 0 |  |
-| 686-nji madda | [art-686.md](art-686.md) | 0 |  |
-| 687-nji madda | [art-687.md](art-687.md) | 0 |  |
-| 688-nji madda | [art-688.md](art-688.md) | 0 |  |
-| 689-nji madda | [art-689.md](art-689.md) | 0 |  |
-| 690-nji madda | [art-690.md](art-690.md) | 0 |  |
-| 691-nji madda | [art-691.md](art-691.md) | 0 |  |
-| 692-nji madda | [art-692.md](art-692.md) | 0 |  |
-| 693-nji madda | [art-693.md](art-693.md) | 0 |  |
-| 694-nji madda | [art-694.md](art-694.md) | 0 |  |
-| 695-nji madda | [art-695.md](art-695.md) | 0 |  |
-| 696-nji madda | [art-696.md](art-696.md) | 0 |  |
-| 697-nji madda | [art-697.md](art-697.md) | 0 |  |
-| 698-nji madda | [art-698.md](art-698.md) | 0 |  |
-| 699-nji madda | [art-699.md](art-699.md) | 0 |  |
-| 700-nji madda | [art-700.md](art-700.md) | 0 |  |
-| 701-nji madda | [art-701.md](art-701.md) | 0 |  |
-| 702-nji madda | [art-702.md](art-702.md) | 0 |  |
-| 703-nji madda | [art-703.md](art-703.md) | 0 |  |
-| 704-nji madda | [art-704.md](art-704.md) | 0 |  |
-| 705-nji madda | [art-705.md](art-705.md) | 0 |  |
-| 706-nji madda | [art-706.md](art-706.md) | 0 |  |
-| 707-nji madda | [art-707.md](art-707.md) | 0 |  |
-| 708-nji madda | [art-708.md](art-708.md) | 0 |  |
-| 709-nji madda | [art-709.md](art-709.md) | 0 |  |
-| 710-nji madda | [art-710.md](art-710.md) | 0 |  |
-| 711-nji madda | [art-711.md](art-711.md) | 0 |  |
-| 712-nji madda | [art-712.md](art-712.md) | 0 |  |
-| 713-nji madda | [art-713.md](art-713.md) | 0 |  |
-| 714-nji madda | [art-714.md](art-714.md) | 0 |  |
-| 715-nji madda | [art-715.md](art-715.md) | 0 |  |
-| 716-nji madda | [art-716.md](art-716.md) | 0 |  |
-| 717-nji madda | [art-717.md](art-717.md) | 0 |  |
-| 718-nji madda | [art-718.md](art-718.md) | 0 |  |
-| 719-nji madda | [art-719.md](art-719.md) | 0 |  |
-| 720-nji madda | [art-720.md](art-720.md) | 0 |  |
-| 721-nji madda | [art-721.md](art-721.md) | 0 |  |
-| 722-nji madda | [art-722.md](art-722.md) | 0 |  |
-| 723-nji madda | [art-723.md](art-723.md) | 0 |  |
-| 724-nji madda | [art-724.md](art-724.md) | 0 |  |
-| 725-nji madda | [art-725.md](art-725.md) | 0 |  |
-| 726-nji madda | [art-726.md](art-726.md) | 0 |  |
-| 727-nji madda | [art-727.md](art-727.md) | 0 |  |
-| 728-nji madda | [art-728.md](art-728.md) | 0 |  |
-| 729-nji madda | [art-729.md](art-729.md) | 0 |  |
-| 730-nji madda | [art-730.md](art-730.md) | 0 |  |
-| 731-nji madda | [art-731.md](art-731.md) | 0 |  |
-| 732-nji madda | [art-732.md](art-732.md) | 0 |  |
-| 733-nji madda | [art-733.md](art-733.md) | 0 |  |
-| 734-nji madda | [art-734.md](art-734.md) | 0 |  |
-| 735-nji madda | [art-735.md](art-735.md) | 0 |  |
-| 736-nji madda | [art-736.md](art-736.md) | 0 |  |
-| 737-nji madda | [art-737.md](art-737.md) | 0 |  |
-| 738-nji madda | [art-738.md](art-738.md) | 0 |  |
-| 739-nji madda | [art-739.md](art-739.md) | 0 |  |
-| 740-nji madda | [art-740.md](art-740.md) | 0 |  |
-| 741-nji madda | [art-741.md](art-741.md) | 0 |  |
-| 742-nji madda | [art-742.md](art-742.md) | 0 |  |
-| 743-nji madda | [art-743.md](art-743.md) | 0 |  |
-| 744-nji madda | [art-744.md](art-744.md) | 0 |  |
-| 745-nji madda | [art-745.md](art-745.md) | 0 |  |
-| 746-nji madda | [art-746.md](art-746.md) | 0 |  |
-| 747-nji madda | [art-747.md](art-747.md) | 0 |  |
-| 748-nji madda | [art-748.md](art-748.md) | 0 |  |
-| 749-nji madda | [art-749.md](art-749.md) | 0 |  |
-| 750-nji madda | [art-750.md](art-750.md) | 0 |  |
-| 751-nji madda | [art-751.md](art-751.md) | 0 |  |
-| 752-nji madda | [art-752.md](art-752.md) | 0 |  |
-| 753-nji madda | [art-753.md](art-753.md) | 0 |  |
-| 754-nji madda | [art-754.md](art-754.md) | 0 |  |
-| 755-nji madda | [art-755.md](art-755.md) | 0 |  |
-| 756-nji madda | [art-756.md](art-756.md) | 0 |  |
-| 757-nji madda | [art-757.md](art-757.md) | 0 |  |
-| 758-nji madda | [art-758.md](art-758.md) | 0 |  |
-| 759-nji madda | [art-759.md](art-759.md) | 0 |  |
-| 760-nji madda | [art-760.md](art-760.md) | 0 |  |
-| 761-nji madda | [art-761.md](art-761.md) | 0 |  |
-| 762-nji madda | [art-762.md](art-762.md) | 0 |  |
-| 763-nji madda | [art-763.md](art-763.md) | 0 |  |
-| 764-nji madda | [art-764.md](art-764.md) | 0 |  |
-| 765-nji madda | [art-765.md](art-765.md) | 0 |  |
-| 766-nji madda | [art-766.md](art-766.md) | 0 |  |
-| 767-nji madda | [art-767.md](art-767.md) | 0 |  |
-| 768-nji madda | [art-768.md](art-768.md) | 0 |  |
-| 769-nji madda | [art-769.md](art-769.md) | 0 |  |
-| 770-nji madda | [art-770.md](art-770.md) | 0 |  |
-| 771-nji madda | [art-771.md](art-771.md) | 0 |  |
-| 772-nji madda | [art-772.md](art-772.md) | 0 |  |
-| 773-nji madda | [art-773.md](art-773.md) | 0 |  |
-| 774-nji madda | [art-774.md](art-774.md) | 0 |  |
-| 775-nji madda | [art-775.md](art-775.md) | 0 |  |
-| 776-nji madda | [art-776.md](art-776.md) | 0 |  |
-| 777-nji madda | [art-777.md](art-777.md) | 0 |  |
-| 778-nji madda | [art-778.md](art-778.md) | 0 |  |
-| 779-nji madda | [art-779.md](art-779.md) | 0 |  |
-| 780-nji madda | [art-780.md](art-780.md) | 0 |  |
-| 781-nji madda | [art-781.md](art-781.md) | 0 |  |
-| 782-nji madda | [art-782.md](art-782.md) | 0 |  |
-| 783-nji madda | [art-783.md](art-783.md) | 0 |  |
-| 784-nji madda | [art-784.md](art-784.md) | 0 |  |
-| 785-nji madda | [art-785.md](art-785.md) | 0 |  |
-| 786-nji madda | [art-786.md](art-786.md) | 0 |  |
-| 787-nji madda | [art-787.md](art-787.md) | 0 |  |
-| 788-nji madda | [art-788.md](art-788.md) | 0 |  |
-| 789-nji madda | [art-789.md](art-789.md) | 0 |  |
-| 790-nji madda | [art-790.md](art-790.md) | 0 |  |
-| 791-nji madda | [art-791.md](art-791.md) | 0 |  |
-| 792-nji madda | [art-792.md](art-792.md) | 0 |  |
-| 793-nji madda | [art-793.md](art-793.md) | 0 |  |
-| 794-nji madda | [art-794.md](art-794.md) | 0 |  |
-| 795-nji madda | [art-795.md](art-795.md) | 0 |  |
-| 796-nji madda | [art-796.md](art-796.md) | 0 |  |
-| 797-nji madda | [art-797.md](art-797.md) | 0 |  |
-| 798-nji madda | [art-798.md](art-798.md) | 0 |  |
-| 799-nji madda | [art-799.md](art-799.md) | 0 |  |
-| 800-nji madda | [art-800.md](art-800.md) | 0 |  |
-| 801-nji madda | [art-801.md](art-801.md) | 0 |  |
-| 802-nji madda | [art-802.md](art-802.md) | 0 |  |
-| 803-nji madda | [art-803.md](art-803.md) | 0 |  |
-| 804-nji madda | [art-804.md](art-804.md) | 0 |  |
-| 805-nji madda | [art-805.md](art-805.md) | 0 |  |
-| 806-nji madda | [art-806.md](art-806.md) | 0 |  |
-| 807-nji madda | [art-807.md](art-807.md) | 0 |  |
-| 808-nji madda | [art-808.md](art-808.md) | 0 |  |
-| 809-nji madda | [art-809.md](art-809.md) | 0 |  |
-| 810-nji madda | [art-810.md](art-810.md) | 0 |  |
-| 811-nji madda | [art-811.md](art-811.md) | 0 |  |
-| 812-nji madda | [art-812.md](art-812.md) | 0 |  |
-| 813-nji madda | [art-813.md](art-813.md) | 0 |  |
-| 814-nji madda | [art-814.md](art-814.md) | 0 |  |
-| 815-nji madda | [art-815.md](art-815.md) | 0 |  |
-| 816-nji madda | [art-816.md](art-816.md) | 0 |  |
-| 817-nji madda | [art-817.md](art-817.md) | 0 |  |
-| 818-nji madda | [art-818.md](art-818.md) | 0 |  |
-| 819-nji madda | [art-819.md](art-819.md) | 0 |  |
-| 820-nji madda | [art-820.md](art-820.md) | 0 |  |
-| 821-nji madda | [art-821.md](art-821.md) | 0 |  |
-| 822-nji madda | [art-822.md](art-822.md) | 0 |  |
-| 823-nji madda | [art-823.md](art-823.md) | 0 |  |
-| 824-nji madda | [art-824.md](art-824.md) | 0 |  |
-| 825-nji madda | [art-825.md](art-825.md) | 0 |  |
-| 826-nji madda | [art-826.md](art-826.md) | 0 |  |
-| 827-nji madda | [art-827.md](art-827.md) | 0 |  |
-| 828-nji madda | [art-828.md](art-828.md) | 0 |  |
-| 829-nji madda | [art-829.md](art-829.md) | 0 |  |
-| 830-nji madda | [art-830.md](art-830.md) | 0 |  |
-| 831-nji madda | [art-831.md](art-831.md) | 0 |  |
-| 832-nji madda | [art-832.md](art-832.md) | 0 |  |
-| 833-nji madda | [art-833.md](art-833.md) | 0 |  |
-| 834-nji madda | [art-834.md](art-834.md) | 0 |  |
-| 835-nji madda | [art-835.md](art-835.md) | 0 |  |
-| 836-nji madda | [art-836.md](art-836.md) | 0 |  |
-| 837-nji madda | [art-837.md](art-837.md) | 0 |  |
-| 838-nji madda | [art-838.md](art-838.md) | 0 |  |
-| 839-nji madda | [art-839.md](art-839.md) | 0 |  |
-| 840-nji madda | [art-840.md](art-840.md) | 0 |  |
-| 841-nji madda | [art-841.md](art-841.md) | 0 |  |
-| 842-nji madda | [art-842.md](art-842.md) | 0 |  |
-| 843-nji madda | [art-843.md](art-843.md) | 0 |  |
-| 844-nji madda | [art-844.md](art-844.md) | 0 |  |
-| 845-nji madda | [art-845.md](art-845.md) | 0 |  |
-| 846-nji madda | [art-846.md](art-846.md) | 0 |  |
-| 847-nji madda | [art-847.md](art-847.md) | 0 |  |
-| 848-nji madda | [art-848.md](art-848.md) | 0 |  |
-| 849-nji madda | [art-849.md](art-849.md) | 0 |  |
-| 850-nji madda | [art-850.md](art-850.md) | 0 |  |
-| 851-nji madda | [art-851.md](art-851.md) | 0 |  |
-| 852-nji madda | [art-852.md](art-852.md) | 0 |  |
-| 853-nji madda | [art-853.md](art-853.md) | 0 |  |
-| 854-nji madda | [art-854.md](art-854.md) | 0 |  |
-| 855-nji madda | [art-855.md](art-855.md) | 0 |  |
-| 856-nji madda | [art-856.md](art-856.md) | 0 |  |
-| 857-nji madda | [art-857.md](art-857.md) | 0 |  |
-| 858-nji madda | [art-858.md](art-858.md) | 0 |  |
-| 859-nji madda | [art-859.md](art-859.md) | 0 |  |
-| 860-nji madda | [art-860.md](art-860.md) | 0 |  |
-| 861-nji madda | [art-861.md](art-861.md) | 0 |  |
-| 862-nji madda | [art-862.md](art-862.md) | 0 |  |
-| 863-nji madda | [art-863.md](art-863.md) | 0 |  |
-| 864-nji madda | [art-864.md](art-864.md) | 0 |  |
-| 865-nji madda | [art-865.md](art-865.md) | 0 |  |
-| 866-nji madda | [art-866.md](art-866.md) | 0 |  |
-| 867-nji madda | [art-867.md](art-867.md) | 0 |  |
-| 868-nji madda | [art-868.md](art-868.md) | 0 |  |
-| 869-nji madda | [art-869.md](art-869.md) | 0 |  |
-| 870-nji madda | [art-870.md](art-870.md) | 0 |  |
-| 871-nji madda | [art-871.md](art-871.md) | 0 |  |
-| 872-nji madda | [art-872.md](art-872.md) | 0 |  |
-| 873-nji madda | [art-873.md](art-873.md) | 0 |  |
-| 874-nji madda | [art-874.md](art-874.md) | 0 |  |
-| 875-nji madda | [art-875.md](art-875.md) | 0 |  |
-| 876-nji madda | [art-876.md](art-876.md) | 0 |  |
-| 877-nji madda | [art-877.md](art-877.md) | 0 |  |
-| 878-nji madda | [art-878.md](art-878.md) | 0 |  |
-| 879-nji madda | [art-879.md](art-879.md) | 0 |  |
-| 880-nji madda | [art-880.md](art-880.md) | 0 |  |
-| 881-nji madda | [art-881.md](art-881.md) | 0 |  |
-| 882-nji madda | [art-882.md](art-882.md) | 0 |  |
-| 883-nji madda | [art-883.md](art-883.md) | 0 |  |
-| 884-nji madda | [art-884.md](art-884.md) | 0 |  |
-| 885-nji madda | [art-885.md](art-885.md) | 0 |  |
-| 886-nji madda | [art-886.md](art-886.md) | 0 |  |
-| 887-nji madda | [art-887.md](art-887.md) | 0 |  |
-| 888-nji madda | [art-888.md](art-888.md) | 0 |  |
-| 889-nji madda | [art-889.md](art-889.md) | 0 |  |
-| 890-nji madda | [art-890.md](art-890.md) | 0 |  |
-| 891-nji madda | [art-891.md](art-891.md) | 0 |  |
-| 892-nji madda | [art-892.md](art-892.md) | 0 |  |
-| 893-nji madda | [art-893.md](art-893.md) | 0 |  |
-| 894-nji madda | [art-894.md](art-894.md) | 0 |  |
-| 895-nji madda | [art-895.md](art-895.md) | 0 |  |
-| 896-nji madda | [art-896.md](art-896.md) | 0 |  |
-| 897-nji madda | [art-897.md](art-897.md) | 0 |  |
-| 898-nji madda | [art-898.md](art-898.md) | 0 |  |
-| 899-nji madda | [art-899.md](art-899.md) | 0 |  |
-| 900-nji madda | [art-900.md](art-900.md) | 0 |  |
-| 901-nji madda | [art-901.md](art-901.md) | 0 |  |
-| 902-nji madda | [art-902.md](art-902.md) | 0 |  |
-| 903-nji madda | [art-903.md](art-903.md) | 0 |  |
-| 904-nji madda | [art-904.md](art-904.md) | 0 |  |
-| 905-nji madda | [art-905.md](art-905.md) | 0 |  |
-| 906-nji madda | [art-906.md](art-906.md) | 0 |  |
-| 907-nji madda | [art-907.md](art-907.md) | 0 |  |
-| 908-nji madda | [art-908.md](art-908.md) | 0 |  |
-| 909-nji madda | [art-909.md](art-909.md) | 0 |  |
-| 910-nji madda | [art-910.md](art-910.md) | 0 |  |
-| 911-nji madda | [art-911.md](art-911.md) | 0 |  |
-| 912-nji madda | [art-912.md](art-912.md) | 0 |  |
-| 913-nji madda | [art-913.md](art-913.md) | 0 |  |
-| 914-nji madda | [art-914.md](art-914.md) | 0 |  |
-| 915-nji madda | [art-915.md](art-915.md) | 0 |  |
-| 916-nji madda | [art-916.md](art-916.md) | 0 |  |
-| 917-nji madda | [art-917.md](art-917.md) | 0 |  |
-| 918-nji madda | [art-918.md](art-918.md) | 0 |  |
-| 919-nji madda | [art-919.md](art-919.md) | 0 |  |
-| 920-nji madda | [art-920.md](art-920.md) | 0 |  |
-| 921-nji madda | [art-921.md](art-921.md) | 0 |  |
-| 922-nji madda | [art-922.md](art-922.md) | 0 |  |
-| 923-nji madda | [art-923.md](art-923.md) | 0 |  |
-| 924-nji madda | [art-924.md](art-924.md) | 0 |  |
-| 925-nji madda | [art-925.md](art-925.md) | 0 |  |
-| 926-nji madda | [art-926.md](art-926.md) | 0 |  |
-| 927-nji madda | [art-927.md](art-927.md) | 0 |  |
-| 928-nji madda | [art-928.md](art-928.md) | 0 |  |
-| 929-nji madda | [art-929.md](art-929.md) | 0 |  |
-| 930-nji madda | [art-930.md](art-930.md) | 0 |  |
-| 931-nji madda | [art-931.md](art-931.md) | 0 |  |
-| 932-nji madda | [art-932.md](art-932.md) | 0 |  |
-| 933-nji madda | [art-933.md](art-933.md) | 0 |  |
-| 934-nji madda | [art-934.md](art-934.md) | 0 |  |
-| 935-nji madda | [art-935.md](art-935.md) | 0 |  |
-| 936-nji madda | [art-936.md](art-936.md) | 0 |  |
-| 937-nji madda | [art-937.md](art-937.md) | 0 |  |
-| 938-nji madda | [art-938.md](art-938.md) | 0 |  |
-| 939-nji madda | [art-939.md](art-939.md) | 0 |  |
-| 940-nji madda | [art-940.md](art-940.md) | 0 |  |
-| 941-nji madda | [art-941.md](art-941.md) | 0 |  |
-| 942-nji madda | [art-942.md](art-942.md) | 0 |  |
-| 943-nji madda | [art-943.md](art-943.md) | 0 |  |
-| 944-nji madda | [art-944.md](art-944.md) | 0 |  |
-| 945-nji madda | [art-945.md](art-945.md) | 0 |  |
-| 946-nji madda | [art-946.md](art-946.md) | 0 |  |
-| 947-nji madda | [art-947.md](art-947.md) | 0 |  |
-| 948-nji madda | [art-948.md](art-948.md) | 0 |  |
-| 949-nji madda | [art-949.md](art-949.md) | 0 |  |
-| 950-nji madda | [art-950.md](art-950.md) | 0 |  |
-| 951-nji madda | [art-951.md](art-951.md) | 0 |  |
-| 952-nji madda | [art-952.md](art-952.md) | 0 |  |
-| 953-nji madda | [art-953.md](art-953.md) | 0 |  |
-| 954-nji madda | [art-954.md](art-954.md) | 0 |  |
-| 955-nji madda | [art-955.md](art-955.md) | 0 |  |
-| 956-nji madda | [art-956.md](art-956.md) | 0 |  |
-| 957-nji madda | [art-957.md](art-957.md) | 0 |  |
-| 958-nji madda | [art-958.md](art-958.md) | 0 |  |
-| 959-nji madda | [art-959.md](art-959.md) | 0 |  |
-| 960-nji madda | [art-960.md](art-960.md) | 0 |  |
-| 961-nji madda | [art-961.md](art-961.md) | 0 |  |
-| 962-nji madda | [art-962.md](art-962.md) | 0 |  |
-| 963-nji madda | [art-963.md](art-963.md) | 0 |  |
-| 964-nji madda | [art-964.md](art-964.md) | 0 |  |
-| 965-nji madda | [art-965.md](art-965.md) | 0 |  |
-| 966-nji madda | [art-966.md](art-966.md) | 0 |  |
-| 967-nji madda | [art-967.md](art-967.md) | 0 |  |
-| 968-nji madda | [art-968.md](art-968.md) | 0 |  |
-| 969-nji madda | [art-969.md](art-969.md) | 0 |  |
-| 970-nji madda | [art-970.md](art-970.md) | 0 |  |
-| 971-nji madda | [art-971.md](art-971.md) | 0 |  |
-| 972-nji madda | [art-972.md](art-972.md) | 0 |  |
-| 973-nji madda | [art-973.md](art-973.md) | 0 |  |
-| 974-nji madda | [art-974.md](art-974.md) | 0 |  |
-| 975-nji madda | [art-975.md](art-975.md) | 0 |  |
-| 976-nji madda | [art-976.md](art-976.md) | 0 |  |
-| 977-nji madda | [art-977.md](art-977.md) | 0 |  |
-| 978-nji madda | [art-978.md](art-978.md) | 0 |  |
-| 979-nji madda | [art-979.md](art-979.md) | 0 |  |
-| 980-nji madda | [art-980.md](art-980.md) | 0 |  |
-| 981-nji madda | [art-981.md](art-981.md) | 0 |  |
-| 982-nji madda | [art-982.md](art-982.md) | 0 |  |
-| 983-nji madda | [art-983.md](art-983.md) | 0 |  |
-| 984-nji madda | [art-984.md](art-984.md) | 0 |  |
-| 985-nji madda | [art-985.md](art-985.md) | 0 |  |
-| 986-nji madda | [art-986.md](art-986.md) | 0 |  |
-| 987-nji madda | [art-987.md](art-987.md) | 0 |  |
-| 988-nji madda | [art-988.md](art-988.md) | 0 |  |
-| 989-nji madda | [art-989.md](art-989.md) | 0 |  |
-| 990-nji madda | [art-990.md](art-990.md) | 0 |  |
-| 991-nji madda | [art-991.md](art-991.md) | 0 |  |
-| 992-nji madda | [art-992.md](art-992.md) | 0 |  |
-| 993-nji madda | [art-993.md](art-993.md) | 0 |  |
-| 994-nji madda | [art-994.md](art-994.md) | 0 |  |
-| 995-nji madda | [art-995.md](art-995.md) | 0 |  |
-| 996-nji madda | [art-996.md](art-996.md) | 0 |  |
-| 997-nji madda | [art-997.md](art-997.md) | 0 |  |
-| 998-nji madda | [art-998.md](art-998.md) | 0 |  |
-| 999-nji madda | [art-999.md](art-999.md) | 0 |  |
-| Bölümler we baplar | [bolumler.md](bolumler.md) | 0 |  |
-| Preambula | [preambula.md](preambula.md) | 0 |  |
+Gol çekilen (signed): 2025-06-28, № 162-VII
+
+Üýtgetmeler (amendment notes on the page): ýok (none)
+
+| Faýl | Madda |
+| --- | --- |
+| [giris](giris.md) | TÜRKMENISTANYŇ KANUNY |
+| [art-001](art-001.md) | 1-nji madda. Türkmenistanyň Raýat kodeksini tassyklamaly. |
+| [art-002](art-002.md) | 2-nji madda. Türkmenistanyň Raýat kodeksini 2026-njy ýylyň 1-nji ýanwaryndan herekete girizmeli. |
+| [art-003](art-003.md) | 3-nji madda. Şu Kanunyň herekete girizilen gününden şulary güýjüni ýitiren diýip ykrar etmeli: |
+| [art-004](art-004.md) | 4-nji madda. Türkmenistanyň Raýat kodeksi şu Kodeks herekete girizilenden soň ýüze çykan gatnaşyklara degişli edilýär. |
+| [art-005](art-005.md) | 5-nji madda. Iş dolanyşygynyň adatlary |
+| [art-006](art-006.md) | 6-nji madda. Raýat kanunçylygynyň analogiýa boýunça ulanylmagy |
+| [art-007](art-007.md) | 7-nji madda. Raýat kanunçylygy we halkara şertnamalary |
+| [art-008](art-008.md) | 8-nji madda. Raýat hukuklarynyň we borçlarynyň ýüze çykmagynyň esaslary |
+| [art-009](art-009.md) | 9-nji madda. Raýat hukuklaryny amala aşyrmak |
+| [art-010](art-010.md) | 10-nji madda. Raýat hukuklarynyň kazyýet üsti bilen goralmagy |
+| [art-011](art-011.md) | 11-nji madda. Raýat hukuklaryny goramagyň usullary |
+| [art-012](art-012.md) | 12-nji madda. Kanunçylyga laýyk gelmeýän namanyň hakyky däl diýlip ykrar edilmegi |
+| [art-013](art-013.md) | 13-nji madda. Raýat hukuklaryny öz-özüň goramak |
+| [art-014](art-014.md) | 14-nji madda. Ýetirilen zyýanlaryň öwezini dolmak |
+| [art-015](art-015.md) | 15-nji madda. Şahsy emläkleýin däl hukuklary we beýleki maddy däl eşretleri goramak |
+| [art-016](art-016.md) | 16-nji madda. At-abraýy, mertebäni we iş abraýy goramak |
+| [art-017](art-017.md) | 17-nji madda. Özüniň şekiliniň suratlandyrylmagyna bolan hukugy goramak |
+| [art-018](art-018.md) | 18-nji madda. Şahsy durmuşyň syryny goramaga bolan hukuk |
+| [art-019](art-019.md) | 19-nji madda. Fiziki şahs diýen düşünje |
+| [art-020](art-020.md) | 20-nji madda. Fiziki şahsyň hukuk ukyby |
+| [art-021](art-021.md) | 21-nji madda. Fiziki şahsyň ady |
+| [art-022](art-022.md) | 22-nji madda. Fiziki şahsyň ýaşaýan ýeri |
+| [art-023](art-023.md) | 23-nji madda. Fiziki şahsyň kämillik ukyby |
+| [art-024](art-024.md) | 24-nji madda. Hukuk ukybyndan we kämillik ukybyndan mahrum etmäge we |
+| [art-025](art-025.md) | 25-nji madda. Kämillik ýaşyna ýetmedikleriň çäklendirilen kämillik ukyby |
+| [art-026](art-026.md) | 26-nji madda. Fiziki şahsy kämillik ukyby ýok diýip ykrar etmek |
+| [art-027](art-027.md) | 27-nji madda. Fiziki şahsyň kämillik ukybyny çäklendirmek |
+| [art-028](art-028.md) | 28-nji madda. Fiziki şahsyň telekeçilik işi |
+| [art-029](art-029.md) | 29-nji madda. Fiziki şahsyň emläkleýin jogapkärçiligi |
+| [art-030](art-030.md) | 30-nji madda. Hususy telekeçiniň batyp galmagy |
+| [art-031](art-031.md) | 31-nji madda. Hossarlyk we howandarlyk |
+| [art-032](art-032.md) | 32-nji madda. Hossarlyk |
+| [art-033](art-033.md) | 33-nji madda. Howandarlyk |
+| [art-034](art-034.md) | 34-nji madda. Hossarlyk we howandarlyk edaralary |
+| [art-035](art-035.md) | 35-nji madda. Hossarlar we howandarlar |
+| [art-036](art-036.md) | 36-nji madda. Hossarlaryň we howandarlaryň öz borçlaryny ýerine ýetirmegi |
+| [art-037](art-037.md) | 37-nji madda. Hossarlykda ýa-da howandarlykda bolýan fiziki şahsyň emlägine ygtyýarlyk etmek |
+| [art-038](art-038.md) | 38-nji madda. Hossarlykda ýa-da howandarlykda bolýan şahslaryň eýeçiligini ynançly dolandyrmak |
+| [art-039](art-039.md) | 39-nji madda. Hossarlary we howandarlary öz borçlaryny ýerine ýetirmekden |
+| [art-040](art-040.md) | 40-nji madda. Hossarlygyň we howandarlygyň bes edilmegi |
+| [art-041](art-041.md) | 41-nji madda. Kämillik ukyby bolan fiziki şahslara penakärlik (patronaž) |
+| [art-042](art-042.md) | 42-nji madda. Fiziki şahsy nam-nyşansyz giden diýip ykrar etmek |
+| [art-043](art-043.md) | 43-nji madda. Fiziki şahsy nam-nyşansyz giden diýip ykrar etmegiň netijeleri |
+| [art-044](art-044.md) | 44-nji madda. Fiziki şahsy nam-nyşansyz giden diýip ykrar etmek hakyndaky çözgüdiň ýatyrylmagy |
+| [art-045](art-045.md) | 45-nji madda. Fiziki şahsy ölen diýip yglan etmek |
+| [art-046](art-046.md) | 46-nji madda. Ölen diýlip yglan edilen fiziki şahsyň gelmeginiň netijeleri |
+| [art-047](art-047.md) | 47-nji madda. Raýat ýagdaýynyň namalaryny döwlet belligine almak |
+| [art-048](art-048.md) | 48-nji madda. Ýuridik şahs diýen düşünje |
+| [art-049](art-049.md) | 49-nji madda. Ýuridik şahsyň hukuk ukyby |
+| [art-050](art-050.md) | 50-nji madda. Telekeçi ýuridik şahslar |
+| [art-051](art-051.md) | 51-nji madda. Telekeçi däl ýuridik şahslar |
+| [art-052](art-052.md) | 52-nji madda. Ýuridik şahslaryň döwlet belligine alynmagy |
+| [art-053](art-053.md) | 53-nji madda. Ýuridik şahsyň esaslandyryş resminamalary |
+| [art-054](art-054.md) | 54-nji madda. Ýuridik şahsyň edaralary |
+| [art-055](art-055.md) | 55-nji madda. Ýuridik şahsyň ady we ýerleşýän ýeri |
+| [art-056](art-056.md) | 56-nji madda. Wekillikler we şahamçalar |
+| [art-057](art-057.md) | 57-nji madda. Jemgyýetçilik birleşiklerini we gaznalaryny döwlet belligine almak |
+| [art-058](art-058.md) | 58-nji madda. Jemgyýetçilik birleşikleriniň we gaznalaryň tertipnamasy |
+| [art-059](art-059.md) | 59-nji madda. Bellige alnyş maglumatlary |
+| [art-060](art-060.md) | 60-nji madda. Üýtgetmeleri bellige almak |
+| [art-061](art-061.md) | 61-nji madda. Jemgyýetçilik birleşikleriniň we gaznalaryň işine döwlet gözegçiligi |
+| [art-062](art-062.md) | 62-nji madda. Ýolbaşçylyk we wekillik |
+| [art-063](art-063.md) | 63-nji madda. Üçünji şahslar bilen gatnaşyklarda ýolbaşçy edaranyň ygtyýarlylygy |
+| [art-064](art-064.md) | 64-nji madda. Jemgyýetçilik birleşiginiň we gaznanyň jogapkärçiligi |
+| [art-065](art-065.md) | 65-nji madda. Jemgyýetçilik birleşiginiň ýa-da gaznanyň işini bes etmek we ýatyrmak |
+| [art-066](art-066.md) | 66-nji madda. Ýolbaşçy edara |
+| [art-067](art-067.md) | 67-nji madda. Umumy ýygnak |
+| [art-068](art-068.md) | 68-nji madda. Toparlar |
+| [art-069](art-069.md) | 69-nji madda. Ýörite edaralar |
+| [art-070](art-070.md) | 70-nji madda. Jemgyýetçilik birleşigine agzalyk |
+| [art-071](art-071.md) | 71-nji madda. Gaznanyň emläginden paý almak hukugy bolan şahslar (destinatorlar) üçin gaznalar |
+| [art-072](art-072.md) | 72-nji madda. Gazna gatanç geçirmegi üpjün etmek borçnamasy |
+| [art-073](art-073.md) | 73-nji madda. Gözegçilik edarasy |
+| [art-074](art-074.md) | 74-nji madda. Gaznanyň maksadyny üýtgetmek |
+| [art-075](art-075.md) | 75-nji madda. Geleşikler diýen düşünje we görnüşleri |
+| [art-076](art-076.md) | 76-nji madda. Erk-islegi bildirmegiň hakykylygy |
+| [art-077](art-077.md) | 77-nji madda. Erk-islegiň bildirilmegine düşündiriş bermek |
+| [art-078](art-078.md) | 78-nji madda. Erk-islegiň mazmunyny belli etmegiň mümkin däldigi |
+| [art-079](art-079.md) | 79-nji madda. Hukuk tertibiniň we ahlaklylygyň esaslaryna garşy gelýän geleşigiň hakyky däldigi |
+| [art-080](art-080.md) | 80-nji madda. Özüniň ýagdaýyndan hyýanatly peýdalanylmagy sebäpli geleşigiň |
+| [art-081](art-081.md) | 81-nji madda. Ýalan we galp geleşikleriň hakyky däldigi |
+| [art-082](art-082.md) | 82-nji madda. Çynlakaý niýetiň ýoklugy |
+| [art-083](art-083.md) | 83-nji madda. Erk-islegiň biderekligi |
+| [art-084](art-084.md) | 84-nji madda. Bellenilen görnüşiň bozulmagy bilen baglaşylan geleşigiň hakyky däldigi |
+| [art-085](art-085.md) | 85-nji madda. Geleşigiň konwersiýasy |
+| [art-086](art-086.md) | 86-nji madda. Geleşigiň hakyky däldigini tassyklamak |
+| [art-087](art-087.md) | 87-nji madda. Geleşigiň bir böleginiň hakyky däldigi |
+| [art-088](art-088.md) | 88-nji madda. Kämillik ýaşyna ýetmedik adamyň baglaşan geleşiginiň hakykylygy |
+| [art-089](art-089.md) | 89-nji madda. Kämillik ýaşyna ýetmedik adam tarapyndan baglaşylan şertnamadan ýüz döndermek |
+| [art-090](art-090.md) | 90-nji madda. Kämillik ýaşyna ýetmedik adamyň hukuga eýe bolmagy |
+| [art-091](art-091.md) | 91-nji madda. Kanuny wekiliň hökmany bolan razylygy bolmazdan kämillik ýaşyna ýetmedik |
+| [art-092](art-092.md) | 92-nji madda. Kämillik ukyby çäklendirilmezden öň baglaşylan geleşige rugsadyň zerurlygy |
+| [art-093](art-093.md) | 93-nji madda. Görnüşiň berjaý edilmegi geleşigiň hakykylygynyň şertidir |
+| [art-094](art-094.md) | 94-nji madda. Geleşigiň görnüşi |
+| [art-095](art-095.md) | 95-nji madda. Gol çekmegi başga şahsa ynanmak |
+| [art-096](art-096.md) | 96-nji madda. Birnäçe resminamany düzmek bilen geleşik baglaşmak |
+| [art-097](art-097.md) | 97-nji madda. Düşünje |
+| [art-098](art-098.md) | 98-nji madda. Pikiriň düýpli bulaşdyrylmagy |
+| [art-099](art-099.md) | 99-nji madda. Erk-islegiň mazmunyna degişli pikiriň bulaşmagy |
+| [art-100](art-100.md) | 100-nji madda. Geleşigiň sebäbindäki pikiriň bulaşmagy |
+| [art-101](art-101.md) | 101-nji madda. Hukukdaky pikiriň bulaşmagy |
+| [art-102](art-102.md) | 102-nji madda. Kontragentiň geleşige razylygy |
+| [art-103](art-103.md) | 103-nji madda. Ownuk ýalňyşlyklar |
+| [art-104](art-104.md) | 104-nji madda. Jedelleşmegiň hakykylygy |
+| [art-105](art-105.md) | 105-nji madda. Araçynyň (dellalyň) ýalňyşy sebäpli pikiriň bulaşdyrylmagy |
+| [art-106](art-106.md) | 106-nji madda. Düşünje |
+| [art-107](art-107.md) | 107-nji madda. Aldaw arkaly baglaşylan geleşigiň hakyky däldigi |
+| [art-108](art-108.md) | 108-nji madda. Aldaw arkaly baglaşylan geleşigiň hakyky däldigini ykrar etmek |
+| [art-109](art-109.md) | 109-nji madda. Üçünji şahsyň aldamagy |
+| [art-110](art-110.md) | 110-nji madda. Jedelleşmegiň möhleti |
+| [art-111](art-111.md) | 111-nji madda. Düşünje |
+| [art-112](art-112.md) | 112-nji madda. Geleşik baglaşan şahs babatda zorluk ulanylmak ýa-da ony ulanmak haýbatyny |
+| [art-113](art-113.md) | 113-nji madda. Zorluk ulanmak ýa-da ony ulanmak haýbatyny atmagyň häsiýeti |
+| [art-114](art-114.md) | 114-nji madda. Ýakyn garyndaşlar babatda zorluk ulanmak ýa-da ony ulanmak haýbatyny atmak |
+| [art-115](art-115.md) | 115-nji madda. Kanunalaýyk serişdeleri ulanmak bilen zorluk ulanmak ýa-da ony ulanmak haýbatyny atmak |
+| [art-116](art-116.md) | 116-nji madda. Jedelleşmegiň möhleti |
+| [art-117](art-117.md) | 117-nji madda. Düşünje |
+| [art-118](art-118.md) | 118-nji madda. Hukuk tertibiniň we ahlaklylygyň esaslaryna garşy gelýän şertiň hakyky däldigi |
+| [art-119](art-119.md) | 119-nji madda. Erk-islege bagly şert |
+| [art-120](art-120.md) | 120-nji madda. Oňyn şertler |
+| [art-121](art-121.md) | 121-nji madda. Oňaýsyz şertler |
+| [art-122](art-122.md) | 122-nji madda. Şertiň ýüze çykmagyna täsir etmäge ýol bermezlik |
+| [art-123](art-123.md) | 123-nji madda. Gaýra goýulýan şert bilen baglaşylýan geleşik |
+| [art-124](art-124.md) | 124-nji madda. Ýatyrylýan şert bilen baglaşylýan geleşik |
+| [art-125](art-125.md) | 125-nji madda. Şert ýüze çykanda ynsaplylygyň ähmiýeti |
+| [art-126](art-126.md) | 126-nji madda. Geleşiklerde razylygyň ýüze çykmagy |
+| [art-127](art-127.md) | 127-nji madda. Öňünden berlen razylyk (rugsat) |
+| [art-128](art-128.md) | 128-nji madda. Baglaşylan geleşige yz ýanyndan razylyk bermek (makullamak) |
+| [art-129](art-129.md) | 129-nji madda. Ygtyýarsyz şahsyň närsä ygtyýar etmegi |
+| [art-130](art-130.md) | 130-nji madda. Wekilçilik |
+| [art-131](art-131.md) | 131-nji madda. Wekiliň hereketleri |
+| [art-132](art-132.md) | 132-nji madda. Wekiliň çäklendirilen kämillik ukyby |
+| [art-133](art-133.md) | 133-nji madda. Erk-islegiň kemçiligi, bilmek, bilmek borjy |
+| [art-134](art-134.md) | 134-nji madda. Wekilçilik ygtyýarlyklary |
+| [art-135](art-135.md) | 135-nji madda. Ynanç hatynyň üýtgedilmegi ýa-da ýatyrylmagy |
+| [art-136](art-136.md) | 136-nji madda. Ynanç hatyny ýatyrmagyň esaslary |
+| [art-137](art-137.md) | 137-nji madda. Ynanç hatynyň yzyna gaýtarylmagy |
+| [art-138](art-138.md) | 138-nji madda. Wekilçilik ygtyýarlyklary bolmazdan geleşigiň baglaşylmagy |
+| [art-139](art-139.md) | 139-nji madda. Şertnamadan ýüz döndermäge bolan hukuk |
+| [art-140](art-140.md) | 140-nji madda. Wekilçilik etmäge ygtyýarlyklary bolmadyk wekiliň jogapkärçiligi |
+| [art-141](art-141.md) | 141-nji madda. Öz-özüň bilen geleşik baglaşmaga ýol berilmezlik |
+| [art-142](art-142.md) | 142-nji madda. Möhletleri hasaplamagyň düzgünlerini ulanmak |
+| [art-143](art-143.md) | 143-nji madda. Möhletiň geçip başlamagy |
+| [art-144](art-144.md) | 144-nji madda. Möhletiň tamamlanmagy |
+| [art-145](art-145.md) | 145-nji madda. Ýarym ýyl, çärýek, ýarym aý diýen düşünjeler |
+| [art-146](art-146.md) | 146-nji madda. Möhleti uzaltmak |
+| [art-147](art-147.md) | 147-nji madda. Aýlyk we ýyllyk möhletleri hasaplamak |
+| [art-148](art-148.md) | 148-nji madda. Dynç alyş, işlenilmeýän baýramçylyk we hatyra günleri |
+| [art-149](art-149.md) | 149-nji madda. Hak isleýiş wagtynyň möhleti diýen düşünje |
+| [art-150](art-150.md) | 150-nji madda. Şertnama talaplary boýunça hak isleýiş wagtynyň möhleti |
+| [art-151](art-151.md) | 151-nji madda. Hak isleýiş wagt möhletiniň geçip başlamagy |
+| [art-152](art-152.md) | 152-nji madda. Hak isleýişiň ýüze çykmagy |
+| [art-153](art-153.md) | 153-nji madda. Hak isleýiş wagt möhletiniň geçmegini hukuk esaslary boýunça togtatmak |
+| [art-154](art-154.md) | 154-nji madda. Hak isleýiş wagt möhletiniň geçmegini hakyky ýagdaýlar boýunça togtatmak |
+| [art-155](art-155.md) | 155-nji madda. Hak isleýiş wagt möhletiniň geçmegini maşgala ýagdaýlary sebäpli togtatmak |
+| [art-156](art-156.md) | 156-nji madda. Hak isleýiş wagt möhletiniň geçmegini togtatmagyň täsiri |
+| [art-157](art-157.md) | 157-nji madda. Kämillik ukyby ýok şahs ýa-da kämillik ukyby çäklendirilen şahs babatda hak isleýiş |
+| [art-158](art-158.md) | 158-nji madda. Berginiň boýun alynmagy bilen hak isleýiş wagt möhletiniň arasynyň kesilmegi |
+| [art-159](art-159.md) | 159-nji madda. Kazyýete hak isleýiş arzanyň berilmegi bilen hak isleýiş wagt möhletiniň |
+| [art-160](art-160.md) | 160-nji madda. Kazyýete hak isleýiş arza berlende hak isleýiş wagt möhletiniň arakesmesiniň |
+| [art-161](art-161.md) | 161-nji madda. Hak isleýişden ýüz dönderilende hak isleýiş wagt möhletiniň arakesmesi |
+| [art-162](art-162.md) | 162-nji madda. Hak isleýiş wagt möhletiniň geçmeginiň arakesmesiniň netijeleri |
+| [art-163](art-163.md) | 163-nji madda. Kanuny güýji bolan talap boýunça hak isleýiş wagt möhleti |
+| [art-164](art-164.md) | 164-nji madda. Hukuk oruntutarlykda hak isleýiş wagt möhleti |
+| [art-165](art-165.md) | 165-nji madda. Hak isleýiş wagt möhletiniň geçmeginiň netijeleri |
+| [art-166](art-166.md) | 166-nji madda. Goşmaça borçlar boýunça hak isleýiş wagt möhleti |
+| [art-167](art-167.md) | 167-nji madda. Hak isleýiş wagtynyň möhletlerini üýtgetmek hakyndaky ylalaşygyň hakyky däldigi |
+| [art-168](art-168.md) | 168-nji madda. Düşünje |
+| [art-169](art-169.md) | 169-nji madda. Gozgalmaýan we gozgalýan zatlar |
+| [art-170](art-170.md) | 170-nji madda. Bölünmeýän zatlar |
+| [art-171](art-171.md) | 171-nji madda. Çylşyrymly zatlar |
+| [art-172](art-172.md) | 172-nji madda. Esasy zat we oňa degişlilik |
+| [art-173](art-173.md) | 173-nji madda. Indiwidual-kesgitli zatlar we kysymdaş alamatlary boýunça kesgitlenilýän zatlar |
+| [art-174](art-174.md) | 174-nji madda. Zadyň miweleri |
+| [art-175](art-175.md) | 175-nji madda. Aksessor we çäklendirilen hukuklar |
+| [art-176](art-176.md) | 176-nji madda. Intellektual işiň goralýan netijeleri |
+| [art-177](art-177.md) | 177-nji madda. Maddy däl eşretler |
+| [art-178](art-178.md) | 178-nji madda. Eýeligiň edinilmegi |
+| [art-179](art-179.md) | 179-nji madda. Eýelik etmegiň bes edilmegi |
+| [art-180](art-180.md) | 180-nji madda. Miraslyk |
+| [art-181](art-181.md) | 181-nji madda. Eýeçilik prezumpsiýasy |
+| [art-182](art-182.md) | 182-nji madda. Ynsaply eýelik ediji |
+| [art-183](art-183.md) | 183-nji madda. Ynsaply eýelik edijiniň zady bikanun eýelik etmekden gaýtaryp almak hakyndaky talaby |
+| [art-184](art-184.md) | 184-nji madda. Ynsaply eýelik edijiniň bikanun päsgelçiligiň aýrylmagyny talap etmegi |
+| [art-185](art-185.md) | 185-nji madda. Zada kanunalaýyk eýelik etmek |
+| [art-186](art-186.md) | 186-nji madda. Zada ynsaply eýelik edijiniň borçlary |
+| [art-187](art-187.md) | 187-nji madda. Zada ynsapsyz eýelik edijiniň borçlary |
+| [art-188](art-188.md) | 188-nji madda. Wagt möhletine görä gozgalýan zatlara eýeçilik hukugyny edinmek |
+| [art-189](art-189.md) | 189-nji madda. Zada üznüksiz eýelik etmek |
+| [art-190](art-190.md) | 190-nji madda. Wagt möhletine görä gozgalmaýan zatlara eýeçilik hukugyny edinmek |
+| [art-191](art-191.md) | 191-nji madda. Zadyň eýesiniň nägilelikleri sebäpli zada eýelik etmegiň bes edilmegi |
+| [art-192](art-192.md) | 192-nji madda. Zadyň edinilmeginde artykmaçlyk hukugy |
+| [art-193](art-193.md) | 193-nji madda. Düşünje |
+| [art-194](art-194.md) | 194-nji madda. Eýeçilik hukugynyň mazmuny |
+| [art-195](art-195.md) | 195-nji madda. Zadyň düýpli düzüm bölegine eýeçilik hukugy |
+| [art-196](art-196.md) | 196-nji madda. Zady bikanun eýelik edilmeginden yzyna talap edip almak we päsgelçilikleriň |
+| [art-197](art-197.md) | 197-nji madda. Umumy eýeçilik |
+| [art-198](art-198.md) | 198-nji madda. Düşünje |
+| [art-199](art-199.md) | 199-nji madda. Birek-biregi hormatlamak borjy |
+| [art-200](art-200.md) | 200-nji madda. Ýol berilýän goňşuçylyk täsiri |
+| [art-201](art-201.md) | 201-nji madda. Ýol berilmeýän hyýanatçylyk |
+| [art-202](art-202.md) | 202-nji madda. Abanýan howpuň aradan aýrylmagyny talap etmek |
+| [art-203](art-203.md) | 203-nji madda. Agaçdan gaçan miweler |
+| [art-204](art-204.md) | 204-nji madda. Goňşy ýer bölegindäki agajyň kökleri we şahalary |
+| [art-205](art-205.md) | 205-nji madda. Gurluşyk edilende ýer böleginiň çäginiň bozulmagy |
+| [art-206](art-206.md) | 206-nji madda. Kesekiniň eýelik edýän ýerinden geçelge gurmak |
+| [art-207](art-207.md) | 207-nji madda. Çäk lüňüni gurmak |
+| [art-208](art-208.md) | 208-nji madda. Çägiň jedelliligi |
+| [art-209](art-209.md) | 209-nji madda. Çäk desgalaryny bilelikde peýdalanmak |
+| [art-210](art-210.md) | 210-nji madda. Gozgalmaýan zatlara eýeçilik hukugynyň edinilmegi |
+| [art-211](art-211.md) | 211-nji madda. Eýesiz galan gozgalmaýan zada eýeçilik hukugyny edinmek |
+| [art-212](art-212.md) | 212-nji madda. Eýeçilik hukugyndan ýüz dönderilmegi |
+| [art-213](art-213.md) | 213-nji madda. Zady edinýäniň bähbitlerini goramak |
+| [art-214](art-214.md) | 214-nji madda. Eýeçilik hukugyny bermek |
+| [art-215](art-215.md) | 215-nji madda. Ygtyýarsyz şahsdan zady ynsaplylyk bilen edinmek |
+| [art-216](art-216.md) | 216-nji madda. Ýitirilen zatlar |
+| [art-217](art-217.md) | 217-nji madda. Eýeçilik hukugyny saklamak hakyndaky şert |
+| [art-218](art-218.md) | 218-nji madda. Gozgalýan eýesiz zada eýeçilik hukugyny edinmek |
+| [art-219](art-219.md) | 219-nji madda. Tapyndy |
+| [art-220](art-220.md) | 220-nji madda. Hum |
+| [art-221](art-221.md) | 221-nji madda. Ýer bölegi bilen birleşmek |
+| [art-222](art-222.md) | 222-nji madda. Gozgalýan zat bilen birleşmek |
+| [art-223](art-223.md) | 223-nji madda. Materiallary gaýtadan işlemegiň netijelerine eýeçilik hukugy |
+| [art-224](art-224.md) | 224-nji madda. Eýeçilik hukugy başga birine geçende hukuklaryň ýatyrylmagy |
+| [art-225](art-225.md) | 225-nji madda. Hukuklaryň ýitirilmegi sebäpli ýeten zyýanyň öwezini dolmak |
+| [art-226](art-226.md) | 226-nji madda. Mazmuny |
+| [art-227](art-227.md) | 227-nji madda. Ýaşaýyş jaýyny edinmekde artykmaçlyk hukuk |
+| [art-228](art-228.md) | 228-nji madda. Ýaşaýyş jaýyna hususy eýeçilik hukugyny edinmegiň esaslary |
+| [art-229](art-229.md) | 229-nji madda. Hususy eýeçilik hukugynyň närsesi |
+| [art-230](art-230.md) | 230-nji madda. Umumy eýeçilikdäki paýy kesgitlemek |
+| [art-231](art-231.md) | 231-nji madda. Umumy eýeçilikdäki degişli paýy hasaba almazdan, hususy eýeçiligiň |
+| [art-232](art-232.md) | 232-nji madda. Ýaşaýyş jaýyna eýeçilik hukugyny |
+| [art-233](art-233.md) | 233-nji madda. Ylalaşyklary Gozgalmaýan emläge bolan hukuklaryň d öwlet sanawynda bellige almak |
+| [art-234](art-234.md) | 234-nji madda. Ýaşaýyş jaý eýeleriniň şereketi |
+| [art-235](art-235.md) | 235-nji madda. Ýaşaýyş jaý eýesiniň hukuklary |
+| [art-236](art-236.md) | 236-nji madda. Ýaşaýyş jaý eýesiniň borçlary |
+| [art-237](art-237.md) | 237-nji madda. Umumy eýeçilikden peýdalanmak hukugy |
+| [art-238](art-238.md) | 238-nji madda. Şereket ýatyrylanda paýlary kesgitlemek |
+| [art-239](art-239.md) | 239-nji madda. Şereketden çykarmak |
+| [art-240](art-240.md) | 240-nji madda. Ýaşaýyş jaý eýeleriniň şereketindäki dolandyryş edaralary |
+| [art-241](art-241.md) | 241-nji madda. Umumy eýeçiligi dolandyrmak |
+| [art-242](art-242.md) | 242-nji madda. Ýaşaýyş jaý eýeleriniň ygtyýarlylygy |
+| [art-243](art-243.md) | 243-nji madda. Ýaşaýyş jaý eýeleriniň ýygnagy |
+| [art-244](art-244.md) | 244-nji madda. Ýaşaýyş jaý eýeleriniň ýygnagyny çagyrmak |
+| [art-245](art-245.md) | 245-nji madda. Ýygnagyň çözgüt kabul etmek ygtyýarlygy |
+| [art-246](art-246.md) | 246-nji madda. Ýaşaýyş jaý eýeleriniň şereketiniň başlygynyň ygtyýarlyklary |
+| [art-247](art-247.md) | 247-nji madda. Hojalyk meýilnamasy |
+| [art-248](art-248.md) | 248-nji madda. Ýaşaýyş jaýyny abatlamak borjy |
+| [art-249](art-249.md) | 249-nji madda. Maslahat beriji geňeş |
+| [art-250](art-250.md) | 250-nji madda. Düşünje |
+| [art-251](art-251.md) | 251-nji madda. Gurluşyk etmek hukugynyň mazmuny |
+| [art-252](art-252.md) | 252-nji madda. Gozgalmaýan emläk hakyndaky görkezmeleriň ulanylarlygy |
+| [art-253](art-253.md) | 253-nji madda. Gurluşyk etmek hukugyny aýrybaşgalamak |
+| [art-254](art-254.md) | 254-nji madda. Gurluşyk etmek hukugy üçin töleg |
+| [art-255](art-255.md) | 255-nji madda. Gurluşyk etmek hukugyny bellige almak |
+| [art-256](art-256.md) | 256-nji madda. Gurluşyk etmek hukugynyň ýatyrylmagy |
+| [art-257](art-257.md) | 257-nji madda. Gurluşyk etmek hukugy ýatyrylanda öwezini dolmak |
+| [art-258](art-258.md) | 258-nji madda. Öwezini dolmak talaby baradaky hukugy bellige almak |
+| [art-259](art-259.md) | 259-nji madda. Gurluşyk etmek hukugy ýatyrylanda hukuk oruntutarlygy |
+| [art-260](art-260.md) | 260-nji madda. Düşünje |
+| [art-261](art-261.md) | 261-nji madda. Uzufruktyň mazmuny |
+| [art-262](art-262.md) | 262-nji madda. Uzufrukty bellemegi hukuk taýdan düzgünleşdirmek |
+| [art-263](art-263.md) | 263-nji madda. Uzufruktyň görnüşleri |
+| [art-264](art-264.md) | 264-nji madda. Zadyň ýagdaýyny kesgitlemek |
+| [art-265](art-265.md) | 265-nji madda. Uzufruktuariýiň hukuklary we borçlary |
+| [art-266](art-266.md) | 266-nji madda. Uzufruktyň bes edilmegi |
+| [art-267](art-267.md) | 267-nji madda. Düşünje |
+| [art-268](art-268.md) | 268-nji madda. Serwitutyň mazmuny |
+| [art-269](art-269.md) | 269-nji madda. Serwitutyň şertleri |
+| [art-270](art-270.md) | 270-nji madda. Borçlandyrylan ýer bölegindäki desgalary saklamak |
+| [art-271](art-271.md) | 271-nji madda. Agalyk ediji ýer bölegini bölmek |
+| [art-272](art-272.md) | 272-nji madda. Borçlandyrylan ýer bölegini bölmek |
+| [art-273](art-273.md) | 273-nji madda. Ýer serwitutyny bozulmadan goramak |
+| [art-274](art-274.md) | 274-nji madda. Çäklendirilen şahsy serwitut |
+| [art-275](art-275.md) | 275-nji madda. Girew |
+| [art-276](art-276.md) | 276-nji madda. Gozgalýan zatlary we gymmatly kagyzlary girew goýmagyň tertibi |
+| [art-277](art-277.md) | 277-nji madda. Borjy möhletinden öň ýerine ýetirmegiň netijeleri |
+| [art-278](art-278.md) | 278-nji madda. Ynsaply girew saklaýjynyň hukuklary |
+| [art-279](art-279.md) | 279-nji madda. Girewiň çäkleri |
+| [art-280](art-280.md) | 280-nji madda. Bergidaryň hukuklaryny edinmek |
+| [art-281](art-281.md) | 281-nji madda. Ileri tutulýan talaplar |
+| [art-282](art-282.md) | 282-nji madda. Girewiň närsesine girýän emläk gymmatlyklaryna girewiň degişli edilmegi |
+| [art-283](art-283.md) | 283-nji madda. Eýelik etmegi bermek bilen baglanyşykly girew |
+| [art-284](art-284.md) | 284-nji madda. Girewe hukuk bellige alnanda girewe berijiniň borçlary |
+| [art-285](art-285.md) | 285-nji madda. Soňraky girew |
+| [art-286](art-286.md) | 286-nji madda. Girewiň närsesi barada geleşikleri baglaşmak |
+| [art-287](art-287.md) | 287-nji madda. Zadyň birnäçe gezek girewe goýulmagy |
+| [art-288](art-288.md) | 288-nji madda. Girew saklaýjynyň hukuklaryny goramak |
+| [art-289](art-289.md) | 289-nji madda. Girew hukugynyň täze kreditora geçmegi |
+| [art-290](art-290.md) | 290-nji madda. Girewiň ýatyrylmagy |
+| [art-291](art-291.md) | 291-nji madda. Girewden ýüz döndermek arkaly girewiň ýatyrylmagy |
+| [art-292](art-292.md) | 292-nji madda. Girewiň närsesiniň girew saklaýjynyň eýeçiligine geçmegi netijesinde |
+| [art-293](art-293.md) | 293-nji madda. Girew ýatyrylanda girew saklaýjynyň borçlary |
+| [art-294](art-294.md) | 294-nji madda. Girew saklaýjynyň talaplaryny kanagatlandyrmak |
+| [art-295](art-295.md) | 295-nji madda. Eýeçilik hukugynyň girew saklaýja göni geçmegi hakyndaky ylalaşygyň |
+| [art-296](art-296.md) | 296-nji madda. Girewiň närsesini satmak |
+| [art-297](art-297.md) | 297-nji madda. Birnäçe gezek girewe goýlan närsäni satmak |
+| [art-298](art-298.md) | 298-nji madda. Girewiň närsesini ony satmaga hukugy bolan şahsa bermek |
+| [art-299](art-299.md) | 299-nji madda. Girewiň närsesiniň satyljakdygy barada duýdurmak |
+| [art-300](art-300.md) | 300-nji madda. Girewiň närsesini jemagat söwdalarynda satmak |
+| [art-301](art-301.md) | 301-nji madda. Girewiň närsesiniň onuň ýasalan materialynyň gymmatyndan arzan |
+| [art-302](art-302.md) | 302-nji madda. Girewiň närsesini satmagyň gaýry kadalary |
+| [art-303](art-303.md) | 303-nji madda. Girew saklaýjynyň we zat eýesiniň söwdalara gatnaşmagy |
+| [art-304](art-304.md) | 304-nji madda. Girewiň närsesini nagt pula satmak |
+| [art-305](art-305.md) | 305-nji madda. Girewiň närsesini kanunalaýyk aýrybaşgalamagyň netijeleri |
+| [art-306](art-306.md) | 306-nji madda. Talaplary durmuşa geçirmegiň tertibi |
+| [art-307](art-307.md) | 307-nji madda. Satuwdan düşen pul |
+| [art-308](art-308.md) | 308-nji madda. Düşünje |
+| [art-309](art-309.md) | 309-nji madda. Ipotekanyň mazmuny |
+| [art-310](art-310.md) | 310-nji madda. Umumy ipoteka |
+| [art-311](art-311.md) | 311-nji madda. Zat eýesiniň ipotekasy |
+| [art-312](art-312.md) | 312-nji madda. Ipotekany bellige almak |
+| [art-313](art-313.md) | 313-nji madda. Gozgalmaýan zadyň birnäçe gezek ipoteka bilen borçlandyrylmagy |
+| [art-314](art-314.md) | 314-nji madda. Ipoteka bilen üpjün edilen talabyň şahsy bergidary bolup durmaýan zat eýesiniň |
+| [art-315](art-315.md) | 315-nji madda. Zat eýesiniň kreditory kanagatlandyrmak hukugy |
+| [art-316](art-316.md) | 316-nji madda. Ipotekanyň gozgalmaýan zadyň miwelerine degişliligi |
+| [art-317](art-317.md) | 317-nji madda. Ipoteka bilen borçlandyrylan zady saklamak borjy |
+| [art-318](art-318.md) | 318-nji madda. Ipotekanyň we onuň bilen üpjün edilýän talabyň başga şahsa geçmegi |
+| [art-319](art-319.md) | 319-nji madda. Bergidaryň täze kreditoryň öňündäki borçlary |
+| [art-320](art-320.md) | 320-nji madda. Ipoteka we talap täze kreditora geçende |
+| [art-321](art-321.md) | 321-nji madda. Üçünji şahslaryň hukuklary |
+| [art-322](art-322.md) | 322-nji madda. Kreditoryň talapdan ýa-da ipotekadan ýüz döndermegi |
+| [art-323](art-323.md) | 323-nji madda. Ipoteka bilen borçlandyrylan zady satmak talaby |
+| [art-324](art-324.md) | 324-nji madda. Ipoteka bilen borçlandyrylan zady mejbury satmak |
+| [art-325](art-325.md) | 325-nji madda. Gozgalmaýan zatlary satmagyň gaýry görnüşleri |
+| [art-326](art-326.md) | 326-nji madda. Bergidaryň zady jemagat söwdalarynda satmakdan soňky hukuklary |
+| [art-327](art-327.md) | 327-nji madda. Jemagat söwdalarynyň öňüni almak |
+| [art-328](art-328.md) | 328-nji madda. Kreditoryň, bergidaryň we zadyň eýesiniň jemagat söwdalaryna gatnaşmagy |
+| [art-329](art-329.md) | 329-nji madda. Jemagat söwdalaryny gaýtadan geçirmek |
+| [art-330](art-330.md) | 330-nji madda. Zadyň satylmagy netijesinde jemagat söwdalaryny ýatyrmak |
+| [art-331](art-331.md) | 331-nji madda. Zady satmakdan düşen puly paýlamagyň tertibi |
+| [art-332](art-332.md) | 332-nji madda. Söwdalaryň talabalaýyk geçirilmezligi bilen baglylykda döwletiň raýdaş jogapkärçiligi |
+| [art-333](art-333.md) | 333-nji madda. Zady mejbury dolandyrmak |
+| [art-334](art-334.md) | 334-nji madda. Gozgalmaýan emläge bolan hukuklaryň döwlet sanawynyň niýetlenilişi |
+| [art-335](art-335.md) | 335-nji madda. Gozgalmaýan emläge bolan hukuklaryň döwlet sanawynyň maglumatlarynyň |
+| [art-336](art-336.md) | 336-nji madda. Nätakyk ýazgyny düzetmek üçin razylygy talap etmek |
+| [art-337](art-337.md) | 337-nji madda. Gozgalmaýan emläge bolan hukuklaryň döwlet sanawynda bellige alnan |
+| [art-338](art-338.md) | 338-nji madda. Gozgalmaýan emläge bolan hukuklaryň döwlet sanawyndaky deslapky ýazgy |
+| [art-339](art-339.md) | 339-nji madda. Düşünje |
+| [art-340](art-340.md) | 340-nji madda. Borçnamanyň mazmuny |
+| [art-341](art-341.md) | 341-nji madda. Şertnama |
+| [art-342](art-342.md) | 342-nji madda. Maglumatyň berilmegi |
+| [art-343](art-343.md) | 343-nji madda. Şertnamanyň erkinligi |
+| [art-344](art-344.md) | 344-nji madda. Emlägi başga birine bermek hakyndaky şertnama |
+| [art-345](art-345.md) | 345-nji madda. Geljekki emlägi başga birine bermek hakyndaky şertnama |
+| [art-346](art-346.md) | 346-nji madda. Diri gezip ýören üçünji şahsyň mirasy hakyndaky şertnama |
+| [art-347](art-347.md) | 347-nji madda. Gozgalmaýan zat hakynda şertnamanyň görnüşi |
+| [art-348](art-348.md) | 348-nji madda. Borçnamanyň hereketiniň zada degişli zatlara degişliligi |
+| [art-349](art-349.md) | 349-nji madda. Ýerine ýetirmegiň usulyny kesgitlemek |
+| [art-350](art-350.md) | 350-nji madda. Analogiýa |
+| [art-351](art-351.md) | 351-nji madda. Şertnamanyň baglaşylmagy |
+| [art-352](art-352.md) | 352-nji madda. Şertnamanyň görnüşi |
+| [art-353](art-353.md) | 353-nji madda. Oferta |
+| [art-354](art-354.md) | 354-nji madda. Aksept |
+| [art-355](art-355.md) | 355-nji madda. Akseptiň möhleti |
+| [art-356](art-356.md) | 356-nji madda. Akseptiň gijikdirilmegi |
+| [art-357](art-357.md) | 357-nji madda. Täze oferta |
+| [art-358](art-358.md) | 358-nji madda. Aksepti üýtgetmek |
+| [art-359](art-359.md) | 359-nji madda. Jogap berilmezligindäki aksept |
+| [art-360](art-360.md) | 360-nji madda. Köçede baglaşylan şertnama |
+| [art-361](art-361.md) | 361-nji madda. Ýerli däpler |
+| [art-362](art-362.md) | 362-nji madda. Düşnüksiz aňlatmalar |
+| [art-363](art-363.md) | 363-nji madda. Söwda adatlary we däpleri |
+| [art-364](art-364.md) | 364-nji madda. Gatyşyk şertnamalara düşünmek |
+| [art-365](art-365.md) | 365-nji madda. Bergini ykrar etmek |
+| [art-366](art-366.md) | 366-nji madda. Düşünje |
+| [art-367](art-367.md) | 367-nji madda. Şertnama standart şertleri girizmek |
+| [art-368](art-368.md) | 368-nji madda. Şertnamanyň standart şertleriniň adaty däl düzgünleri |
+| [art-369](art-369.md) | 369-nji madda. Düşnüksiz beýanyň beýleki tarapyň peýdasy üçin düşünilmegi |
+| [art-370](art-370.md) | 370-nji madda. Ynsaplylyk we ynanyşmak ýörelgelerine garşy şertleriň hakyky däldigi |
+| [art-371](art-371.md) | 371-nji madda. Şertnamanyň standart şertleriniň laýyk gelmezligi |
+| [art-372](art-372.md) | 372-nji madda. Standart şertleriň hakyky däldigi |
+| [art-373](art-373.md) | 373-nji madda. Şertnamany ýerine ýetirmegi talap etmek hukugy |
+| [art-374](art-374.md) | 374-nji madda. Şertnamada goýulýan şert |
+| [art-375](art-375.md) | 375-nji madda. Üçünji şahsyň ýüz döndermegi |
+| [art-376](art-376.md) | 376-nji madda. Şertnamadan ýüz döndermegiň netijeleri |
+| [art-377](art-377.md) | 377-nji madda. Zyýanyň öwezini dolmak |
+| [art-378](art-378.md) | 378-nji madda. Şertnamadan çykylanda borçnamalaryň bir wagtda ýerine ýetirilmegi |
+| [art-379](art-379.md) | 379-nji madda. Mälim etmek |
+| [art-380](art-380.md) | 380-nji madda. Şertnamadan çykmagyň möhleti |
+| [art-381](art-381.md) | 381-nji madda. Şertnamadan çykmak hukugynyň bölünmezligi |
+| [art-382](art-382.md) | 382-nji madda. Şertnamadan çykylmagyna ýol berilmezligi |
+| [art-383](art-383.md) | 383-nji madda. Hukugyň ýitirilmegi |
+| [art-384](art-384.md) | 384-nji madda. Barlyşyk esaslaryndaky ýalňyşlyk |
+| [art-385](art-385.md) | 385-nji madda. Borçnamanyň bardygy baradaky prezumpsiýa |
+| [art-386](art-386.md) | 386-nji madda. Borçnamanyň ýerine ýetirilýän ýeri |
+| [art-387](art-387.md) | 387-nji madda. Borçnamany möhletinden öň ýerine ýetirmek |
+| [art-388](art-388.md) | 388-nji madda. Borçnamany ýerine ýetirmegiň möhleti |
+| [art-389](art-389.md) | 389-nji madda. Borçnamanyň möhletinden öň ýerine ýetirilmegini talap etmek |
+| [art-390](art-390.md) | 390-nji madda. Şertli baglaşylan geleşik boýunça borçnamany ýerine ýetirmek |
+| [art-391](art-391.md) | 391-nji madda. Ikitaraplaýyn borçnama boýunça ýerine ýetirişden ýüz döndermek hukugy |
+| [art-392](art-392.md) | 392-nji madda. Sarp ediş karzy |
+| [art-393](art-393.md) | 393-nji madda. Borçnamanyň üçünji şahs tarapyndan ýerine ýetirilmegi |
+| [art-394](art-394.md) | 394-nji madda. Kreditoryň üçünji şahs tarapyndan kanagatlandyrylmagy |
+| [art-395](art-395.md) | 395-nji madda. Ygtyýarlygy bolmadyk şahs tarapyndan borçnamany ýerine ýetirişiň kabul |
+| [art-396](art-396.md) | 396-nji madda. Alternatiwaly borçnama |
+| [art-397](art-397.md) | 397-nji madda. Ýerine ýetirilmäge degişli borçnamany saýlap almak |
+| [art-398](art-398.md) | 398-nji madda. Alternatiwaly borçnamany saýlamagyň tertibi |
+| [art-399](art-399.md) | 399-nji madda. Ýerine ýetirilmäge degişli ikiden köp borçnamanyň saýlanyp alynmagy |
+| [art-400](art-400.md) | 400-nji madda. Borçnamany bölekleýin ýerine ýetirmek |
+| [art-401](art-401.md) | 401-nji madda. Kreditoryň başga ýerine ýetirişi kabul etmek hukugy |
+| [art-402](art-402.md) | 402-nji madda. Borçnamany ýerine ýetirmegiň hili |
+| [art-403](art-403.md) | 403-nji madda. Kysymdaş sypatlary bilen kesgitlenilýän borçnamany ýerine ýetirmek |
+| [art-404](art-404.md) | 404-nji madda. Düşünje |
+| [art-405](art-405.md) | 405-nji madda. Pul borçnamasynyň mazmuny |
+| [art-406](art-406.md) | 406-nji madda. Ýyllyk göterimleri kesgitlemegiň tertibi |
+| [art-407](art-407.md) | 407-nji madda. Borçnamadan artyk tölenilenleri yzyna talap edip almagyň tertibi |
+| [art-408](art-408.md) | 408-nji madda. Pul borçnamasynyň ýerine ýetirilýän ýeri |
+| [art-409](art-409.md) | 409-nji madda. Pul borçnamalaryny ýerine ýetirmegiň nobatlylygy |
+| [art-410](art-410.md) | 410-nji madda. Kazyýet harajatlaryny üzmegiň ileri tutulmagy |
+| [art-411](art-411.md) | 411-nji madda. Pul birliginiň hümmeti üýtgände pul borçnamalaryny ýerine ýetirmek |
+| [art-412](art-412.md) | 412-nji madda. Mazmuny |
+| [art-413](art-413.md) | 413-nji madda. Kreditoryň zyýanyň öwezini dolmak borjy |
+| [art-414](art-414.md) | 414-nji madda. Kreditor möhleti geçirende bergidaryň jogapkärçiligi |
+| [art-415](art-415.md) | 415-nji madda. Kreditoryň möhleti geçirmeginiň netijeleri |
+| [art-416](art-416.md) | 416-nji madda. Borçnamalar bozulanda zyýanyň öwezini dolmak talaby |
+| [art-417](art-417.md) | 417-nji madda. Zyýanyň öwezini dolmakdan boşatmak hakynda deslapky ylalaşyga ýol bermezlik |
+| [art-418](art-418.md) | 418-nji madda. Bergidaryň öz wekiliniň hereketi üçin jogapkärçiligi |
+| [art-419](art-419.md) | 419-nji madda. Ýerine ýetirişiň närsesi başga şahsdan alnanda bergidaryň jogapkärçiligi |
+| [art-420](art-420.md) | 420-nji madda. Şertnamany üýtgän ýagdaýlara laýyk getirmek |
+| [art-421](art-421.md) | 421-nji madda. Uzak möhletli şertnamalaýyn borçnamalardan ýüz döndermek |
+| [art-422](art-422.md) | 422-nji madda. Mazmuny |
+| [art-423](art-423.md) | 423-nji madda. Borçnamany ýerine ýetirmegiň mümkin bolmazlygy |
+| [art-424](art-424.md) | 424-nji madda. Bergidaryň jogapkärçiligi |
+| [art-425](art-425.md) | 425-nji madda. Göterimiň üstüne göterim goşmaga ýol bermezlik |
+| [art-426](art-426.md) | 426-nji madda. Kreditoryň zyýanyň öweziniň dolunmagyny talap etmäge hukugy |
+| [art-427](art-427.md) | 427-nji madda. Borçnamalar bozulanda goşmaça möhletiň bellenilmegi |
+| [art-428](art-428.md) | 428-nji madda. Şertnamadan çykylanda zyýanyň öwezini dolmak |
+| [art-429](art-429.md) | 429-nji madda. Ilkibaşdaky ýagdaýy dikeltmek borjy |
+| [art-430](art-430.md) | 430-nji madda. Ilkibaşdaky ýagdaýy dikeltmegiň mümkin bolmazlygy |
+| [art-431](art-431.md) | 431-nji madda. Zyýanyň öwezini dolmak talabyndan deslapdan ýüz dönderilmegine ýol bermezlik |
+| [art-432](art-432.md) | 432-nji madda. Alynmadyk girdejiler |
+| [art-433](art-433.md) | 433-nji madda. Zyýany kesgitlemek |
+| [art-434](art-434.md) | 434-nji madda. Öwezlik tölegini pulda tölemek |
+| [art-435](art-435.md) | 435-nji madda. Zyýanyň möçberini kesgitlemek |
+| [art-436](art-436.md) | 436-nji madda. Zyýanyň emele gelmeginde jebir çekeniň günäsi |
+| [art-437](art-437.md) | 437-nji madda. Borçnamalaryň ýerine ýetirilmegini üpjün etmegiň goşmaça serişdeleriniň görnüşleri |
+| [art-438](art-438.md) | 438-nji madda. Düşünje |
+| [art-439](art-439.md) | 439-nji madda. Puşmana puluny kesgitlemegiň görnüşi |
+| [art-440](art-440.md) | 440-nji madda. Puşmana puluny tölemegi we borçnamany ýerine ýetirmegi bir wagtda talap etmäge |
+| [art-441](art-441.md) | 441-nji madda. Puşmana pulunyň kazyýet tarapyndan azaldylmagy |
+| [art-442](art-442.md) | 442-nji madda. Düşünje |
+| [art-443](art-443.md) | 443-nji madda. Ujundan geçirilýän puly tölegiň hasabyna goşmak |
+| [art-444](art-444.md) | 444-nji madda. Ujundan geçirilýän puly zyýanyň öweziniň dolunmagynyň hasabyna goşmak |
+| [art-445](art-445.md) | 445-nji madda. Düşünje |
+| [art-446](art-446.md) | 446-nji madda. Kepillendirmäniň hakykylygy |
+| [art-447](art-447.md) | 447-nji madda. Kepillendirmäniň görnüşi |
+| [art-448](art-448.md) | 448-nji madda. Borçnamalaryň kreditoryň peýdasyna ýerine ýetirmek bilen bes edilmegi |
+| [art-449](art-449.md) | 449-nji madda. Borçnamanyň täzelenilmegi (nowasiýa) arkaly bes edilmegi |
+| [art-450](art-450.md) | 450-nji madda. Borçnamanyň ýerine ýetirilmegini kabul etmek |
+| [art-451](art-451.md) | 451-nji madda. Bergini kabul etmek hakyndaky resminamanyň rekwizitleri |
+| [art-452](art-452.md) | 452-nji madda. Bergi hakyndaky resminamany talap etmek hukugy |
+| [art-453](art-453.md) | 453-nji madda. Ýerine ýetiriş hakyndaky resminamany bermek boýunça çykdajylaryň öwezini dolmak |
+| [art-454](art-454.md) | 454-nji madda. Kreditoryň öz borçlaryny ýerine ýetirmezligi sebäpli ýerine ýetirişden ýüz döndermek |
+| [art-455](art-455.md) | 455-nji madda. Borçnamany deponirlemegiň mazmuny |
+| [art-456](art-456.md) | 456-nji madda. Deponirlenilen emlägiň kreditora berilmegi |
+| [art-457](art-457.md) | 457-nji madda. Närsäniň deponirlenilmäge ýaramlylygy |
+| [art-458](art-458.md) | 458-nji madda. Närsäniň saklanylýan ýeri |
+| [art-459](art-459.md) | 459-nji madda. Kreditor tarapyndan närsäniň kabul edilmegine talap |
+| [art-460](art-460.md) | 460-nji madda. Närsäni saklamak bilen bagly çykdajylaryň öweziniň dolunmagy |
+| [art-461](art-461.md) | 461-nji madda. Bergidar tarapyndan saklamak üçin tabşyrylan närsäniň yzyna talap edip alynmagy |
+| [art-462](art-462.md) | 462-nji madda. Ýerine ýetirişiň närsesini saklamagyň möhleti |
+| [art-463](art-463.md) | 463-nji madda. Borçnamalary hasaba almagyň mümkinçiligi |
+| [art-464](art-464.md) | 464-nji madda. Hasaba almak baradaky talabyň wagt möhleti |
+| [art-465](art-465.md) | 465-nji madda. Hasaba alynýan talaplar |
+| [art-466](art-466.md) | 466-nji madda. Hasaba alynýan birnäçe talaplar |
+| [art-467](art-467.md) | 467-nji madda. Borçnamalar dürli ýerlerde ýerine ýetirilende olary hasaba almak |
+| [art-468](art-468.md) | 468-nji madda. Borçnamalaryň hasaba alynmagyna ýol bermezlik |
+| [art-469](art-469.md) | 469-nji madda. Bergini geçmegiň şerti |
+| [art-470](art-470.md) | 470-nji madda. Berginiň geçilmeginiň beýleki raýdaş bergidarlar üçin netijeleri |
+| [art-471](art-471.md) | 471-nji madda. Esasy bergidaryň bergisiniň geçilmeginiň netijeleri |
+| [art-472](art-472.md) | 472-nji madda. Ikitaraplaýyn şertnama boýunça talaplardan ýüz döndermegiň netijeleri |
+| [art-473](art-473.md) | 473-nji madda. Bergidar we kreditor şol bir şahs bolanda borçnamalaryň bes edilmegi |
+| [art-474](art-474.md) | 474-nji madda. Bergidaryň ölmegi sebäpli borçnamanyň bes edilmegi |
+| [art-475](art-475.md) | 475-nji madda. Ýuridik şahsyň ýatyrylmagy sebäpli borçnamanyň bes edilmegi |
+| [art-476](art-476.md) | 476-nji madda. Mazmuny |
+| [art-477](art-477.md) | 477-nji madda. Talabyň başga birine berilmegine ýol bermezlik |
+| [art-478](art-478.md) | 478-nji madda. Talap başga birine berlende üpjünçilik serişdeleriniň geçmegi |
+| [art-479](art-479.md) | 479-nji madda. Resminamalary we maglumaty bermek |
+| [art-480](art-480.md) | 480-nji madda. Talabyň başga birine berilmegini tassyklamak |
+| [art-481](art-481.md) | 481-nji madda. Bergidaryň garşy bolmagy |
+| [art-482](art-482.md) | 482-nji madda. Talabyň başga birine berilmegini mälim etmek |
+| [art-483](art-483.md) | 483-nji madda. Talabyň birnäçe gezek başgalara berilmegi |
+| [art-484](art-484.md) | 484-nji madda. Talabyň kanun esasynda başga birine geçmegi |
+| [art-485](art-485.md) | 485-nji madda. Gaýry hukuklaryň başga birine geçmegi |
+| [art-486](art-486.md) | 486-nji madda. Berginiň başga birine geçmegi |
+| [art-487](art-487.md) | 487-nji madda. Berginiň bergidaryň razylygy boýunça başga birine geçmegi |
+| [art-488](art-488.md) | 488-nji madda. Bergini öz üstüne alan şahsyň garşy bolmagy |
+| [art-489](art-489.md) | 489-nji madda. Zamunlygyň we girew hukuklarynyň ýatyrylmagy |
+| [art-490](art-490.md) | 490-nji madda. Raýdaş ygtyýarlyklar |
+| [art-491](art-491.md) | 491-nji madda. Raýdaş ygtyýarlygyň ýüze çykmagynyň esaslary |
+| [art-492](art-492.md) | 492-nji madda. Islendik kreditoryň öňünde borçnamany ýerine ýetirmek |
+| [art-493](art-493.md) | 493-nji madda. Kreditorlardan biri üçin borçnamany ýerine ýetirmek |
+| [art-494](art-494.md) | 494-nji madda. Raýdaş kreditorlardan biriniň talapdan ýüz döndermeginiň netijeleri |
+| [art-495](art-495.md) | 495-nji madda. Beýleki kreditor bilen baglanyşykly faktlaryň ulanylmagyna ýol bermezlik |
+| [art-496](art-496.md) | 496-nji madda. Raýdaş kreditoryň mirasdarlarynyň hukuklary |
+| [art-497](art-497.md) | 497-nji madda. Raýdaş kreditoryň beýleki kreditorlaryň öňündäki borçlary |
+| [art-498](art-498.md) | 498-nji madda. Raýdaş borçnamalar |
+| [art-499](art-499.md) | 499-nji madda. Raýdaş borçnamanyň ýüze çykmagy üçin esaslar |
+| [art-500](art-500.md) | 500-nji madda. Kreditoryň borçnamanyň ýerine ýetirilmegini islendik bergidardan talap etmek hukugy |
+| [art-501](art-501.md) | 501-nji madda. Kreditor babatda raýdaş bergidaryň garşylykly talaby |
+| [art-502](art-502.md) | 502-nji madda. Bergidarlaryň biriniň borçnamany doly ýerine ýetirmeginiň netijeleri |
+| [art-503](art-503.md) | 503-nji madda. Beýleki raýdaş bergidar bilen baglanyşykly faktlaryň ulanylmagyna ýol bermezlik |
+| [art-504](art-504.md) | 504-nji madda. Raýdaş bergidarlaryň biri babatda hak islegini bildirmek |
+| [art-505](art-505.md) | 505-nji madda. Borçnamanyň ýerine ýetirişini kabul etmegi bökdemegiň netijeleri |
+| [art-506](art-506.md) | 506-nji madda. Raýdaş bergidarlaryň mirasdarlarynyň borçlary |
+| [art-507](art-507.md) | 507-nji madda. Kreditoryň talabynyň raýdaş bergidarlaryň biriniň bergisi bilen birleşdirilmegi |
+| [art-508](art-508.md) | 508-nji madda. Bergidarlaryň biri borçnamany doly ýerine ýetirende regres tertibinde |
+| [art-509](art-509.md) | 509-nji madda. Raýdaş bergidaryň bergini üzmäge ukypsyzlygynyň netijeleri |
+| [art-510](art-510.md) | 510-nji madda. Raýdaş bergidar üçin öwezlik töleg |
+| [art-511](art-511.md) | 511-nji madda. Wagt möhletiniň tamamlanmagynyň netijeleri |
+| [art-512](art-512.md) | 512-nji madda. Mazmuny |
+| [art-513](art-513.md) | 513-nji madda. Şertnamanyň taraplarynyň esasy borçlary |
+| [art-514](art-514.md) | 514-nji madda. Gozgalýan zady satmak bilen baglanyşykly çykdajylar |
+| [art-515](art-515.md) | 515-nji madda. Gozgalmaýan zady satmak bilen baglanyşykly çykdajylar |
+| [art-516](art-516.md) | 516-nji madda. Satyjynyň harydy ibermek boýunça borçlary |
+| [art-517](art-517.md) | 517-nji madda. Zadyň tötänden ýok bolmak ýa-da zaýalanmak töwekgelçiliginiň başga birine geçmegi |
+| [art-518](art-518.md) | 518-nji madda. Harydyň kabul edilmegi |
+| [art-519](art-519.md) | 519-nji madda. Şertnamadan ýüz döndermek üçin esaslar |
+| [art-520](art-520.md) | 520-nji madda. Harydy birnäçe şahsa satmak |
+| [art-521](art-521.md) | 521-nji madda. Satylan harydy bölek-bölek ibermek |
+| [art-522](art-522.md) | 522-nji madda. Zady kemçiliksiz bermek borjy |
+| [art-523](art-523.md) | 523-nji madda. Kemçiliksiz zat |
+| [art-524](art-524.md) | 524-nji madda. Üçünji şahslaryň hukuklary bilen çäklendirilmedik närsäni satmak |
+| [art-525](art-525.md) | 525-nji madda. Kemçiligi bolan zat satylanda satyjynyň borçlary |
+| [art-526](art-526.md) | 526-nji madda. Satyn alyjynyň şertnamany ýatyrmaga bolan hukugy |
+| [art-527](art-527.md) | 527-nji madda. Nyrhy aşaklatmak talaby |
+| [art-528](art-528.md) | 528-nji madda. Harydy kabul etmekden ýüz döndermek hukugy |
+| [art-529](art-529.md) | 529-nji madda. Satyn almak-satmak bilen baglanyşykly zyýanyň öwezini dolmagyň tertibi |
+| [art-530](art-530.md) | 530-nji madda. Satyn alyjynyň kemçiligi bolan zady kabul etmegi |
+| [art-531](art-531.md) | 531-nji madda. Zadyň ýaramlylyk möhleti |
+| [art-532](art-532.md) | 532-nji madda. Satyjynyň jogapkärçiligini aradan aýyrmak |
+| [art-533](art-533.md) | 533-nji madda. Hukugyň ýa-da gaýry emlägiň başga birine geçmegi |
+| [art-534](art-534.md) | 534-nji madda. Zadyň birnäçe gezek satylmagy |
+| [art-535](art-535.md) | 535-nji madda. Zady bökdemek hukugy |
+| [art-536](art-536.md) | 536-nji madda. Satyn alyjy tarapyndan zadyň yzyna gaýtarylmagy |
+| [art-537](art-537.md) | 537-nji madda. Zady saklamak boýunça çykdajylar |
+| [art-538](art-538.md) | 538-nji madda. Zady saklaýjynyň hukuklary |
+| [art-539](art-539.md) | 539-nji madda. Çalt zaýalanýan önümleri saklamagyň aýratynlyklary |
+| [art-540](art-540.md) | 540-nji madda. Mazmuny |
+| [art-541](art-541.md) | 541-nji madda. Tölegi gaýra goýmak bilen satyn almak-satmak şertnamasynyň görnüşi |
+| [art-542](art-542.md) | 542-nji madda. Şertnamanyň zat berlen pursadyndan başlap baglaşylandygynyň prezumpsiýasy |
+| [art-543](art-543.md) | 543-nji madda. Borçnama ýerine ýetirilmedik ýagdaýyndaky ikitaraplaýyn restitusiýa |
+| [art-544](art-544.md) | 544-nji madda. Mazmuny |
+| [art-545](art-545.md) | 545-nji madda. Zady yzyna satyn almagyň nyrhy |
+| [art-546](art-546.md) | 546-nji madda. Zat satyn alnanda-satylanda oňa degişli zatlaryň ykbaly |
+| [art-547](art-547.md) | 547-nji madda. Zadyň yzyna satyn alynmagyndan öň ýüze çykan zyýanyň öwezini dolmak |
+| [art-548](art-548.md) | 548-nji madda. Yzyna satyn alynmazyndan öň zada ygtyýar etmegiň hakyky däldigi |
+| [art-549](art-549.md) | 549-nji madda. Zady yzyna satyn almagyň wagt möhleti |
+| [art-550](art-550.md) | 550-nji madda. Opsion |
+| [art-551](art-551.md) | 551-nji madda. Mazmuny |
+| [art-552](art-552.md) | 552-nji madda. Zadyň satylmagyna garaşylýandygy barada habar bermek borjy |
+| [art-553](art-553.md) | 553-nji madda. Satyn almakda artykmaçlyk hukugyň ulanylmazlygy hakyndaky ylalaşygyň |
+| [art-554](art-554.md) | 554-nji madda. Goşmaça borçnamalary ýerine ýetirmek |
+| [art-555](art-555.md) | 555-nji madda. Zady makullamak şerti bilen satyn almak-satmak |
+| [art-556](art-556.md) | 556-nji madda. Düşünje |
+| [art-557](art-557.md) | 557-nji madda. Mazmuny |
+| [art-558](art-558.md) | 558-nji madda. Alyş-çalyş edilýän emlägiň gymmatynyň deň bolmazlygy |
+| [art-559](art-559.md) | 559-nji madda. Alyş-çalşa ulanylýan düzgünler |
+| [art-560](art-560.md) | 560-nji madda. Mazmuny |
+| [art-561](art-561.md) | 561-nji madda. Sowgat etmek şertnamasyny baglaşmak. |
+| [art-562](art-562.md) | 562-nji madda. Sowgat etmäge ýol bermezlik |
+| [art-563](art-563.md) | 563-nji madda. Sowgat edilen emlägiň kemçiligi |
+| [art-564](art-564.md) | 564-nji madda. Bagyş etme |
+| [art-565](art-565.md) | 565-nji madda. Sowgat berilýäniň gadyr bilmezligi sebäpli sowgat etmegi ýatyrmak |
+| [art-566](art-566.md) | 566-nji madda. Sowgat edilen zady yzyna talap edip almak |
+| [art-567](art-567.md) | 567-nji madda. Düşünje |
+| [art-568](art-568.md) | 568-nji madda. Haýyr-sahawat şertnamasynyň görnüşi |
+| [art-569](art-569.md) | 569-nji madda. Haýyr-sahawat şertnamasynyň mazmuny |
+| [art-570](art-570.md) | 570-nji madda. Mazmuny |
+| [art-571](art-571.md) | 571-nji madda. Kireýine berilýän zady abat ýagdaýda bermek |
+| [art-572](art-572.md) | 572-nji madda. Zady kemçiliksiz bermek borjy |
+| [art-573](art-573.md) | 573-nji madda. Üçünji şahslaryň hukuklary bilen çäklendirilmedik zady bermek |
+| [art-574](art-574.md) | 574-nji madda. Kemçiliksiz zat |
+| [art-575](art-575.md) | 575-nji madda. Zadyň kemçiligi bilen baglylykda kireý hakyny azaltmak |
+| [art-576](art-576.md) | 576-nji madda. Zadyň kemçiligi sebäpli ýüze çykan zyýanyň öweziniň dolunmagy |
+| [art-577](art-577.md) | 577-nji madda. Zadyň kemçiligi barada nägilelik bildirmezligiň netijeleri |
+| [art-578](art-578.md) | 578-nji madda. Jogapkärçilikden boşatmak baradaky ylalaşygyň hakyky däldigi |
+| [art-579](art-579.md) | 579-nji madda. Jaý kireýine berlende täsir etmäge ýol bermek borjy |
+| [art-580](art-580.md) | 580-nji madda. Şertnamadan ýüz döndermek |
+| [art-581](art-581.md) | 581-nji madda. Ýaşaýyş jaý şertnamasynyň kireýine alyjy tarapyndan ýatyrylmagy |
+| [art-582](art-582.md) | 582-nji madda. Kireýine alnan zadyň kemçiligi ýüze çykarylanda kireýine alyjynyň borçlary |
+| [art-583](art-583.md) | 583-nji madda. Kireýine alnan emläk babatda hukuk borçlary |
+| [art-584](art-584.md) | 584-nji madda. Kireýine berijiniň borçlary |
+| [art-585](art-585.md) | 585-nji madda. Kireýine alyjynyň kireýine alnan zady enjamlaşdyran zatlaryna bolan hukuklary |
+| [art-586](art-586.md) | 586-nji madda. Zadyň kadaly könelmegi üçin jogapkärçilik |
+| [art-587](art-587.md) | 587-nji madda. Ýeňil abatlamak boýunça çykdajylar |
+| [art-588](art-588.md) | 588-nji madda. Kireýine berijiniň kireýine berlen zady üçünji şahsa kireýine bermäge razylygy |
+| [art-589](art-589.md) | 589-nji madda. Kireýine berijiniň kireýine alnan zady üçünji şahsa kireýine bermekden |
+| [art-590](art-590.md) | 590-nji madda. Kireýine bermek gatnaşyklary tamamlananda zady üçünji şahsa kireýine bermegiň ykbaly |
+| [art-591](art-591.md) | 591-nji madda. Kireýine bermek gatnaşyklaryny üpjün etmegiň möçberleri |
+| [art-592](art-592.md) | 592-nji madda. Kireý hakyny tölemegiň tertibi |
+| [art-593](art-593.md) | 593-nji madda. Kireýine alyjynyň günäsi bilen kireý hakynyň tölenilmezliginiň netijeleri |
+| [art-594](art-594.md) | 594-nji madda. Ýaşaýyş jaýyny kireýine alyjynyň başlangyjy boýunça şertnamany |
+| [art-595](art-595.md) | 595-nji madda. Kireýine alyjynyň kireýine berijiniň talaplaryna garşy talaplary |
+| [art-596](art-596.md) | 596-nji madda. Kireýine berijiniň başlangyjy boýunça şertnamany ýatyrmak |
+| [art-597](art-597.md) | 597-nji madda. Kireý hakynyň tölenilmezligi sebäpli şertnamany ýatyrmak |
+| [art-598](art-598.md) | 598-nji madda. Kireýine bermek gatnaşyklarynyň möhletiniň tamamlanmagy bilen bes edilmegi |
+| [art-599](art-599.md) | 599-nji madda. Kireýine bermek şertnamasyny kesgitlenmedik möhlete uzaltmagy |
+| [art-600](art-600.md) | 600-nji madda. Şertnamany ýatyrmagyň möhleti |
+| [art-601](art-601.md) | 601-nji madda. Esasly sebäpler bar bolanda ýaşaýyş jaýyny kireýine bermek şertnamasynyň ýatyrylmagy |
+| [art-602](art-602.md) | 602-nji madda. Şertnamany ýatyrmagyň görnüşi |
+| [art-603](art-603.md) | 603-nji madda. Ýaşaýyş jaýyny kireýine bermek şertnamasynyň kireýine alyjynyň |
+| [art-604](art-604.md) | 604-nji madda. Kireýine bermek şertnamasy ýatyrylanda kireýine alyjynyň borçlary |
+| [art-605](art-605.md) | 605-nji madda. Kireýine berlen zadyň gaýtarylyp berilmezligi bilen ýetirilen zyýanyň öwezini dolmak |
+| [art-606](art-606.md) | 606-nji madda. Kireýine alyjynyň zatlaryny girew goýmak hukugy |
+| [art-607](art-607.md) | 607-nji madda. Ýer bölegini kireýine bermek şertnamasynyň görnüşi |
+| [art-608](art-608.md) | 608-nji madda. On ýyldan artyk möhlete baglaşylan şertnamany ýatyrmagyň tertibi |
+| [art-609](art-609.md) | 609-nji madda. Kireýine alyjynyň hukuklarynyň onuň maşgala agzalaryna geçmegi |
+| [art-610](art-610.md) | 610-nji madda. Kireýine berlen emläk eýeçilikden aýrybaşgalananda hukuk oruntutarlygy |
+| [art-611](art-611.md) | 611-nji madda. Zyýanyň öwezini dolmak hakynda talap bildirmegiň wagt möhleti |
+| [art-612](art-612.md) | 612-nji madda. Nika bozulanda är-aýalyň arasyndaky jedeller |
+| [art-613](art-613.md) | 613-nji madda. Kireýine alyjynyň hukuklaryny goramak |
+| [art-614](art-614.md) | 614-nji madda. Mazmuny |
+| [art-615](art-615.md) | 615-nji madda. Lizing şertnamasynyň görnüşi |
+| [art-616](art-616.md) | 616-nji madda. Lizing berijiniň jogapkärçiligi |
+| [art-617](art-617.md) | 617-nji madda. Lizingi alyjynyň jogapkärçiligi |
+| [art-618](art-618.md) | 618-nji madda. Lizinge ulanylýan beýleki kadalar |
+| [art-619](art-619.md) | 619-nji madda. Düşünje |
+| [art-620](art-620.md) | 620-nji madda. Mazmuny |
+| [art-621](art-621.md) | 621-nji madda. On ýyldan artyk möhlete baglaşylan kärende şertnamasyny ýatyrmak |
+| [art-622](art-622.md) | 622-nji madda. Ýer bölegini inwentary bilen birlikde kärendesine bermek |
+| [art-623](art-623.md) | 623-nji madda. Inwentaryň tötänden ýok edilmeginiň we zaýalanmagynyň töwekgelçiligi |
+| [art-624](art-624.md) | 624-nji madda. Inwentary girew goýmak hukugy |
+| [art-625](art-625.md) | 625-nji madda. Inwentaryň böleklerine ygtyýar etmäge gadaganlyga ýol bermezlik |
+| [art-626](art-626.md) | 626-nji madda. Tirkeşikli kärende |
+| [art-627](art-627.md) | 627-nji madda. Kärendesine berlen emlägi möhletinden öň gaýtaryp bermek |
+| [art-628](art-628.md) | 628-nji madda. Möhletsiz baglaşylan kärende şertnamasyny ýatyrmak |
+| [art-629](art-629.md) | 629-nji madda. Kärendeçi ölen halatynda kärende şertnamasyny ýatyrmak |
+| [art-630](art-630.md) | 630-nji madda. Kärendesine berlen emlägiň gaýtarylyp berilmezligi bilen ýetirilen zyýanyň |
+| [art-631](art-631.md) | 631-nji madda. Mazmuny |
+| [art-632](art-632.md) | 632-nji madda. Şertnamanyň görnüşi |
+| [art-633](art-633.md) | 633-nji madda. Kärendesine alynýan emlägiň ýazgysy |
+| [art-634](art-634.md) | 634-nji madda. Kärendesine berijiniň borçlary |
+| [art-635](art-635.md) | 635-nji madda. Kärendeçiniň borçlary |
+| [art-636](art-636.md) | 636-nji madda. Kärendesine berijiniň girew goýmak hukugy |
+| [art-637](art-637.md) | 637-nji madda. Zerur çykdajylaryň öwezini dolmak |
+| [art-638](art-638.md) | 638-nji madda. Kärendesine berijiniň razylygy bilen edilen çykdajylaryň öwezini dolmak |
+| [art-639](art-639.md) | 639-nji madda. Ýygnalmadyk hasylyň öwezini dolmak |
+| [art-640](art-640.md) | 640-nji madda. Kärendeçiniň täze kärendeçiniň öňündäki borçlary |
+| [art-641](art-641.md) | 641-nji madda. Kärendäniň närsesini yzyna gaýtaryp bermek borjy |
+| [art-642](art-642.md) | 642-nji madda. Kärendeçiniň öz goýan abzalyny-şaýyny aýryp alyp galmak hukugy |
+| [art-643](art-643.md) | 643-nji madda. Kärende şertnamasyny uzaltmak talaby |
+| [art-644](art-644.md) | 644-nji madda. Möhletiniň tamamlanmagy bilen kärende şertnamasynyň ýatyrylmagy |
+| [art-645](art-645.md) | 645-nji madda. Kesgitsiz möhlete baglaşylan kärende şertnamasynyň ýatyrylmagy |
+| [art-646](art-646.md) | 646-nji madda. Mazmuny |
+| [art-647](art-647.md) | 647-nji madda. Françaýz berijiniň borçlary |
+| [art-648](art-648.md) | 648-nji madda. Françaýz alyjynyň borçlary |
+| [art-649](art-649.md) | 649-nji madda. Maglumaty bermek |
+| [art-650](art-650.md) | 650-nji madda. Şertnamanyň görnüşi we mazmuny |
+| [art-651](art-651.md) | 651-nji madda. Şertnamanyň dowamlylygy |
+| [art-652](art-652.md) | 652-nji madda. Loýal bäsdeşlik |
+| [art-653](art-653.md) | 653-nji madda. Françaýz berijiniň jogapkärçiligi |
+| [art-654](art-654.md) | 654-nji madda. Düşünje |
+| [art-655](art-655.md) | 655-nji madda. Ssuda berijiniň jogapkärçiligi |
+| [art-656](art-656.md) | 656-nji madda. Ssuda berijiniň kemçilikler üçin jogapkärçiligi |
+| [art-657](art-657.md) | 657-nji madda. Zatdan niýetlenilişi boýunça peýdalanmak |
+| [art-658](art-658.md) | 658-nji madda. Çykdajylary çekmek borjy |
+| [art-659](art-659.md) | 659-nji madda. Zadyň könelmegi |
+| [art-660](art-660.md) | 660-nji madda. Zady gaýtaryp bermek borjy |
+| [art-661](art-661.md) | 661-nji madda. Ssuda şertnamasyny ýatyrmaga bolan hukuk |
+| [art-662](art-662.md) | 662-nji madda. Mazmuny |
+| [art-663](art-663.md) | 663-nji madda. Şertnamanyň görnüşi |
+| [art-664](art-664.md) | 664-nji madda. Şertnama boýunça göterimler |
+| [art-665](art-665.md) | 665-nji madda. Şertnamanyň ýatyrylmagy |
+| [art-666](art-666.md) | 666-nji madda. Karz bermek wadasyny yzyna almak |
+| [art-667](art-667.md) | 667-nji madda. Mazmuny |
+| [art-668](art-668.md) | 668-nji madda. Hak |
+| [art-669](art-669.md) | 669-nji madda. Çykdajylar sanawynyň artdyrylmagy |
+| [art-670](art-670.md) | 670-nji madda. Potratçynyň işi hut özüniň ýerine ýetirmek borjy |
+| [art-671](art-671.md) | 671-nji madda. Baş potratçy we kömekçi potratçy |
+| [art-672](art-672.md) | 672-nji madda. Buýrujynyň ýardam etmegi |
+| [art-673](art-673.md) | 673-nji madda. Potratçynyň girew goýmak hukugy |
+| [art-674](art-674.md) | 674-nji madda. Gurluşyk işleri ýerine ýetirilende üpjünçilik ipotekasy |
+| [art-675](art-675.md) | 675-nji madda. Buýrujynyň şertnamany ýatyrmaga hukugy |
+| [art-676](art-676.md) | 676-nji madda. Işleri kemçiliksiz ýerine ýetirmek borjy |
+| [art-677](art-677.md) | 677-nji madda. Kemçilikleri düzetmek |
+| [art-678](art-678.md) | 678-nji madda. Kemçilikleri düzetmek üçin möhlet. |
+| [art-679](art-679.md) | 679-nji madda. Işleriň potratçynyň materiallaryndan ýerine ýetirilmegi |
+| [art-680](art-680.md) | 680-nji madda. Duýdurmak borjy |
+| [art-681](art-681.md) | 681-nji madda. Hak tölemek |
+| [art-682](art-682.md) | 682-nji madda. Işi kabul etmek |
+| [art-683](art-683.md) | 683-nji madda. Kepillendirme |
+| [art-684](art-684.md) | 684-nji madda. Jogapkärçiligi şertnama esasynda aradan aýyrmak |
+| [art-685](art-685.md) | 685-nji madda. Töwekgelçiligi bölmek |
+| [art-686](art-686.md) | 686-nji madda. Buýrujynyň jogapkärçiligi |
+| [art-687](art-687.md) | 687-nji madda. Durmuş häsiýetli işleriň ýerine ýetirilmegi |
+| [art-688](art-688.md) | 688-nji madda. Buýrujynyň hukuk kepillikleri |
+| [art-689](art-689.md) | 689-nji madda. Şertnamanyň görnüşi |
+| [art-690](art-690.md) | 690-nji madda. Işleriň bahasy we tölegiň tölenilmegi |
+| [art-691](art-691.md) | 691-nji madda. Gurluşyk potratçylyk şertnamasy |
+| [art-692](art-692.md) | 692-nji madda. Geçirilýän işleriň howpsuzlygy üçin jogapkärçilik |
+| [art-693](art-693.md) | 693-nji madda. Taslama-çenlik resminamasy |
+| [art-694](art-694.md) | 694-nji madda. Gurluşyk üçin ýer böleginiň berilmegi |
+| [art-695](art-695.md) | 695-nji madda. Gurluşyk konserwasiýa edilende taraplaryň borçlary |
+| [art-696](art-696.md) | 696-nji madda. Işleriň hili üçin potratçynyň jogapkärçiligi |
+| [art-697](art-697.md) | 697-nji madda. Taslama we gözleg işleri üçin potratçylyk şertnamasy |
+| [art-698](art-698.md) | 698-nji madda. Taslama we gözleg işleri üçin başlangyç maglumatlar |
+| [art-699](art-699.md) | 699-nji madda. Ylmy-barlag, tejribe-konstruktorçylyk we tehnologik işler üçin şertnamalar |
+| [art-700](art-700.md) | 700-nji madda. Işleriň ýerine ýetirilmegi |
+| [art-701](art-701.md) | 701-nji madda. Şertnama baradaky maglumatlaryň ýaşyrynlygy |
+| [art-702](art-702.md) | 702-nji madda. Taraplaryň işleriň netijelerine bolan hukuklary |
+| [art-703](art-703.md) | 703-nji madda. Tölegli hyzmatlar etmek şertnamasy |
+| [art-704](art-704.md) | 704-nji madda. Tölegli hyzmatlar etmek şertnamasynyň ýerine ýetirilmegi |
+| [art-705](art-705.md) | 705-nji madda. Hyzmatlar üçin töleg |
+| [art-706](art-706.md) | 706-nji madda. Tölegli hyzmatlar etmek şertnamasyny ýerine ýetirmekden birtaraplaýyn ýüz döndermek |
+| [art-707](art-707.md) | 707-nji madda. Tölegli hyzmatlar etmek şertnamasynyň hukuk taýdan kadalaşdyrylmagy |
+| [art-708](art-708.md) | 708-nji madda. Maglumat bermek hakynda hyzmatlary etmek şertnamasynyň aýratynlyklary |
+| [art-709](art-709.md) | 709-nji madda. Düşünje |
+| [art-710](art-710.md) | 710-nji madda. Syýahat hyzmaty şertnamasynyň mazmuny |
+| [art-711](art-711.md) | 711-nji madda. Syýahatçyny üçünji şahs bilen çalşyrmak |
+| [art-712](art-712.md) | 712-nji madda. Kepillendirmeleri bermek we kemçilikleri düzetmek |
+| [art-713](art-713.md) | 713-nji madda. Tölemeli haky azaltmak |
+| [art-714](art-714.md) | 714-nji madda. Kemçilik sebäpli syýahatçynyň başlangyjy boýunça şertnamany ýatyrmak |
+| [art-715](art-715.md) | 715-nji madda. Zyýanyň öweziniň dolunmagy |
+| [art-716](art-716.md) | 716-nji madda. Hak isleýiş wagtynyň möhleti |
+| [art-717](art-717.md) | 717-nji madda. Jogapkärçiligi ýol berilýän derejede çäklendirmek |
+| [art-718](art-718.md) | 718-nji madda. Syýahat başlanmazyndan öň şertnamadan ýüz döndermek |
+| [art-719](art-719.md) | 719-nji madda. Ýeňip geçip bolmaýan güýjüň netijesinde şertnamany ýatyrmak |
+| [art-720](art-720.md) | 720-nji madda. Syýahatçynyň kanuny hukuklaryny çäklendirýän ylalaşyklara ýol bermezlik |
+| [art-721](art-721.md) | 721-nji madda. Düşünje |
+| [art-722](art-722.md) | 722-nji madda. Daşaýjynyň jogapkärçiligi |
+| [art-723](art-723.md) | 723-nji madda. Şertnama baglaşmak borjy |
+| [art-724](art-724.md) | 724-nji madda. Birnäçe ulag serişdeleri bilen ýük daşamak |
+| [art-725](art-725.md) | 725-nji madda. Şertnamanyň görnüşi |
+| [art-726](art-726.md) | 726-nji madda. Haryt-ulag delilhaty düzmegiň düzgünleri |
+| [art-727](art-727.md) | 727-nji madda. Haryt-ulag delilhatyň rekwizitleri |
+| [art-728](art-728.md) | 728-nji madda. Iberijiniň jogapkärçiligi |
+| [art-729](art-729.md) | 729-nji madda. Daşaýjynyň ýük alandaky borçlary |
+| [art-730](art-730.md) | 730-nji madda. Ýük daşamak şertnamasyny baglaşmagyň prezumpsiýasy |
+| [art-731](art-731.md) | 731-nji madda. Ýüküň ýaramaz hilli gaplanmagyndan ýetirilen zyýan üçin iberijiniň jogapkärçiligi |
+| [art-732](art-732.md) | 732-nji madda. Iberijiniň zerur maglumaty bermek borjy |
+| [art-733](art-733.md) | 733-nji madda. Iberijiniň hukuklary |
+| [art-734](art-734.md) | 734-nji madda. Ýük berlende alyjynyň hukuklary |
+| [art-735](art-735.md) | 735-nji madda. Şertnamany ýerine ýetirmegiň mümkin däldigi |
+| [art-736](art-736.md) | 736-nji madda. Ýüküň berilmegine päsgel berýän ýagdaýlar |
+| [art-737](art-737.md) | 737-nji madda. Iberijiniň görkezmeleri esasynda edilen çykdajylaryň öweziniň dolunmagyna |
+| [art-738](art-738.md) | 738-nji madda. Daşaýjynyň girew hukugy |
+| [art-739](art-739.md) | 739-nji madda. Daşaýjynyň jogapkärçiliginiň esasy şertleri |
+| [art-740](art-740.md) | 740-nji madda. Subut etmek borjy |
+| [art-741](art-741.md) | 741-nji madda. Ýüki eltmegiň möhletiniň geçirilmegi |
+| [art-742](art-742.md) | 742-nji madda. Ýüküň ýitirilmegi |
+| [art-743](art-743.md) | 743-nji madda. Goşmaça hak tölenmegini talap etmek hukugy |
+| [art-744](art-744.md) | 744-nji madda. Howply bolup durýan ýükleri ibermegiň düzgünleri |
+| [art-745](art-745.md) | 745-nji madda. Ýük ýitirilende onuň gymmatyny kesgitlemek |
+| [art-746](art-746.md) | 746-nji madda. Ýük zaýalananda zyýanyň öwezini dolmak |
+| [art-747](art-747.md) | 747-nji madda. Haryt-ulag delilhatda aýratyn gyzyklanma hakynda bellik |
+| [art-748](art-748.md) | 748-nji madda. Üpjün edilen zyýanyň öwezini dolmak boýunça göterimleri talap etmek |
+| [art-749](art-749.md) | 749-nji madda. Ýükleri daşamakda şertnamadan daşary talaplar |
+| [art-750](art-750.md) | 750-nji madda. Daşaýjyny jogapkärçilikden boşatmaga ýol bermezlik |
+| [art-751](art-751.md) | 751-nji madda. Mazmuny |
+| [art-752](art-752.md) | 752-nji madda. Daşaýyşdan gelip çykýan hukuklar boýunça hak isleýiş wagt möhleti |
+| [art-753](art-753.md) | 753-nji madda. Hak isleýiş wagtynyň möhletini togtatmak |
+| [art-754](art-754.md) | 754-nji madda. Birek-biregi çalyşýan dürli daşaýjylaryň jogapkärçiligi |
+| [art-755](art-755.md) | 755-nji madda. Degişli resminamalary bermek borjy |
+| [art-756](art-756.md) | 756-nji madda. Birek-biregi çalyşýan daşaýjylar babatda zyýanyň öwezini dolmak talaby |
+| [art-757](art-757.md) | 757-nji madda. Zyýanyň öwezi dolunanda regres hukugy |
+| [art-758](art-758.md) | 758-nji madda. Daşaýjynyň tölege ukypsyzlygynyň netijeleri |
+| [art-759](art-759.md) | 759-nji madda. Amala aşyrylan regres hukugy jedelleşmek |
+| [art-760](art-760.md) | 760-nji madda. Biri-birini çalyşýan daşaýjylaryň arasynda özara ylalaşyk |
+| [art-761](art-761.md) | 761-nji madda. Ylalaşyklaryň hakyky däldigi |
+| [art-762](art-762.md) | 762-nji madda. Düşünje |
+| [art-763](art-763.md) | 763-nji madda. Tabşyryk üçin hak |
+| [art-764](art-764.md) | 764-nji madda. Üçünji tarapa täzeden tabşyrmak |
+| [art-765](art-765.md) | 765-nji madda. Görkezmelerden çykmak |
+| [art-766](art-766.md) | 766-nji madda. Maglumatlary we hasabaty bermek borjy |
+| [art-767](art-767.md) | 767-nji madda. Ýaşyrynlyk |
+| [art-768](art-768.md) | 768-nji madda. Ýerine ýetirişiň netijelerini ynanyja bermek borjy |
+| [art-769](art-769.md) | 769-nji madda. Ynanyjynyň emlägi |
+| [art-770](art-770.md) | 770-nji madda. Çykdajylaryň öwezini dolmak |
+| [art-771](art-771.md) | 771-nji madda. Hakujy tölemek borjy |
+| [art-772](art-772.md) | 772-nji madda. Günäsiz dörän zyýanyň öwezini dolmak |
+| [art-773](art-773.md) | 773-nji madda. Günäli hereketler bilen ýetirilen zyýanyň öwezini dolmak |
+| [art-774](art-774.md) | 774-nji madda. Şertnamany ýatyrmak |
+| [art-775](art-775.md) | 775-nji madda. Ynanyjynyň ölmegi ýa-da kämillik ukybynyň ýoklugy |
+| [art-776](art-776.md) | 776-nji madda. Ynanylanyň ölmegi |
+| [art-777](art-777.md) | 777-nji madda. Düşünje |
+| [art-778](art-778.md) | 778-nji madda. Mazmuny |
+| [art-779](art-779.md) | 779-nji madda. Ynançly dolandyryjynyň hukuklary we borçlary |
+| [art-780](art-780.md) | 780-nji madda. Eýeçiligi ynançly dolandyrmak bilen baglanyşykly çykdajylaryň öwezini dolmak |
+| [art-781](art-781.md) | 781-nji madda. Eýeçiligi ynançly dolandyrmak şertnamasynyň görnüşi |
+| [art-782](art-782.md) | 782-nji madda. Ynançly dolandyryjynyň jogapkärçiligi |
+| [art-783](art-783.md) | 783-nji madda. Tabşyryk şertnamasynyň kadalaryny ulanmak |
+| [art-784](art-784.md) | 784-nji madda. Mazmuny |
+| [art-785](art-785.md) | 785-nji madda. Ekspeditordan ynsaplylygy talap etmek |
+| [art-786](art-786.md) | 786-nji madda. Buýrujynyň borçlary |
+| [art-787](art-787.md) | 787-nji madda. Harydyň sanma-san barlagy |
+| [art-788](art-788.md) | 788-nji madda. Ýüki ätiýaçlandyrmak borjy |
+| [art-789](art-789.md) | 789-nji madda. Ekspedisiýanyň ätiýaçlandyryş şertnamasy |
+| [art-790](art-790.md) | 790-nji madda. Zyýan hakynda öz wagtynda habar bermek borjy |
+| [art-791](art-791.md) | 791-nji madda. Harydy almazlygyň netijeleri |
+| [art-792](art-792.md) | 792-nji madda. Kabul edilende ýüküň ýagdaýyny barlamagyň mümkin bolmazlygy |
+| [art-793](art-793.md) | 793-nji madda. Öz güýçleriň bilen ýük daşamak hukugy |
+| [art-794](art-794.md) | 794-nji madda. Ekspeditoryň jogapkärçiligi |
+| [art-795](art-795.md) | 795-nji madda. Üçünji şahs tarapyndan ýetirilen zyýan |
+| [art-796](art-796.md) | 796-nji madda. Ekspeditoryň günäli hereketleri bilen ýetirilen zyýanyň öwezini dolmak |
+| [art-797](art-797.md) | 797-nji madda. Hak tölemegiň tertibi |
+| [art-798](art-798.md) | 798-nji madda. Mazmuny |
+| [art-799](art-799.md) | 799-nji madda. Dellalyň hyzmatlarynyň öwezini dolmak |
+| [art-800](art-800.md) | 800-nji madda. Eksklýuziw tabşyryk |
+| [art-801](art-801.md) | 801-nji madda. Dellalçylyk şertnamasyny ýatyrmak |
+| [art-802](art-802.md) | 802-nji madda. Dellala hak tölenilmegine ýol bermezlik |
+| [art-803](art-803.md) | 803-nji madda. Ýaşaýyş jaý rieltory |
+| [art-804](art-804.md) | 804-nji madda. Hak almaga ýol bermezlik |
+| [art-805](art-805.md) | 805-nji madda. Karz alyş-beriş boýunça dellal |
+| [art-806](art-806.md) | 806-nji madda. Şertnamanyň görnüşi |
+| [art-807](art-807.md) | 807-nji madda. Hak tölemek borjy |
+| [art-808](art-808.md) | 808-nji madda. Mazmuny |
+| [art-809](art-809.md) | 809-nji madda. Şertnamanyň gutarnykly ýazgysy |
+| [art-810](art-810.md) | 810-nji madda. Şertleşilen tabşyryk |
+| [art-811](art-811.md) | 811-nji madda. Nusgalyklary saklamak |
+| [art-812](art-812.md) | 812-nji madda. Inkasso üçin ygtyýarlygyň ýokdugy |
+| [art-813](art-813.md) | 813-nji madda. Taraplaryň ikisiniň öňündäki jogapkärçilik |
+| [art-814](art-814.md) | 814-nji madda. Taraplaryň ikisinden hem hak talap etmek hukugy |
+| [art-815](art-815.md) | 815-nji madda. Žurnal |
+| [art-816](art-816.md) | 816-nji madda. Žurnaldan göçürmeler |
+| [art-817](art-817.md) | 817-nji madda. Düşünje |
+| [art-818](art-818.md) | 818-nji madda. Söwda wekiliniň borçlary |
+| [art-819](art-819.md) | 819-nji madda. Hakyň tölenmegi |
+| [art-820](art-820.md) | 820-nji madda. Hakyň möçberleri |
+| [art-821](art-821.md) | 821-nji madda. Aýratyn hak |
+| [art-822](art-822.md) | 822-nji madda. Bäsdeşlik hakynda şert |
+| [art-823](art-823.md) | 823-nji madda. Şertnamanyň hereket edişi |
+| [art-824](art-824.md) | 824-nji madda. Öwezlik tölegine bolan hukuk |
+| [art-825](art-825.md) | 825-nji madda. Düşünje |
+| [art-826](art-826.md) | 826-nji madda. Komissioneriň borçlary |
+| [art-827](art-827.md) | 827-nji madda. Komitentiň görkezmeleri |
+| [art-828](art-828.md) | 828-nji madda. Nyrhyň çäkleri |
+| [art-829](art-829.md) | 829-nji madda. Amatly baglaşylan geleşik |
+| [art-830](art-830.md) | 830-nji madda. Zaýalanan ýa-da kemçilikleri bolan komission haryt |
+| [art-831](art-831.md) | 831-nji madda. Komissioneriň haryt üçin jogapkärçiligi |
+| [art-832](art-832.md) | 832-nji madda. Komissioneriň töwekgelçiligi |
+| [art-833](art-833.md) | 833-nji madda. Komissioneriň komission haky. |
+| [art-834](art-834.md) | 834-nji madda. Meňzeş geleşikler |
+| [art-835](art-835.md) | 835-nji madda. Kadalaryň ulanylarlygy |
+| [art-836](art-836.md) | 836-nji madda. Mazmuny |
+| [art-837](art-837.md) | 837-nji madda. Ýatyrmak |
+| [art-838](art-838.md) | 838-nji madda. Sylagyň birnäçe şahs tarapyndan talap edilmegi |
+| [art-839](art-839.md) | 839-nji madda. Bäsleşik |
+| [art-840](art-840.md) | 840-nji madda. Bäsleşigiň şertleriniň üýtgedilmegine ýol berilmezligi |
+| [art-841](art-841.md) | 841-nji madda. Ýeňijini kesgitlemek |
+| [art-842](art-842.md) | 842-nji madda. Bäsleşikde birnäçe şahsyň ýeňmegi |
+| [art-843](art-843.md) | 843-nji madda. Ýerine ýetirilen işlere eýeçilik hukugy |
+| [art-844](art-844.md) | 844-nji madda. Mazmuny |
+| [art-845](art-845.md) | 845-nji madda. Emlägi saklamagyň tölegsizligi |
+| [art-846](art-846.md) | 846-nji madda. Zat tölegsiz saklanylanda saklaýjynyň borjy |
+| [art-847](art-847.md) | 847-nji madda. Zady üçünji şahsa saklamaga bermek |
+| [art-848](art-848.md) | 848-nji madda. Saklamak üçin tabşyrylan zatdan peýdalanmaga ýol berilmezligi |
+| [art-849](art-849.md) | 849-nji madda. Zady saklamagyň tertibini üýtgetmek |
+| [art-850](art-850.md) | 850-nji madda. Zadyň häsiýetleri bilen ýetirilen zyýanyň öwezini dolmak |
+| [art-851](art-851.md) | 851-nji madda. Saklamaga tabşyrylan zady gaýtarmagyň möhleti |
+| [art-852](art-852.md) | 852-nji madda. Zady saklaýjynyň zady yzyna almak hakyndaky talaby |
+| [art-853](art-853.md) | 853-nji madda. Saklamaga tabşyrylan zadyň yzyna gaýtarylýan ýeri |
+| [art-854](art-854.md) | 854-nji madda. Saklamaga tabşyrylan zadyň miwelerini bermek borjy |
+| [art-855](art-855.md) | 855-nji madda. Bilkastlaýyn ýa-da gödek seresapsyzlygy üçin zady saklaýjynyň jogapkärçiligi |
+| [art-856](art-856.md) | 856-nji madda. Hak tölemek borjy |
+| [art-857](art-857.md) | 857-nji madda. Saklamaga tabşyrylan zady saklap galmak hukugy |
+| [art-858](art-858.md) | 858-nji madda. Kysymdaş zatlary saklamaga tabşyrmagyň aýratynlyklary |
+| [art-859](art-859.md) | 859-nji madda. Myhmanhanalarda zady saklamaga tabşyrmagyň aýratynlyklary |
+| [art-860](art-860.md) | 860-nji madda. Ýeňip geçip bolmaýan güýçde jogapkärçilikden boşatmak |
+| [art-861](art-861.md) | 861-nji madda. Mazmuny |
+| [art-862](art-862.md) | 862-nji madda. Harydy saklamak baradaky borçnamalary ynsaply ýerine ýetirmek borjy |
+| [art-863](art-863.md) | 863-nji madda. Emläk saklaýjy tarapyndan harydyň sanyny barlamak |
+| [art-864](art-864.md) | 864-nji madda. Saklamaga tabşyrylan harydy gözden geçirmäge bolan hukuk |
+| [art-865](art-865.md) | 865-nji madda. Habar bermek borjy |
+| [art-866](art-866.md) | 866-nji madda. Zyýanyň öwezini dolmak borjy |
+| [art-867](art-867.md) | 867-nji madda. Kysymdaş zatlary saklamagyň aýratynlyklary |
+| [art-868](art-868.md) | 868-nji madda. Saklamaga tabşyrylan harydy satmak |
+| [art-869](art-869.md) | 869-nji madda. Ammar şahadatnamasy |
+| [art-870](art-870.md) | 870-nji madda. Ammar şahadatnamasynyň rekwizitleri |
+| [art-871](art-871.md) | 871-nji madda. Warrant |
+| [art-872](art-872.md) | 872-nji madda. Orderlik ammar şahadatnamasy |
+| [art-873](art-873.md) | 873-nji madda. Indossirlenen ammar şahadatnamasy üçin jogapkärçilik |
+| [art-874](art-874.md) | 874-nji madda. Indossamentiň dogrulygynyň prezumpsiýasy |
+| [art-875](art-875.md) | 875-nji madda. Ammar şahadatnamasynyň ýitirilmegi |
+| [art-876](art-876.md) | 876-nji madda. Saklamaga tabşyrylan harydyň girewe goýulmagy |
+| [art-877](art-877.md) | 877-nji madda. Ammar şahadatnamasynyň täze eýesine girew hukugynyň geçmegi |
+| [art-878](art-878.md) | 878-nji madda. Saklamaga tabşyrylan harydy yzyna almak talabyna ýol bermezlik |
+| [art-879](art-879.md) | 879-nji madda. Goşmaça möhletiň bellenilmegi |
+| [art-880](art-880.md) | 880-nji madda. Mazmuny |
+| [art-881](art-881.md) | 881-nji madda. Ätiýaçlandyryş şertnamasyny baglaşmak borjy |
+| [art-882](art-882.md) | 882-nji madda. Hökmany döwlet ätiýaçlandyryş |
+| [art-883](art-883.md) | 883-nji madda. Ätiýaçlandyryş şertnamasy |
+| [art-884](art-884.md) | 884-nji madda. Gaýtadan ätiýaçlandyryş şertnamasy |
+| [art-885](art-885.md) | 885-nji madda. Ätiýaçlandyryş şertnamasynyň ýitirilmeginiň netijeleri |
+| [art-886](art-886.md) | 886-nji madda. Ätiýaçlandyryş wekiliniň hukuklary |
+| [art-887](art-887.md) | 887-nji madda. Ätiýaçlandyryşyň başlanmagy |
+| [art-888](art-888.md) | 888-nji madda. Ätiýaçlandyryş gatanjyny artdyrmagyň netijeleri |
+| [art-889](art-889.md) | 889-nji madda. Maglumat bermek borjy |
+| [art-890](art-890.md) | 890-nji madda. Nädogry maglumatlary habar bermegiň netijeleri |
+| [art-891](art-891.md) | 891-nji madda. Habar berilmezligi sebäpli ätiýaçlandyryş şertnamasyny ýatyrmak |
+| [art-892](art-892.md) | 892-nji madda. Maglumat berilmezligi sebäpli ätiýaçlandyryş şertnamasyny ýatyrmagyň möhleti |
+| [art-893](art-893.md) | 893-nji madda. Ätiýaçlandyryş halaty bolandan soň şertnamany ýatyrmak |
+| [art-894](art-894.md) | 894-nji madda. Ýokary howplulyk hakynda habary bermek borjy |
+| [art-895](art-895.md) | 895-nji madda. Ätiýaçlandyryş halatynyň bolanlygy hakynda habar bermek borjy |
+| [art-896](art-896.md) | 896-nji madda. Ätiýaçlandyryş gatanjyny tölemek borjy |
+| [art-897](art-897.md) | 897-nji madda. Birinji ätiýaçlandyryş gatanjy |
+| [art-898](art-898.md) | 898-nji madda. Ätiýaçlandyryş gatanjynyň öz wagtynda tölenilmezligi |
+| [art-899](art-899.md) | 899-nji madda. Ätiýaçlandyryş gatanjynyň öz wagtynda tölenmezligi sebäpli şertnamany ýatyrmak |
+| [art-900](art-900.md) | 900-nji madda. Ätiýaçlandyryş gatanjyny tölemegiň bes edilmegi |
+| [art-901](art-901.md) | 901-nji madda. Zyýanyň öwezini pul bilen dolmak borjy |
+| [art-902](art-902.md) | 902-nji madda. Zyýanyň öwezini dolmagyň çäkleri |
+| [art-903](art-903.md) | 903-nji madda. Ätiýaçlandyryş deňeşdirmesi |
+| [art-904](art-904.md) | 904-nji madda. Emlägi ätiýaçlandyrmagyň aýratynlyklary |
+| [art-905](art-905.md) | 905-nji madda. Elden giderilen peýdanyň ätiýaçlandyrylyşy |
+| [art-906](art-906.md) | 906-nji madda. Zatlaryň jemini ätiýaçlandyrmak |
+| [art-907](art-907.md) | 907-nji madda. Ätiýaçlandyryşyň öwezini dolmagyň möçberi |
+| [art-908](art-908.md) | 908-nji madda. Gysgaldylan ýa-da doly däl ätiýaçlandyryş. |
+| [art-909](art-909.md) | 909-nji madda. Goşa ätiýaçlandyryşyň hakyky däldigi |
+| [art-910](art-910.md) | 910-nji madda. Ätiýaçlandyryş halaty bolanda ätiýaçlandyrýanyň günäsi |
+| [art-911](art-911.md) | 911-nji madda. Ätiýaçlandyryjynyň görkezmelerini ýerine ýetirmek borjy |
+| [art-912](art-912.md) | 912-nji madda. Ýeňip geçip bolmaýan güýjüň täsiri bilen dörän zyýanyň ätiýaçlandyrylyşy |
+| [art-913](art-913.md) | 913-nji madda. Üçünji şahsyň zyýanyň öwezini dolmak talaby |
+| [art-914](art-914.md) | 914-nji madda. Ätiýaçlandyrylan emlägi aýrybaşgalamagyň netijeleri |
+| [art-915](art-915.md) | 915-nji madda. Ätiýaçlandyrylan emlägiň aýrybaşgalanandygy hakynda habar bermek borjy |
+| [art-916](art-916.md) | 916-nji madda. Ätiýaçlandyrylan emläk aýrybaşgalananda ätiýaçlandyryşy ýatyrmak |
+| [art-917](art-917.md) | 917-nji madda. Başga şahsyň peýdasyna ätiýaçlandyryş şertnamasyny baglaşmak |
+| [art-918](art-918.md) | 918-nji madda. Ätiýaçlandyryş şertnamasynda başga şahsyň hukuklary |
+| [art-919](art-919.md) | 919-nji madda. Ätiýaçlandyrýanyň hukuklary |
+| [art-920](art-920.md) | 920-nji madda. Mazmuny |
+| [art-921](art-921.md) | 921-nji madda. Zyýanyň öwezini göni dolmak talaby |
+| [art-922](art-922.md) | 922-nji madda. Kazyýet çykdajylary we kazyýetden daşary çykdajylar |
+| [art-923](art-923.md) | 923-nji madda. Ätiýaçlandyryjyny jogapkärçilikden boşatmak |
+| [art-924](art-924.md) | 924-nji madda. Hökmany döwlet ätiýaçlandyryşynda jogapkärçilik |
+| [art-925](art-925.md) | 925-nji madda. Mazmuny |
+| [art-926](art-926.md) | 926-nji madda. Şertnamany baglaşmakdan ýüz döndermäge ýol bermezlik |
+| [art-927](art-927.md) | 927-nji madda. Ätiýaçlandyryş gatançlary wagtal-wagtal tölenende şertnamany ýatyrmak |
+| [art-928](art-928.md) | 928-nji madda. Öwezini dolmak hukugyny üçünji şahsa bermek |
+| [art-929](art-929.md) | 929-nji madda. Talabalaýyk bolmadyk üçünji şahs |
+| [art-930](art-930.md) | 930-nji madda. Ätiýaçlandyryjyny zyýanyň öwezini dolmak borjundan boşatmak |
+| [art-931](art-931.md) | 931-nji madda. Öz-özüni öldürende öwezini dolmakdan boşatmak |
+| [art-932](art-932.md) | 932-nji madda. Ätiýaçlandyryş şertnamasyny üýtgetmek |
+| [art-933](art-933.md) | 933-nji madda. Şertnama ýatyrylanda tutup galynmalar |
+| [art-934](art-934.md) | 934-nji madda. Mejbury ýerine ýetirişiň netijeleri |
+| [art-935](art-935.md) | 935-nji madda. Mazmuny |
+| [art-936](art-936.md) | 936-nji madda. Saglyga zyýan ýetirmegiň netijeleri |
+| [art-937](art-937.md) | 937-nji madda. Betbagtçylykly halaty bilkastlaýyn getirmegiň netijeleri |
+| [art-938](art-938.md) | 938-nji madda. Betbagtçylykly halat hakynda habar bermek borjy |
+| [art-939](art-939.md) | 939-nji madda. Regres hukugyna ýol bermezlik |
+| [art-940](art-940.md) | 940-nji madda. Mazmuny |
+| [art-941](art-941.md) | 941-nji madda. Hasapdan göçürmeleri bermek borjy |
+| [art-942](art-942.md) | 942-nji madda. Pul serişdelerini hasapdan öçürmek |
+| [art-943](art-943.md) | 943-nji madda. Hasaba eýelik edijiniň tabşyrygyny ýatyrmagyň netijeleri |
+| [art-944](art-944.md) | 944-nji madda. Syry saklamak borjy |
+| [art-945](art-945.md) | 945-nji madda. Şertnamany ýatyrmak |
+| [art-946](art-946.md) | 946-nji madda. Çek esasynda töleg geçirmek |
+| [art-947](art-947.md) | 947-nji madda. Çekiň inkassasiýasy |
+| [art-948](art-948.md) | 948-nji madda. Mazmuny |
+| [art-949](art-949.md) | 949-nji madda. Bank karzy boýunça göterimiň bellenilen möçberleri |
+| [art-950](art-950.md) | 950-nji madda. Kanunda bellenilen göterimleriň möçberleri |
+| [art-951](art-951.md) | 951-nji madda. Goşmaça üpjünçiligi ulanmak |
+| [art-952](art-952.md) | 952-nji madda. Şertnamany ýatyrmak |
+| [art-953](art-953.md) | 953-nji madda. Karz möhletinden öň yzyna gaýtarylanda zyýanyň öwezini dolmak |
+| [art-954](art-954.md) | 954-nji madda. Karz bölekleýin yzyna gaýtarylanda karz gatnaşyklaryny ýatyrmak |
+| [art-955](art-955.md) | 955-nji madda. Mazmuny |
+| [art-956](art-956.md) | 956-nji madda. Karz edaralarynyň ýolbaşçylarynyň jogapkärçiligi |
+| [art-957](art-957.md) | 957-nji madda. Süýşürintgi kitapçasy |
+| [art-958](art-958.md) | 958-nji madda. Mazmuny |
+| [art-959](art-959.md) | 959-nji madda. Inkasso tabşyrygy |
+| [art-960](art-960.md) | 960-nji madda. Halkara hukugynyň adatlary |
+| [art-961](art-961.md) | 961-nji madda. Mazmuny |
+| [art-962](art-962.md) | 962-nji madda. Bank kepilligi üçin hak |
+| [art-963](art-963.md) | 963-nji madda. Kepiliň borçnamasynyň esasy borçnamadan garaşsyzlygy |
+| [art-964](art-964.md) | 964-nji madda. Bank kepilliginiň yzyna alynmagyna ýol bermezlik |
+| [art-965](art-965.md) | 965-nji madda. Benefisiara degişli talabyň başga şahsa berilmegine ýol bermezlik |
+| [art-966](art-966.md) | 966-nji madda. Bank kepilliginiň güýje girmegi |
+| [art-967](art-967.md) | 967-nji madda. Talap bildirmegiň görnüşi |
+| [art-968](art-968.md) | 968-nji madda. Benefisiaryň talabyny alandan soň kepiliň borjy |
+| [art-969](art-969.md) | 969-nji madda. Kepiliň benefisiaryň talabyny kanagatlandyrmakdan ýüz döndermegi |
+| [art-970](art-970.md) | 970-nji madda. Kepiliň borçnamalarynyň çäkleri |
+| [art-971](art-971.md) | 971-nji madda. Kepiliň borçnamalaryny bes etmegiň esaslary |
+| [art-972](art-972.md) | 972-nji madda. Regres hukugy |
+| [art-973](art-973.md) | 973-nji madda. Mazmuny |
+| [art-974](art-974.md) | 974-nji madda. Ýazmaça görnüş |
+| [art-975](art-975.md) | 975-nji madda. Zamun bolýanyň borçnamasynyň möçberi |
+| [art-976](art-976.md) | 976-nji madda. Zamun bolýanyň ýüz döndermegi |
+| [art-977](art-977.md) | 977-nji madda. Zamun bolýanyň raýdaş jogapkärçiligi |
+| [art-978](art-978.md) | 978-nji madda. Birnäçe zamun bolýanlar |
+| [art-979](art-979.md) | 979-nji madda. Öňki kreditorlar tarapyndan alnan borçnama üçin jogapkärçilik |
+| [art-980](art-980.md) | 980-nji madda. Zamun bolýanyň jogapkärçiliginiň çäkleri |
+| [art-981](art-981.md) | 981-nji madda. Zamun bolýanyň garşylyklary |
+| [art-982](art-982.md) | 982-nji madda. Talapnamalaryň jedelleşilmek we hasaba alynmak mümkinçiligine |
+| [art-983](art-983.md) | 983-nji madda. Zamun bolýanyň jogapkärçiligini azaltmak |
+| [art-984](art-984.md) | 984-nji madda. Baş bergidar tarapyndan tölegiň möhletiniň geçirilmeginiň netijeleri |
+| [art-985](art-985.md) | 985-nji madda. Möhletsiz zamunlykda şertnamany ýatyrmak |
+| [art-986](art-986.md) | 986-nji madda. Zamun bolýanyň boşatmak hakyndaky talaby |
+| [art-987](art-987.md) | 987-nji madda. Talabyň zamun bolýana geçmegi |
+| [art-988](art-988.md) | 988-nji madda. Mazmuny |
+| [art-989](art-989.md) | 989-nji madda. Kontokorrenti ýatyrmak |
+| [art-990](art-990.md) | 990-nji madda. Amala aşyrylan tölegler boýunça göterimler |
+| [art-991](art-991.md) | 991-nji madda. Kontokorrente girizilen talabyň şahsy ýa-da zat üpjünçiligi |
+| [art-992](art-992.md) | 992-nji madda. Mazmuny |
+| [art-993](art-993.md) | 993-nji madda. Resminamany beren şahsyň garşylyklary |
+| [art-994](art-994.md) | 994-nji madda. Hukuklaryň geçiş düzgünleri |
+| [art-995](art-995.md) | 995-nji madda. Görkezijä nägilelikler |
+| [art-996](art-996.md) | 996-nji madda. Resminamany beren şahsyň borçlary |
+| [art-997](art-997.md) | 997-nji madda. Ady ýazylan resminamany özgertmek |
+| [art-998](art-998.md) | 998-nji madda. Gaýtadan bermek |
+| [art-999](art-999.md) | 999-nji madda. Resminamany güýjüni ýitiren diýip ykrar etmek |
+| [art-1000](art-1000.md) | 1000-nji madda. Resminamany güýjüni ýitiren diýip ykrar etmegiň netijeleri |
+| [art-1001](art-1001.md) | 1001-nji madda. Talabyň wagt möhleti |
+| [art-1002](art-1002.md) | 1002-nji madda. Kreditory görkezmezden görkezijä bergi borçnamalary |
+| [art-1003](art-1003.md) | 1003-nji madda. Mazmuny |
+| [art-1004](art-1004.md) | 1004-nji madda. Indossament |
+| [art-1005](art-1005.md) | 1005-nji madda. Hukuklaryň geçmegi |
+| [art-1006](art-1006.md) | 1006-nji madda. Ýerine ýetirmegi talap etmek |
+| [art-1007](art-1007.md) | 1007-nji madda. Ygtyýarly bolmadyk şahsa tölemegiň netijeleri |
+| [art-1008](art-1008.md) | 1008-nji madda. Resminamany çalşyrmak we onuň güýjüni ýitirmegi |
+| [art-1009](art-1009.md) | 1009-nji madda. Talaplaryň wagt möhleti |
+| [art-1010](art-1010.md) | 1010-nji madda. Mazmuny |
+| [art-1011](art-1011.md) | 1011-nji madda. Geleşigiň we tölegiň hakyky bolmagynyň şertleri |
+| [art-1012](art-1012.md) | 1012-nji madda. Mazmuny |
+| [art-1013](art-1013.md) | 1013-nji madda. Bilelikdäki iş hakyndaky şertnama |
+| [art-1014](art-1014.md) | 1014-nji madda. Gatnaşyjylaryň goýumlary |
+| [art-1015](art-1015.md) | 1015-nji madda. Gatnaşyjylaryň umumy emlägi |
+| [art-1016](art-1016.md) | 1016-nji madda. Paýyň üçünji şahsa berilmegine ýol bermezlik |
+| [art-1017](art-1017.md) | 1017-nji madda. Işleri ýöretmek |
+| [art-1018](art-1018.md) | 1018-nji madda. Girdejä we ýitgilere gatnaşmak |
+| [art-1019](art-1019.md) | 1019-nji madda. Gatnaşyjynyň hukuklarynyň geçirilmezligi |
+| [art-1020](art-1020.md) | 1020-nji madda. Bilelikdäki iş hakyndaky şertnamadan ýüz döndermek |
+| [art-1021](art-1021.md) | 1021-nji madda. Bilelikdäki işi bes etmegiň esaslary |
+| [art-1022](art-1022.md) | 1022-nji madda. Bilelikdäki işi bes etmegiň tertibi |
+| [art-1023](art-1023.md) | 1023-nji madda. Mazmuny |
+| [art-1024](art-1024.md) | 1024-nji madda. Şertnamanyň görnüşi |
+| [art-1025](art-1025.md) | 1025-nji madda. Ekläp-saklamagyň möçberi |
+| [art-1026](art-1026.md) | 1026-nji madda. Ekläp-saklamaga almagyň döwürleýinligi |
+| [art-1027](art-1027.md) | 1027-nji madda. Berlen emlägiň eýeçilikden aýrybaşgalanmagyna ýol berilmezligi |
+| [art-1028](art-1028.md) | 1028-nji madda. Ömürlik ekläp-saklamak hakyndaky şertnamany jedelleşmek |
+| [art-1029](art-1029.md) | 1029-nji madda. Berlen emlägiň tötänlikden ýok bolmak ýa-da zaýalanmak töwekgelçiligi |
+| [art-1030](art-1030.md) | 1030-nji madda. Ömürlik ekläp-saklamak şertnamasyndan ýüz döndermek |
+| [art-1031](art-1031.md) | 1031-nji madda. Ekleýjiniň ölmeginiň netijeleri |
+| [art-1032](art-1032.md) | 1032-nji madda. Borçnamanyň bolmazlygy |
+| [art-1033](art-1033.md) | 1033-nji madda. Lotereýa we utuşly oýun |
+| [art-1034](art-1034.md) | 1034-nji madda. Tapawuda bolan geleşik |
+| [art-1035](art-1035.md) | 1035-nji madda. Mazmuny |
+| [art-1036](art-1036.md) | 1036-nji madda. Paýlaryň deňligi |
+| [art-1037](art-1037.md) | 1037-nji madda. Miwelere bolan hukuk |
+| [art-1038](art-1038.md) | 1038-nji madda. Umumy närsäni dolandyrmak |
+| [art-1039](art-1039.md) | 1039-nji madda. Umumy närse dolandyrylanda çözgüt kabul etmek |
+| [art-1040](art-1040.md) | 1040-nji madda. Umumy närsäni dolandyrmagyň düzgünleriniň hukuk oruntutaryna |
+| [art-1041](art-1041.md) | 1041-nji madda. Umumy närsä ygtyýar etmegiň tertibi |
+| [art-1042](art-1042.md) | 1042-nji madda. Umumy närsäni saklamak boýunça çykdajylar |
+| [art-1043](art-1043.md) | 1043-nji madda. Umumy hukugy ýatyrmak |
+| [art-1044](art-1044.md) | 1044-nji madda. Umumy hukugy ýatyrmak hakyndaky ylalaşyk |
+| [art-1045](art-1045.md) | 1045-nji madda. Hakyky özlüginde paýlanylanda umumy hukugyň ýatyrylmagy |
+| [art-1046](art-1046.md) | 1046-nji madda. Umumy hukugy eýeçilikden aýrybaşgalamak arkaly ýatyrmak |
+| [art-1047](art-1047.md) | 1047-nji madda. Paýly eýeleriň raýdaş jogapkärçiligi |
+| [art-1048](art-1048.md) | 1048-nji madda. Eýeler babatda talaplary kanagatlandyrmak |
+| [art-1049](art-1049.md) | 1049-nji madda. Umumy hukuk bes edilende paýly eýeleriň jogapkärçiligi |
+| [art-1050](art-1050.md) | 1050-nji madda. Umumy hukugy ýatyrmak talabyna hak isleýiş wagtynyň möhleti |
+| [art-1051](art-1051.md) | 1051-nji madda. Kesekiniň işlerini ýöredijiniň borçlary |
+| [art-1052](art-1052.md) | 1052-nji madda. Howpuň öňüni almak maksady bilen işleri ýöretmek |
+| [art-1053](art-1053.md) | 1053-nji madda. Habar bermek borjy |
+| [art-1054](art-1054.md) | 1054-nji madda. Ýerine ýetirilen iş hakynda hasabat bermek |
+| [art-1055](art-1055.md) | 1055-nji madda. Çykdajylaryň öwezini dolmak |
+| [art-1056](art-1056.md) | 1056-nji madda. Edilen çykdajylaryň öweziniň dolunmagyna ýol bermezlik |
+| [art-1057](art-1057.md) | 1057-nji madda. Özüniň işlerini ýerine ýetirýändigi hakynda çak etmek |
+| [art-1058](art-1058.md) | 1058-nji madda. Yzyna gaýtaryp bermek borjy |
+| [art-1059](art-1059.md) | 1059-nji madda. Yzyna gaýtarmak talabynyň mümkin däldigi |
+| [art-1060](art-1060.md) | 1060-nji madda. Netijäniň gazanylmazlygy |
+| [art-1061](art-1061.md) | 1061-nji madda. Esassyz baýlaşmagyň hakyky özlüginde yzyna gaýtaryp berilmegi |
+| [art-1062](art-1062.md) | 1062-nji madda. Esassyz baýlaşmagyň gymmatynyň öwezini dolmak |
+| [art-1063](art-1063.md) | 1063-nji madda. Hukugy başga şahsa esassyz geçirmegiň netijeleri |
+| [art-1064](art-1064.md) | 1064-nji madda. Jebir çekene alynmadyk girdejileriň öwezini dolmak |
+| [art-1065](art-1065.md) | 1065-nji madda. Yzyna gaýtarylyp berilmäge degişli emläge edilen harajatlaryň öwezini dolmak |
+| [art-1066](art-1066.md) | 1066-nji madda. Hukuk esasynyň ýoklugy mälim bolandaky ýokarlandyrylan jogapkärçilik |
+| [art-1067](art-1067.md) | 1067-nji madda. Ygtyýarlygy bolmadyk şahsyň ygtyýar etmegi |
+| [art-1068](art-1068.md) | 1068-nji madda. Kanunyň ýa-da oňat häsiýetleriň bozulmagynda ýerine ýetiriş |
+| [art-1069](art-1069.md) | 1069-nji madda. Mazmuny |
+| [art-1070](art-1070.md) | 1070-nji madda. Zyýan ýetirýän maglumatlaryň ýaýradylmagynyň netijeleri |
+| [art-1071](art-1071.md) | 1071-nji madda. Kämillik ýaşyna ýetmedik şahsyň ýetiren zyýany üçin jogapkärçilik |
+| [art-1072](art-1072.md) | 1072-nji madda. Psihiki bozulmadan ejir çekýän şahs tarapyndan ýetirilen zyýanyň öwezini dolmak |
+| [art-1073](art-1073.md) | 1073-nji madda. Wagtlaýyn psihiki bozulma ýagdaýynda ýetirilen zyýanyň öwezini dolmak |
+| [art-1074](art-1074.md) | 1074-nji madda. Gulluk borçlary berjaý edilende ýetirilen zyýanyň öwezini dolmak |
+| [art-1075](art-1075.md) | 1075-nji madda. Ýetirilen zyýan üçin raýdaş jogapkärçilik |
+| [art-1076](art-1076.md) | 1076-nji madda. Ulag serişdeleriniň ulanylmagy netijesinde ýetirilen zyýanyň öwezini dolmak |
+| [art-1077](art-1077.md) | 1077-nji madda. Gurluşyk etmekden gelip çykýan howpdan ýeten zyýan üçin jogapkärçilik |
+| [art-1078](art-1078.md) | 1078-nji madda. Ýangyn söndürilende ýüze çykan zyýanyň öwezini dolmak |
+| [art-1079](art-1079.md) | 1079-nji madda. Zyýanyň öwezini dolmak borjunyň aradan aýrylmagyna ýol bermezlik |
+| [art-1080](art-1080.md) | 1080-nji madda. Malyň ýetiren zyýanynyň öwezini dolmak |
+| [art-1081](art-1081.md) | 1081-nji madda. Gurluşygyň çökmeginden ýeten zyýanyň öwezini dolmak |
+| [art-1082](art-1082.md) | 1082-nji madda. Döwlet gullukçysy tarapyndan ýetirilen zyýan üçin döwletiň jogapkärçiligi |
+| [art-1083](art-1083.md) | 1083-nji madda. Jebir çekeniň ölen halatynda zyýanyň öwezini dolmak |
+| [art-1084](art-1084.md) | 1084-nji madda. Lukmançylyk edarasy tarapyndan ýetirilen zyýanyň öwezini dolmak |
+| [art-1085](art-1085.md) | 1085-nji madda. Hak isleýiş wagtynyň möhleti |
+| [art-1086](art-1086.md) | 1086-nji madda. Pes hilli önümi öndüreniň jogapkärçiligi |
+| [art-1088](art-1088.md) | 1088-nji madda. Önüm diýen düşünje |
+| [art-1089](art-1089.md) | 1089-nji madda. Subut etmek borjy |
+| [art-1090](art-1090.md) | 1090-nji madda. Raýdaş jogapkärçilik |
+| [art-1091](art-1091.md) | 1091-nji madda. Saglyga ýetirilen zyýanyň öwezini dolmak |
+| [art-1092](art-1092.md) | 1092-nji madda. Hak isleýiş wagtynyň möhleti |
+| [art-1093](art-1093.md) | 1093-nji madda. Jogapkärçiligiň aradan aýrylmagyna ýol bermezlik |
+| [art-1094](art-1094.md) | 1094-nji madda. Intellektual eýeçilik hukugynyň obýektleri |
+| [art-1095](art-1095.md) | 1095-nji madda. Intellektual hukuklar |
+| [art-1096](art-1096.md) | 1096-nji madda. Intellektual hukuklar we eýeçilik hukugy |
+| [art-1097](art-1097.md) | 1097-nji madda. Intellektual işiň netijesiniň awtory |
+| [art-1098](art-1098.md) | 1098-nji madda. Aýratyn hukuk |
+| [art-1099](art-1099.md) | 1099-nji madda. Aýratyn hukuklaryň hereket ediş möhleti |
+| [art-1100](art-1100.md) | 1100-nji madda. Türkmenistanyň çäginde aýratyn we gaýry intellektual hukuklaryň hereketi |
+| [art-1101](art-1101.md) | 1101-nji madda. Intellektual işiň netijeleriniň we indiwiduallaşdyryş serişdeleriniň |
+| [art-1102](art-1102.md) | 1102-nji madda. Aýratyn hukuga ygtyýarlyk etmek |
+| [art-1103](art-1103.md) | 1103-nji madda. Aýratyn hukugyň başga şahslara şertnamasyz geçmegi |
+| [art-1104](art-1104.md) | 1104-nji madda. Ygtyýarnamaly şertnama |
+| [art-1105](art-1105.md) | 1105-nji madda. Kömekçi ygtyýarnamaly şertnama |
+| [art-1106](art-1106.md) | 1106-nji madda. Mejbury ygtyýarnama |
+| [art-1107](art-1107.md) | 1107-nji madda. Emläk hukuklaryny dolandyrmak boýunça guramalar |
+| [art-1108](art-1108.md) | 1108-nji madda. Intellektual hukuklaryň goralmagy bilen baglanyşykly jedeller |
+| [art-1109](art-1109.md) | 1109-nji madda. Intellektual hukuklaryň goralmagy |
+| [art-1110](art-1110.md) | 1110-nji madda. Aýratyn hukuklaryň goralmagy |
+| [art-1111](art-1111.md) | 1111-nji madda. Intellektual eýeçilik babatda gatnaşyklaryň döwlet tarapyndan |
+| [art-1112](art-1112.md) | 1112-nji madda. Mazmuny |
+| [art-1113](art-1113.md) | 1113-nji madda. Mirasdarlar |
+| [art-1114](art-1114.md) | 1114-nji madda. Ýuridik şahslaryň mirasdarlar hökmünde hasap edilmegi |
+| [art-1115](art-1115.md) | 1115-nji madda. Öz aralarynda biri-biri bilen nikada durmaýan adamlardan doglan çagalaryň |
+| [art-1116](art-1116.md) | 1116-nji madda. Mynasyp däl mirasdar |
+| [art-1117](art-1117.md) | 1117-nji madda. Mirasdar bolup bilmeýän ata-eneler |
+| [art-1118](art-1118.md) | 1118-nji madda. Miras almak hukugyndan kazyýet tarapyndan mahrum edilmegi |
+| [art-1119](art-1119.md) | 1119-nji madda. Mynasyp däl mirasdaryň bagyşlanmagy |
+| [art-1120](art-1120.md) | 1120-nji madda. Mynasyp däl mirasdar diýlip ykrar edilen şahsyň borçlary |
+| [art-1121](art-1121.md) | 1121-nji madda. Şahsy mynasyp däl mirasdar diýip ykrar etmek hakynda hak islegini |
+| [art-1122](art-1122.md) | 1122-nji madda. Miraslyk hukugyndan mahrum edilen şahsyň miras paýy |
+| [art-1123](art-1123.md) | 1123-nji madda. Miraslygyň ýüze çykmagy |
+| [art-1124](art-1124.md) | 1124-nji madda. Miraslygyň ýüze çykan wagty |
+| [art-1125](art-1125.md) | 1125-nji madda. Bir günde ölen şahslaryň miraslygy |
+| [art-1126](art-1126.md) | 1126-nji madda. Şahsyň ölen diýlip yglan edilmeginden soň miraslygyň ýüze çykmagy |
+| [art-1127](art-1127.md) | 1127-nji madda. Miraslygyň ýüze çykan ýeri |
+| [art-1128](art-1128.md) | 1128-nji madda. Daşary ýurtda wagtlaýyn ýaşaýan şahslaryň miraslygynyň ýüze çykan ýeri |
+| [art-1129](art-1129.md) | 1129-nji madda. Daşary ýurtda hemişelik ýaşaýan şahslaryň miraslygynyň ýüze çykan ýeri |
+| [art-1130](art-1130.md) | 1130-nji madda. Daşary ýurtda miraslygyň ýüze çykmagy |
+| [art-1131](art-1131.md) | 1131-nji madda. Miraslyk emläk |
+| [art-1132](art-1132.md) | 1132-nji madda. Geljekki emläk |
+| [art-1133](art-1133.md) | 1133-nji madda. Şahsy häsiýetli hukuklaryň we borçnamalaryň miras boýunça |
+| [art-1134](art-1134.md) | 1134-nji madda. Miras galdyryjynyň emläkleýin däl hukuklarynyň goralmagy |
+| [art-1135](art-1135.md) | 1135-nji madda. Wesýetnamada göz öňünde tutulan emlägi artdyrmagyň netijeleri |
+| [art-1136](art-1136.md) | 1136-nji madda. Şärikli mirasdarlar |
+| [art-1137](art-1137.md) | 1137-nji madda. Mirasdan zady yzyna talap edip almak hukugy |
+| [art-1138](art-1138.md) | 1138-nji madda. Kanun boýunça mirasdarlar |
+| [art-1139](art-1139.md) | 1139-nji madda. Kanun boýunça miras edinmekde nobatlylyk |
+| [art-1140](art-1140.md) | 1140-nji madda. Miras edinilende zähmete ukypsyz adamlaryň hukuklary |
+| [art-1141](art-1141.md) | 1141-nji madda. Miras edinilende nikasyny bozan är-aýalyň ýagdaýy |
+| [art-1142](art-1142.md) | 1142-nji madda. Nika bozulanda miras edinmek hukugyndan mahrum edilmegi |
+| [art-1143](art-1143.md) | 1143-nji madda. Nikanyň hakyky däl diýlip ykrar edilmegi netijesinde miras edinmek hukugynyň |
+| [art-1144](art-1144.md) | 1144-nji madda. Mirasdarlary bolmadyk emlägiň gazna geçmegi |
+| [art-1145](art-1145.md) | 1145-nji madda. Mazmuny |
+| [art-1146](art-1146.md) | 1146-nji madda. Wesýet ediji bolup biljek adam |
+| [art-1147](art-1147.md) | 1147-nji madda. Wesýetnamanyň wesýet edijiniň şahsy özi tarapyndan düzülmegi |
+| [art-1148](art-1148.md) | 1148-nji madda. Bilelikdäki wesýetnama |
+| [art-1149](art-1149.md) | 1149-nji madda. Wesýet ediji tarapyndan paýyň kesgitlenilmegi |
+| [art-1150](art-1150.md) | 1150-nji madda. Wesýetnama boýunça mirasdarlaryň arasynda mirasyň paýlanylmagy |
+| [art-1151](art-1151.md) | 1151-nji madda. Wesýetnamadan daşary galan emlägiň miras edinilmegi |
+| [art-1152](art-1152.md) | 1152-nji madda. Wesýetnama boýunça mirasdarlaryň arasynda paýlaryň deňeçer artmagy |
+| [art-1153](art-1153.md) | 1153-nji madda. Paý kesgitlenilende üçünji şahsyň gatnaşmagyna ýol berilmezligi |
+| [art-1154](art-1154.md) | 1154-nji madda. Mirasdarlary anyk bellemegiň mümkin däldigi |
+| [art-1155](art-1155.md) | 1155-nji madda. Wesýetnama boýunça miras edinmek hukugyndan mahrum etmek |
+| [art-1156](art-1156.md) | 1156-nji madda. Miras edinmäge hukugyň saklanylmagy |
+| [art-1157](art-1157.md) | 1157-nji madda. Kanun boýunça miras edinilmegine ýol berilmezligi |
+| [art-1158](art-1158.md) | 1158-nji madda. Notarial görnüş |
+| [art-1159](art-1159.md) | 1159-nji madda. Notarius tarapyndan wesýetnamanyň ýazylmagy |
+| [art-1160](art-1160.md) | 1160-nji madda. Wesýetnama tassyklanylanda notariusa deňleşdirilen ygtyýarly wezipeli adamlar |
+| [art-1161](art-1161.md) | 1161-nji madda. Wesýetnama başga şahs tarapyndan gol çekilmegi |
+| [art-1162](art-1162.md) | 1162-nji madda. Ker-lal we kör şahsyň wesýetnamasy |
+| [art-1163](art-1163.md) | 1163-nji madda. Wesýet etmegiň şaýatlary |
+| [art-1164](art-1164.md) | 1164-nji madda. Wesýetnamanyň syry |
+| [art-1165](art-1165.md) | 1165-nji madda. Öýde edilýän wesýetnama |
+| [art-1166](art-1166.md) | 1166-nji madda. Wesýetnamanyň notariusda saklanylmagy |
+| [art-1167](art-1167.md) | 1167-nji madda. Wesýetnamanyň tehniki serişdeleri ulanmak bilen düzülmegi |
+| [art-1168](art-1168.md) | 1168-nji madda. Ýapyk wesýetnama |
+| [art-1169](art-1169.md) | 1169-nji madda. Wesýetnamanyň düzülen senesi |
+| [art-1170](art-1170.md) | 1170-nji madda. Gyzyklanýan şahslary wesýetnamanyň mazmuny bilen tanyşdyrmak |
+| [art-1171](art-1171.md) | 1171-nji madda. Ätiýaçlyk mirasdar |
+| [art-1172](art-1172.md) | 1172-nji madda. Düşünje |
+| [art-1173](art-1173.md) | 1173-nji madda. Hökmany paýy talap etmek hukugynyň ýüze çykýan pursady |
+| [art-1174](art-1174.md) | 1174-nji madda. Hökmany paýyň möçberini kesgitlemek |
+| [art-1175](art-1175.md) | 1175-nji madda. Mirasdarlaryň her biriniň hökmany paýyny kesgitlemek |
+| [art-1176](art-1176.md) | 1176-nji madda. Alnan emlägi hökmany paýa goşmak |
+| [art-1177](art-1177.md) | 1177-nji madda. Wesýetnamalaýyn ýüz dönderişden ýüz döndermegiň netijeleri |
+| [art-1178](art-1178.md) | 1178-nji madda. Wesýetnama bilen göz öňünde tutulmadyk emläkden hökmany paýyň bölünip berilmegi |
+| [art-1179](art-1179.md) | 1179-nji madda. Hökmany paýyň sowgat berlen zadyň hasabyna artdyrylmagy |
+| [art-1180](art-1180.md) | 1180-nji madda. Paýyň üstüniň dolunmagyny talap etmek hukugy |
+| [art-1181](art-1181.md) | 1181-nji madda. Hökmany paýy almakdan ýüz döndermek |
+| [art-1182](art-1182.md) | 1182-nji madda. Hökmany paýy kabul etmek hukugyndan mahrum etmek |
+| [art-1183](art-1183.md) | 1183-nji madda. Hökmany paýyň wesýetnama boýunça mirasdarlara geçmegi |
+| [art-1184](art-1184.md) | 1184-nji madda. Düşünje |
+| [art-1185](art-1185.md) | 1185-nji madda. Wesýetnamalaýyn ýüz dönderişiň närsesi |
+| [art-1186](art-1186.md) | 1186-nji madda. Wesýetnamalaýyn ýüz dönderişiň esasynda ýaşaýyş jaýyndan peýdalanmak |
+| [art-1187](art-1187.md) | 1187-nji madda. Ýaşaýyş jaýyndan ömürlik peýdalanmak hukugynyň aýrybaşgalanmazlygy |
+| [art-1188](art-1188.md) | 1188-nji madda. Wesýetnamalaýyn ýüz dönderişi ýerine ýetirmegiň çäkleri |
+| [art-1189](art-1189.md) | 1189-nji madda. Wesýetnamalaýyn ýüz dönderişiň beýleki mirasdarlar tarapyndan ýerine ýetirilmegi |
+| [art-1190](art-1190.md) | 1190-nji madda. Wesýetnamalaýyn ýüz dönderişi ýerine ýetirmegiň bes edilmegi |
+| [art-1191](art-1191.md) | 1191-nji madda. Wesýetnamalaýyn ýüz dönderişi mirasdaky paýa barabarlykda ýerine ýetirmek |
+| [art-1192](art-1192.md) | 1192-nji madda. Wesýetnamalaýyn ýüz dönderişi ýerine ýetirmegiň möhleti |
+| [art-1193](art-1193.md) | 1193-nji madda. Hökmany paý kabul edilende wesýetnamalaýyn ýüz dönderiş |
+| [art-1194](art-1194.md) | 1194-nji madda. Wesýetnamalaýyn ýüz dönderişi kabul edijiniň jogapkärçiligi |
+| [art-1195](art-1195.md) | 1195-nji madda. Wesýetnamalaýyn ýüz dönderişden ýüz döndermek |
+| [art-1196](art-1196.md) | 1196-nji madda. Wesýetnamalaýyn ýüz dönderişi ýerine ýetirmekden boşatmak |
+| [art-1197](art-1197.md) | 1197-nji madda. Wesýetnamalaýyn ýüz dönderişiň mirasdarlara geçmegi |
+| [art-1198](art-1198.md) | 1198-nji madda. Umumy peýdaly maksatlar üçin wesýetnamalaýyn ýüz dönderiş |
+| [art-1199](art-1199.md) | 1199-nji madda. Wesýetnamany üýtgetmegiň ýa-da ýatyrmagyň mümkinçilikleri |
+| [art-1200](art-1200.md) | 1200-nji madda. Ýatyrylan wesýetnamanyň dikeldilmegine ýol berilmezligi |
+| [art-1201](art-1201.md) | 1201-nji madda. Birnäçe wesýetnamalar |
+| [art-1202](art-1202.md) | 1202-nji madda. Notarial wesýetnamanyň ileri tutulmagy |
+| [art-1203](art-1203.md) | 1203-nji madda. Wesýetnamany güýjüni ýitiren diýip ykrar etmegiň esaslary |
+| [art-1204](art-1204.md) | 1204-nji madda. Wesýetnamanyň hakyky däldigi |
+| [art-1205](art-1205.md) | 1205-nji madda. Käbir wesýetnamalaýyn görkezmeleriň hakyky däldigi |
+| [art-1206](art-1206.md) | 1206-nji madda. Wesýetnamalaýyn görkezmäni ýerine ýetirmegiň mümkin däldigi sebäpli |
+| [art-1207](art-1207.md) | 1207-nji madda. Wesýetnamalaýyn görkezmeleriň biriniň hakyky däldiginiň netijeleri |
+| [art-1208](art-1208.md) | 1208-nji madda. Wesýetnamanyň hakyky däldigi halatynda mirasyň kabul edilmegi |
+| [art-1209](art-1209.md) | 1209-nji madda. Wesýetnamanyň hakykylygyny jedelleşmek |
+| [art-1210](art-1210.md) | 1210-nji madda. Hak isleýiş wagt möhleti |
+| [art-1211](art-1211.md) | 1211-nji madda. Wesýetnamany ýerine ýetirýän subýektler |
+| [art-1212](art-1212.md) | 1212-nji madda. Wesýetnamany ýerine ýetirijini bellemek |
+| [art-1213](art-1213.md) | 1213-nji madda. Wesýetnamany ýerine ýetirmekden ýüz döndermek |
+| [art-1214](art-1214.md) | 1214-nji madda. Wesýetnamany ýerine ýetirijiniň üçünji şahs tarapyndan bellenilmegi |
+| [art-1215](art-1215.md) | 1215-nji madda. Wesýetnamany dolulygyna ýa-da bölekleýin ýerine ýetirmek |
+| [art-1216](art-1216.md) | 1216-nji madda. Mirasy goramak we dolandyrmak |
+| [art-1217](art-1217.md) | 1217-nji madda. Mirasy birnäçe ýerine ýetirijiler tarapyndan goramak we dolandyrmak |
+| [art-1218](art-1218.md) | 1218-nji madda. Wesýetnamany ýerine ýetirmek boýunça çykdajylaryň öwezini dolmak |
+| [art-1219](art-1219.md) | 1219-nji madda. Ýerine ýetirijiniň hasabaty |
+| [art-1220](art-1220.md) | 1220-nji madda. Wesýetnamany ýerine ýetirijini çetleşdirmek |
+| [art-1221](art-1221.md) | 1221-nji madda. Wesýetnamany ýerine ýetirijiniň jogapkärçiligi |
+| [art-1222](art-1222.md) | 1222-nji madda. Mirasy kabul etmek |
+| [art-1223](art-1223.md) | 1223-nji madda. Mirasyň kämillik ukyby ýok adam tarapyndan kabul edilmegi |
+| [art-1224](art-1224.md) | 1224-nji madda. Mirasy wekiliň üsti bilen kabul etmek |
+| [art-1225](art-1225.md) | 1225-nji madda. Mirasy kabul etmegiň möhleti |
+| [art-1226](art-1226.md) | 1226-nji madda. Mirasy kabul etmegiň ýörite möhleti |
+| [art-1227](art-1227.md) | 1227-nji madda. Mirasy kabul etmegiň möhletini uzaltmak |
+| [art-1228](art-1228.md) | 1228-nji madda. Mirasa ygtyýar etmäge ýol berilmezligi |
+| [art-1229](art-1229.md) | 1229-nji madda. Hak islegi bildirilýänçä alnan girdejilere bolan hukuk |
+| [art-1230](art-1230.md) | 1230-nji madda. Mirasdan käbir zatlary aýrybaşgalamagyň netijeleri |
+| [art-1231](art-1231.md) | 1231-nji madda. Mirasyň geçmegi (transmissiýa) |
+| [art-1232](art-1232.md) | 1232-nji madda. Mirasyň geçmegi boýunça mirasy kabul etmezligiň netijeleri |
+| [art-1233](art-1233.md) | 1233-nji madda. Mirasyň ýazgysyny geçirmek |
+| [art-1234](art-1234.md) | 1234-nji madda. Mirasa eýeçiligiň ýüze çykmagy |
+| [art-1235](art-1235.md) | 1235-nji madda. Mirasy kabul etmekden ýüz döndermegiň möhleti |
+| [art-1236](art-1236.md) | 1236-nji madda. Mirasy bölekleýin kabul etmäge ýa-da ondan ýüz döndermäge ýol bermezlik |
+| [art-1237](art-1237.md) | 1237-nji madda. Oba hojalyk maksatly ýeri kabul etmekden mirasdaryň ýüz döndermegi |
+| [art-1238](art-1238.md) | 1238-nji madda. Mirasdan birnäçe paýyň kabul edilmegi |
+| [art-1239](art-1239.md) | 1239-nji madda. Mirasyň bir böleginden ýüz döndermek |
+| [art-1240](art-1240.md) | 1240-nji madda. Beýleki şahslaryň peýdasyna ýüz döndermek |
+| [art-1241](art-1241.md) | 1241-nji madda. Mirasdan ýüz dönderilende paýyň artmagy |
+| [art-1242](art-1242.md) | 1242-nji madda. Ýeke-täk mirasdaryň mirasdan ýüz döndermegi |
+| [art-1243](art-1243.md) | 1243-nji madda. Birnäçe mirasdaryň peýdasyna ýüz döndermek |
+| [art-1244](art-1244.md) | 1244-nji madda. Agtyklaryň peýdasyna mirasdan ýüz döndermek |
+| [art-1245](art-1245.md) | 1245-nji madda. Gaznanyň mirasy kabul etmekden ýüz döndermegine ýol bermezlik |
+| [art-1246](art-1246.md) | 1246-nji madda. Notarial edara arza berlenden soň mirasdan ýüz dönderilmegine ýol bermezlik |
+| [art-1247](art-1247.md) | 1247-nji madda. Mirasdan ýüz döndermegiň yzyna gaýtarylmazlygy |
+| [art-1248](art-1248.md) | 1248-nji madda. Eýelik etmäge hakyky girişilende mirasdan ýüz döndermek |
+| [art-1249](art-1249.md) | 1249-nji madda. Ýüz döndermäge bolan hukugyň miras boýunça geçmegi |
+| [art-1250](art-1250.md) | 1250-nji madda. Wekiliň üsti bilen mirasy kabul etmekden ýüz döndermek |
+| [art-1251](art-1251.md) | 1251-nji madda. Ýüz döndermegi jedelleşmegiň möhleti |
+| [art-1252](art-1252.md) | 1252-nji madda. Mirasy kabul etmegiň hukuk netijeleriniň başlanýan wagty |
+| [art-1253](art-1253.md) | 1253-nji madda. Mazmuny |
+| [art-1254](art-1254.md) | 1254-nji madda. Miras galdyryjy tarapyndan mirasy bölmegiň tertibiniň kesgitlenmegi |
+| [art-1255](art-1255.md) | 1255-nji madda. Mirasdan paýyň hakyky özlüginde bölünip berilmegi |
+| [art-1256](art-1256.md) | 1256-nji madda. Sowgadyň mirasdaryň paýyna goşulyp hasaplanylmagy |
+| [art-1257](art-1257.md) | 1257-nji madda. Şärikli mirasdarlaryň ylalaşmagy boýunça mirasyň satylmagy |
+| [art-1258](art-1258.md) | 1258-nji madda. Mirasyň şärikli mirasdaryň birine geçmegi |
+| [art-1259](art-1259.md) | 1259-nji madda. Mirasy bölmegiň togtadylmagy |
+| [art-1260](art-1260.md) | 1260-nji madda. Bölünmeýän emläge paý eýeçiligi |
+| [art-1261](art-1261.md) | 1261-nji madda. Oba hojalyk maksatly ýerleri mirasdarlaryň arasynda bölmek |
+| [art-1262](art-1262.md) | 1262-nji madda. Oba hojalyk maksatly ýeriň bölünmegine ýol bermezlik |
+| [art-1263](art-1263.md) | 1263-nji madda. Paýyň öwezlik tölegi |
+| [art-1264](art-1264.md) | 1264-nji madda. Miras bölünende göwredäki mirasdaryň paýy |
+| [art-1265](art-1265.md) | 1265-nji madda. Bergi borçnamalarynyň mirasdarlaryň birine ýüklenmegi |
+| [art-1266](art-1266.md) | 1266-nji madda. Paýy almagy üpjün etmek borçnamasy |
+| [art-1267](art-1267.md) | 1267-nji madda. Paýyň barabarlykda azaldylmagy |
+| [art-1268](art-1268.md) | 1268-nji madda. Emläk bölünende jedellere seretmek |
+| [art-1269](art-1269.md) | 1269-nji madda. Paýlara ygtyýar etmek hukugy |
+| [art-1270](art-1270.md) | 1270-nji madda. Satyn almakda artykmaçlyk hukugyň bes edilmegi |
+| [art-1271](art-1271.md) | 1271-nji madda. Paý aýrybaşgalananda kreditorlary kanagatlandyrmak |
+| [art-1272](art-1272.md) | 1272-nji madda. Paýy deňlemek |
+| [art-1273](art-1273.md) | 1273-nji madda. Nesliň çykyp gitmeginiň netijeleri |
+| [art-1274](art-1274.md) | 1274-nji madda. Deňlemede aýratyn goýumyň hasaby |
+| [art-1275](art-1275.md) | 1275-nji madda. Deňlemegi talap etmäge ýol bermezlik |
+| [art-1276](art-1276.md) | 1276-nji madda. Adalatly paýlamagy talap etmek |
+| [art-1277](art-1277.md) | 1277-nji madda. Mirasdaryň bolýan ýerini anyklamak borjy |
+| [art-1278](art-1278.md) | 1278-nji madda. Mirasdaryň gelmezliginiň netijeleri |
+| [art-1279](art-1279.md) | 1279-nji madda. Artykmaçlyk hukugy |
+| [art-1280](art-1280.md) | 1280-nji madda. Ýaşaýyş jaýyny almaga artykmaçlyk hukugy |
+| [art-1281](art-1281.md) | 1281-nji madda. Mirasdarlaryň emläk bähbitlerini hasaba almak |
+| [art-1282](art-1282.md) | 1282-nji madda. Öwezlik töleginiň yza süýşürilmegi |
+| [art-1283](art-1283.md) | 1283-nji madda. Mirasdarlaryň kreditorlaryň öňündäki jogapkärçiligi |
+| [art-1284](art-1284.md) | 1284-nji madda. Subut etmek borjy |
+| [art-1285](art-1285.md) | 1285-nji madda. Bergini tölemegi mirasdara ýüklemek |
+| [art-1286](art-1286.md) | 1286-nji madda. Mirasyň ýüze çykandygyny kreditorlara habar bermek borjy |
+| [art-1287](art-1287.md) | 1287-nji madda. Kreditorlaryň talaplaryny bildirmek möhleti |
+| [art-1288](art-1288.md) | 1288-nji madda. Hak isleýiş wagt möhletine umumy möhletleriň ulanylmagy |
+| [art-1289](art-1289.md) | 1289-nji madda. Ýerine ýetirmek möhletini gaýra goýmak |
+| [art-1290](art-1290.md) | 1290-nji madda. Miras galdyryjynyň kreditorlarynyň artykmaçlygy |
+| [art-1291](art-1291.md) | 1291-nji madda. Kreditorlaryň öňünde gaznanyň jogapkärçiligi |
+| [art-1292](art-1292.md) | 1292-nji madda. Kreditor tarapyndan mirasy kabul etmegiň netijeleri |
+| [art-1293](art-1293.md) | 1293-nji madda. Kreditorlary kanagatlandyrmagyň tertibi |
+| [art-1294](art-1294.md) | 1294-nji madda. Mazmuny |
+| [art-1295](art-1295.md) | 1295-nji madda. Mirasy goramak babatda notariuslaryň we degişli ygtyýarly wezipeli adamlaryň borjy |
+| [art-1296](art-1296.md) | 1296-nji madda. Emlägiň ýazgysy |
+| [art-1297](art-1297.md) | 1297-nji madda. Emlägi dolandyryjyny bellemek |
+| [art-1298](art-1298.md) | 1298-nji madda. Mazmuny |
+| [art-1299](art-1299.md) | 1299-nji madda. Mirasa bolan hukuk hakynda şahadatnamany bermek möhleti |
+| [art-1300](art-1300.md) | 1300-nji madda. Şahadatnama girizmäge bolan razylyk |
+| [art-1301](art-1301.md) | 1301-nji madda. Mirasdaryň mirasdarlaryna mirasa bolan hukuk hakynda şahadatnamanyň berilmegi |
+| [art-1302](art-1302.md) | 1302-nji madda. Şärikli mirasdarlara mirasa bolan hukuk hakynda şahadatnamanyň berilmegi |
+| [art-1303](art-1303.md) | 1303-nji madda. Daşary ýurt şahslarynyň gatnaşmagyndaky ýa-da gaýry daşary ýurt elementi bolan |
+| [art-1304](art-1304.md) | 1304-nji madda. Ulanylýan hukuk kesgitlenilende hukuk düşünjelerini häsiýetlendirmek |
+| [art-1305](art-1305.md) | 1305-nji madda. Köp hukuk ulgamly ýurtlaryň hukugyny ulanmagyň tertibi |
+| [art-1306](art-1306.md) | 1306-nji madda. Hukuk ulanyşyň ýörelgeleri: |
+| [art-1307](art-1307.md) | 1307-nji madda. Göni ulanylýan (imperatiw) kadalar |
+| [art-1308](art-1308.md) | 1308-nji madda. Jemagat tertibi hakynda bellik |
+| [art-1309](art-1309.md) | 1309-nji madda. Garşylyklaýyn çäklendirmeler (retorsiýa) |
+| [art-1310](art-1310.md) | 1310-nji madda. Fiziki şahsyň şahsy hukugy |
+| [art-1311](art-1311.md) | 1311-nji madda. Fiziki şahsyň hukuk ukyby kesgitlenilende ulanylýan hukuk |
+| [art-1312](art-1312.md) | 1312-nji madda. Fiziki şahsyň kämillik ukyby kesgitlenilende ulanylýan hukuk |
+| [art-1313](art-1313.md) | 1313-nji madda. Fiziki şahsyň adyna bolan hukugy kesgitlenilende ulanylýan hukuk |
+| [art-1314](art-1314.md) | 1314-nji madda. Hossarlyk we howandarlyk babatda ulanylýan hukuk |
+| [art-1315](art-1315.md) | 1315-nji madda. Fiziki şahs nam-nyşansyz giden diýlip ykrar edilende we fiziki şahs ölen diýlip |
+| [art-1316](art-1316.md) | 1316-nji madda. Fiziki şahsyň telekeçilik işi bilen meşgullanmaga bolan mümkinçiligi |
+| [art-1317](art-1317.md) | 1317-nji madda. Ýuridik şahsyň şahsy hukugy |
+| [art-1318](art-1318.md) | 1318-nji madda. Daşary ýurt hukugy boýunça ýuridik şahs bolup durmaýan daşary ýurt guramasynyň |
+| [art-1319](art-1319.md) | 1319-nji madda. Döwletiň daşary ýurt elementli raýat-hukuk gatnaşyklaryna gatnaşygy |
+| [art-1320](art-1320.md) | 1320-nji madda. Zat (emläk) hukuklaryna ulanylýan hukuk |
+| [art-1321](art-1321.md) | 1321-nji madda. Zat (emläk) hukuklaryna ulanylýan hukugyň hereketiniň çygry |
+| [art-1322](art-1322.md) | 1322-nji madda. Eýeçilik we zat (emläk) hukuklarynyň goragy |
+| [art-1323](art-1323.md) | 1323-nji madda. Döwlet belligine alynmaga degişli ulag serişdelerine we gaýry emläge bolan |
+| [art-1324](art-1324.md) | 1324-nji madda. Hak isleýiş wagt möhleti babatda ulanylýan hukuk |
+| [art-1325](art-1325.md) | 1325-nji madda. Geleşigiň görnüşine ulanylýan hukuk |
+| [art-1326](art-1326.md) | 1326-nji madda. Şertnamanyň taraplarynyň hukugy saýlap almagy |
+| [art-1327](art-1327.md) | 1327-nji madda. Hukugy saýlamak hakynda taraplaryň arasyndaky ylalaşygyň bolmadyk ýagdaýynda |
+| [art-1328](art-1328.md) | 1328-nji madda. Sarp edijiniň gatnaşmagyndaky şertnama babatda ulanylýan hukuk |
+| [art-1329](art-1329.md) | 1329-nji madda. Gozgalmaýan emläk babatda şertnama ulanylýan hukuk |
+| [art-1330](art-1330.md) | 1330-nji madda. Ýuridik şahsy döretmek hakyndaky şertnama we ýuridik şahsyň gatnaşyjysynyň |
+| [art-1331](art-1331.md) | 1331-nji madda. Şertnama babatda ulanylýan hukugyň hereketiniň çygry |
+| [art-1332](art-1332.md) | 1332-nji madda. Talaby başga birine bermek babatda ulanylýan hukuk |
+| [art-1333](art-1333.md) | 1333-nji madda. Birtaraplaýyn geleşiklerden ýüze çykýan borçnamalar babatda ulanylýan hukuk |
+| [art-1334](art-1334.md) | 1334-nji madda. Wekilçilik gatnaşyklary babatda ulanylmaga degişli hukuk |
+| [art-1335](art-1335.md) | 1335-nji madda. Hasap etmek bilen borçnamanyň ýatyrylmagy babatda ulanylýan hukuk |
+| [art-1336](art-1336.md) | 1336-nji madda. Göterimleri tölemek boýunça gatnaşyklar babatda ulanylýan hukuk |
+| [art-1337](art-1337.md) | 1337-nji madda. Zyýan ýetirilmegi netijesinde ýüze çykýan borçnamalar babatda ulanylýan hukuk |
+| [art-1338](art-1338.md) | 1338-nji madda. Zyýan ýetirilmegi netijesinde ýüze çykýan borçnamalar babatda ulanylýan hukugyň |
+| [art-1339](art-1339.md) | 1339-nji madda. Ätiýaçlandyryjy tarapyndan zyýanyň öweziniň dolunmagy hakyndaky talabyň |
+| [art-1340](art-1340.md) | 1340-nji madda. Harydyň, işiň ýa-da hyzmatyň kemçilikleri netijesinde ýetirilen zyýan üçin jogapkärçilik |
+| [art-1341](art-1341.md) | 1341-nji madda. Ynsapsyz bäsdeşlik we bäsdeşligiň çäklendirilmegi netijesinde |
+| [art-1342](art-1342.md) | 1342-nji madda. Esassyz baýlaşmakdan gelip çykýan borçnamalara ulanylýan hukuk |
+| [art-1343](art-1343.md) | 1343-nji madda. Miras gatnaşyklary babatda ulanylýan hukuk |
+| [bolumler](bolumler.md) | Bölümler we baplar |
