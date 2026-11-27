@@ -526,7 +526,7 @@ Gol çekilen (signed): 2009-04-18, № 28-IV
 | [art-513](art-513.md) | 513-nji madda. Kämillik ýaşyna ýetmedik şaýatdan, jebir çekenden sorag etmek |
 | [art-514](art-514.md) | 514-nji madda. Mugallymyň we psihologyň gatnaşmagy |
 | [art-515](art-515.md) | 515-nji madda. Kämillik ýaşyna ýetmedigiň kanuny wekiliniň, mugallymyň we psihologyň hukuklary |
-| [art-516](art-516.md) | 516-nji madda. Kämillik ýaşyna ýetmedige ätiýaçsyzlandyry ş çäreleriniň ulanylmagy |
+| [art-516](art-516.md) | 516-nji madda. Kämillik ýaşyna ýetmedige ätiýaçsyzlandyryş çäreleriniň ulanylmagy |
 | [art-517](art-517.md) | 517-nji madda. Kämillik ýaşyna ýetmedigiň kanuny wekiliniň kazyýet seljerişine gatnaşmagy |
 | [art-518](art-518.md) | 518-nji madda. Kämillik ýaşyna ýetmedikleriň işleri boýunça kazyýet seljerişine edaralaryň, kärhanalaryň we guramalaryň  |
 | [art-519](art-519.md) | 519-nji madda. Kämillik ýaşyna ýetmedik işi seredilýäni kazyýet mejlishanasyndan çykarmak |
