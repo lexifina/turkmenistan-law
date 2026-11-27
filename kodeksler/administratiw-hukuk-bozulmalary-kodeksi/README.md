@@ -427,6 +427,7 @@ Gol çekilen (signed): 2013-08-29, № 422-IV
 | [art-378](art-378.md) | 378-nji madda. Gulluk we jemgyýetçilik borjuny ýerine ýetirýän içeri işler edaralarynyň işgäriniň, harby gullukçynyň ýa- |
 | [art-379](art-379.md) | 379-nji madda. Administratiw gözegçilik kadalarynyň bozulmagy |
 | [art-380](art-380.md) | 380-nji madda. Adatdan daşary ýagdaý düzgüni girizilen çäklerde gelmek, gitmek we ýaşamak barada aýratyn kadalaryň bozul |
+| [art-380-1](art-380-1.md) | 380¹-nji madda. Adatdan daşary yagdaýlaryň öňüniň alynmagy we ýok edilmegi baradaky kadalaryň we düzgünleriň ýerine ýeti |
 | [art-381](art-381.md) | 381-nji madda |
 | [art-382](art-382.md) | 382-nji madda. Türkmenistanyň migrasiýa hakynda kanunçylygynyň bozulmagy |
 | [art-383](art-383.md) | 383-nji madda. Türkmenistana gelmek, onda bolmak we ondan gitmek, şeýle hem Türkmenistanyň çäginden üstaşyr geçmek terti |

@@ -40,9 +40,9 @@ tertibi hakynda
 
 2-nji madda. 1984-nji ýylyň 17-nji dekabrynda Türkmenistan SSR-niň Kanuny bilen tassyklanan Türkmenistan SSR-niň Administratiw hukuk tertibiniň bozulmalary hakyndaky kodeksi boýunça berlen administratiw temmisini çekmedik adamlara temmi çäreleri şu halatlarda, haçan-da olara bellenilen temmi 2013-nji ýylyň 29-njy awgustynda Türkmenistanyň Kanuny bilen tassyklanan Türkmenistanyň Administratiw hukuk bozulmalary hakynda kodeksiniň degişli maddalarynda göz öňünde tutulandakydan ýowuz bolsa, olar soňky Kodekse laýyk getirilmäge degişlidir.
 
-3-nji madda. 2013-nji ýylyň 29-njy awgustynda Türkmenistanyň Kanuny bilen tassyklanan Türkmenistanyň Administratiw hukuk bozulmalary hakynda kodeksiniň 321-nji maddasy 2016-njy ýylyň 1-nji ýanwaryndan güýje gir ýär.
+3-nji madda. 2013-nji ýylyň 29-njy awgustynda Türkmenistanyň Kanuny bilen tassyklanan Türkmenistanyň Administratiw hukuk bozulmalary hakynda kodeksiniň 321-nji maddasy 2016-njy ýylyň 1-nji ýanwaryndan güýje girýär.
 
-4-nji madda. Şu Kanun 2014-nji ýylyň 1-nji ýanwaryndan güýje gir ýär.
+4-nji madda. Şu Kanun 2014-nji ýylyň 1-nji ýanwaryndan güýje girýär.
 
 Türkmenistanyň Gurbanguly
 
