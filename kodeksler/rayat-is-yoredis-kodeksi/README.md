@@ -123,7 +123,7 @@ Gol çekilen (signed): 2015-08-18, № 260-V
 | [art-109](art-109.md) | 109-nji madda. Kazyýet habarlary we çakylyklary |
 | [art-110](art-110.md) | 110-nji madda. Kazyýet çakylyklarynyň we beýleki kazyýet habarlarynyň mazmuny |
 | [art-111](art-111.md) | 111-nji madda. Çakylyklary we beýleki kazyýet habarlaryny eltmek |
-| [art-112](art-112.md) | 112-nji madda. Çakylygy gowşurma k |
+| [art-112](art-112.md) | 112-nji madda. Çakylygy gowşurmak |
 | [art-113](art-113.md) | 113-nji madda. Çakylygy kabul etmekden ýüz döndermegiň netijeleri |
 | [art-114](art-114.md) | 114-nji madda. Iş boýunça önümçiligiň döwründe salgyny üýtgetmek |
 | [art-115](art-115.md) | 115-nji madda. Jogap berijiniň bolýan ýeri näbelli bolanda kazyýetiň hereketleri |
