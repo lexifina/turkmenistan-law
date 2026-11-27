@@ -134,5 +134,5 @@ Gol çekilen (signed): 2022-11-20, № 507-VI
 | [art-127](art-127.md) | 127-nji madda. Notariuslaryň daşary ýurt döwletleriniň adalat edaralary bilen özara hereket etmegi |
 | [art-128](art-128.md) | 128-nji madda. Beýleki döwletleriň edaralarynda işleri alyp barmak üçin zerur bolan |
 | [art-129](art-129.md) | 129-nji madda. Halkara şertnamalary |
-| [art-130](art-130.md) | 130-nji madda. Şu Kanunyň herekete girizil megi |
+| [art-130](art-130.md) | 130-nji madda. Şu Kanunyň herekete girizilmegi |
 | [bolumler](bolumler.md) | Bölümler we baplar |
