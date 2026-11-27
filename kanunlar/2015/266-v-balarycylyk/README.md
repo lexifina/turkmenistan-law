@@ -32,7 +32,7 @@ Gol çekilen (signed): 2015-08-18, № 266-V
 | [art-021](art-021.md) | 21-nji madda. Bal öndürýän arylaryň ýaşaýan tebigy gurşaw şertlerinde olary goramak |
 | [art-022](art-022.md) | 22-nji madda. Bal öndürýän arylaryň kesellemeginiň öňüni almak, olary bejermek we balary |
 | [art-023](art-023.md) | 23-nji madda. Bal öndürýän arylaryň has gymmatly populýasiýalaryny we tohumlaryny |
-| [art-024](art-024.md) | 24-nji madda. Balaryçylyk babatda zootehniki we weterinariýa - sanitariýa gözegçiligi |
+| [art-024](art-024.md) | 24-nji madda. Balaryçylyk babatda zootehniki we weterinariýa-sanitariýa gözegçiligi |
 | [art-025](art-025.md) | 25-nji madda. Bal öndürýän arylar üçin howp döredýän ýagdaýlar barada balaryçylara habar bermek |
 | [art-026](art-026.md) | 26-nji madda. Balary maşgalalarynyň daşalmagyna ýardam etmek |
 | [art-027](art-027.md) | 27-nji madda. Balary önümlerini gaýtadan işlemek we satmak |
