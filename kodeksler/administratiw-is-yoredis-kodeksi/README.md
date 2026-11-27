@@ -68,7 +68,7 @@ Gol çekilen (signed): 2020-10-24, № 302-VI
 | [art-057](art-057.md) | 57-nji madda. Ýokary nägilelik basgançagynyň kararlary |
 | [art-058](art-058.md) | 58-nji madda. Kazyýet kararlarynyň gutarnyklylygy |
 | [art-059](art-059.md) | 59-nji madda. Iş ýörediş çykdajylary |
-| [art-060](art-060.md) | 60-nji madda. Iş ýöredişiň ç ykdajylaryny hasaplamak |
+| [art-060](art-060.md) | 60-nji madda. Iş ýöredişiň çykdajylaryny hasaplamak |
 | [art-061](art-061.md) | 61-nji madda. Iş ýöredişiň çykdajylary hakynda çözgüt |
 | [art-062](art-062.md) | 62-nji madda. Iş ýöredişiň çykdajylaryny çekmek borjy |
 | [art-063](art-063.md) | 63-nji madda. Işiň düýp manysy boýunça tamamlanmagy |
