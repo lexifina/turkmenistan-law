@@ -10,4 +10,4 @@ Gol çekilen (signed): 2017-09-30, № 616-V
 | --- | --- |
 | [giris](giris.md) | TÜRKMENISTANYŇ KANUNY |
 | [art-001](art-001.md) | 1-nji madda. Türkmenistanyň «Hyzmatdaşlygy ösdürmäge goşandy üçin» ordenini döretmeli. |
-| [art-002](art-002.md) | 2-nji madda. Türkmenistanyň «Hyzmatdaşlygy ösdürmäge goşandy üçin» ordenini ň Statutyny we Ýazgysyny tassyklamaly (goşul |
+| [art-002](art-002.md) | 2-nji madda. Türkmenistanyň «Hyzmatdaşlygy ösdürmäge goşandy üçin» ordeniniň Statutyny we Ýazgysyny tassyklamaly (goşulý |
