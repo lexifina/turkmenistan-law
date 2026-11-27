@@ -1,6 +1,6 @@
 # Bölümler we baplar
 
-- I BAP. UMUMY DÜZGÜNLER
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
 - II BAP. ÝERLERIŇ MELIORASIÝASY BABATDA ([art-005](art-005.md))
 - III BAP. ÝERLERIŇ MELIORASIÝASY ([art-010](art-010.md))
 - IV BAP. MELIORATIW ULGAMLAR ([art-016](art-016.md))
