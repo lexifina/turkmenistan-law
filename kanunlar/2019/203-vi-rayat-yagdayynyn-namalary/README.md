@@ -56,7 +56,7 @@ Gol çekilen (signed): 2019-11-30, № 203-VI
 | [art-045](art-045.md) | 45-nji madda. Nika baglaşylandygy hakynda nama ýazgysyny togtatmak |
 | [art-046](art-046.md) | 46-nji madda. Nikanyň bozulmagyny döwlet belligine almak üçin esaslar |
 | [art-047](art-047.md) | 47-nji madda. Nikanyň bozulmagynyň döwlet belligine alynýan ýeri |
-| [art-048](art-048.md) | 48-nji madda. Ä r-aýalyň özara razylygy boýunça nikanyň bozulmagyny döwlet belligine almak |
+| [art-048](art-048.md) | 48-nji madda. Är-aýalyň özara razylygy boýunça nikanyň bozulmagyny döwlet belligine almak |
 | [art-049](art-049.md) | 49-nji madda. Är-aýalyň biriniň arzasy boýunça nikanyň bozulmagyny döwlet belligine almagyň tertibi |
 | [art-050](art-050.md) | 50-nji madda. Nikany bozmak hakynda kazyýetiň kanuny güýje giren çözgüdi esasynda nikanyň |
 | [art-051](art-051.md) | 51-nji madda. Nika bozulandan soň är-aýalyň familiýalarynyň saklanyp galynmagy ýa-da üýtgedilmegi |
@@ -72,7 +72,7 @@ Gol çekilen (signed): 2019-11-30, № 203-VI
 | [art-061](art-061.md) | 61-nji madda. Atalygyň anyklanylmagyny döwlet belligine almak üçin esaslar |
 | [art-062](art-062.md) | 62-nji madda. Atalygyň anyklanylmagynyň döwlet belligine alynýan ýeri |
 | [art-063](art-063.md) | 63-nji madda. Nikada durmaýan ata-enäniň atalygy anyklamak hakynda bilelikdäki arzasy |
-| [art-064](art-064.md) | 64-nji madda. A talygyň anyklanylmagyny isleýän adamyň arzasy |
+| [art-064](art-064.md) | 64-nji madda. Atalygyň anyklanylmagyny isleýän adamyň arzasy |
 | [art-065](art-065.md) | 65-nji madda. Kazyýetiň kanuny güýje giren çözgüdi esasynda atalygyň anyklanylandygyny döwlet belligine |
 | [art-066](art-066.md) | 66-nji madda. Atalygyň anyklanylmagyny döwlet belligine almakdan ýüz döndermek |
 | [art-067](art-067.md) | 67-nji madda. Atalygyň anyklanylandygy hakynda nama ýazgysynyň mazmuny |
