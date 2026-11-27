@@ -57,12 +57,12 @@ Gol çekilen (signed): 2011-03-25, № 164-IV
 | [art-040](art-040.md) | 40-nji madda. Belli bir ýerde ýaşamak borjuny ýüklemek görnüşindäki jezany ýerine ýetirmegiň tertibi |
 | [art-041](art-041.md) | 41-nji madda. Iş kesilenleri belli bir ýerde ýaşamak borjuny ýüklemek görnüşindäki jezany çekmek üçin ugratmak |
 | [art-042](art-042.md) | 42-nji madda. Belli bir ýerde ýaşamak borjuny ýüklemek görnüşindäki jezany çekmekden zandyýamanlyk bilen boýun gaçyrylma |
-| [art-042-1](art-042-1.md) | 42¹-nji madda. Azatlygy çäklendirmek görnüşindäki jezany |
+| [art-042-1](art-042-1.md) | 42¹-nji madda. Azatlygy çäklendirmek görnüşindäki jezany ýerine ýetirmegiň tertibi |
 | [art-043](art-043.md) | 43-nji madda. Azatlykdan mahrum etmek görnüşindäki jezanyň ýerine ýetirilýän ýerleri |
 | [art-044](art-044.md) | 44-nji madda. Düzediş edaralarynyň görnüşleri we iş kesilenlere düzediş edarasynyň görnüşini kesgitlemek |
 | [art-045](art-045.md) | 45-nji madda. Azatlykdan mahrum etmäge iş kesilenleri jeza çekmek üçin ugratmak |
 | [art-046](art-046.md) | 46-nji madda. Azatlykdan mahrum etmäge iş kesilenleriň bir ýerden başga ýere geçirilmegi |
-| [art-047](art-047.md) | 47-nji madda. Iş kesilenleri derňew gabawhanasynda |
+| [art-047](art-047.md) | 47-nji madda. Iş kesilenleri derňew gabawhanasynda galdyrmak ýa-da türmä, bejeriş-düzediş |
 | [art-048](art-048.md) | 48-nji madda. Iş kesilenleri düzediş edarasyndan derňew gabawhanasyna ýa-da türmä geçirmek |
 | [art-049](art-049.md) | 49-nji madda. Düzediş edarasynyň görnüşini üýtgetmek |
 | [art-050](art-050.md) | 50-nji madda. Iş kesilenleri düzediş edaralaryna kabul etmek |
@@ -133,7 +133,7 @@ Gol çekilen (signed): 2011-03-25, № 164-IV
 | [art-115](art-115.md) | 115-nji madda. Türmelerde jeza çekýän iş kesilenlere ulanylýan höweslendiriş çäreleri |
 | [art-116](art-116.md) | 116-nji madda. Türmelerde jeza çekýän iş kesilenlere temmi çäreleriniň ulanylyşy |
 | [art-117](art-117.md) | 117-nji madda. Jerime otaglarynda saklamagyň şertleri |
-| [art-118](art-118.md) | 118-nji madda. Hojalyk hyzmatlary boýunça işleri ýerine |
+| [art-118](art-118.md) | 118-nji madda. Hojalyk hyzmatlary boýunça işleri ýerine ýetirmek üçin türmä ugradylan iş kesilenleri |
 | [art-119](art-119.md) | 119-nji madda. Türmede wagtlaýyn galdyrylan ýa-da oňa geçirilen iş kesilenleri saklamagyň düzgüni |
 | [art-120](art-120.md) | 120-nji madda. Terbiýeleýiş edaralary |
 | [art-121](art-121.md) | 121-nji madda. Terbiýeleýiş edaralarynda jeza çekmegiň şertleri |
