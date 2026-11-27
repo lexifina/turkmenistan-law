@@ -84,7 +84,7 @@ Gol çekilen (signed): 2009-11-21, № 74-IV
 | [art-073](art-073.md) | 73-nji madda. Sanitariýa gözegçilik barlagyny we gözegçiligi amala aşyrýan edaralar |
 | [art-074](art-074.md) | 74-nji madda. Döwlet sanitariýa gözegçilik barlagy |
 | [art-075](art-075.md) | 75-nji madda. Pudak sanitariýa gözegçilik barlagy we onuň amala aşyrylyşynyň tertibi |
-| [art-076](art-076.md) | 76-nji madda. Türkmenistanyň sanitariýa kanunçylygynyň |
+| [art-076](art-076.md) | 76-nji madda. Türkmenistanyň sanitariýa kanunçylygynyň berjaý edilişine ýerine ýetiriji häkimiýetiň ýerli we ýerli öz-öz |
 | [art-077](art-077.md) | 77-nji madda. Önümçilik sanitariýa gözegçiligi we ony amala aşyrmagyň tertibi |
 | [art-078](art-078.md) | 78-nji madda. Jemgyýetçilik sanitariýa gözegçiligi we ony amala aşyrmagyň tertibi |
 | [art-079](art-079.md) | 79-nji madda |
