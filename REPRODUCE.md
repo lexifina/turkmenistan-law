@@ -25,24 +25,25 @@ Scripts: `scripts/turkmenistan-law/runner/` in the Lexifina tools.
 
 ## What it holds
 
-134 acts on record from this build (22 codes); by `Date-basis`:
+271 acts on record from this build (22 codes); by `Date-basis`:
 
 | Date-basis | Acts |
 | --- | ---: |
-| `commencement` | 13 |
+| `commencement` | 16 |
 | `existing` | 1 |
-| `latest-amendment-signed` | 93 |
-| `signature-publication` | 27 |
+| `latest-amendment-signed` | 217 |
+| `signature-publication` | 37 |
 
 `existing` is a text already on record from an earlier build on the same day, kept as it was.
 
 ## Held
 
-48 texts the Mejlis lists are not on record:
+61 texts the Mejlis lists are not on record:
 
 | Reason | Texts |
 | --- | ---: |
-| no day (no commencement clause) | 48 |
+| no day (no commencement clause) | 60 |
+| on record at 2016-01-01; page dates 2015-07-01, not later | 1 |
 
 "no day" is a text with neither a commencement clause nor an amendment note (most treaty ratifications and budgets),
 which the Law on Normative Legal Acts (No. 589-V, article 42) puts into force ten days after official publication, a day
