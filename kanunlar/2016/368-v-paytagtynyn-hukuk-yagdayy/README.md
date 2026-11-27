@@ -10,10 +10,10 @@ Gol çekilen (signed): 2016-03-26, № 368-V
 | --- | --- |
 | [giris](giris.md) | TÜRKMENISTANYŇ KANUNY |
 | [art-001](art-001.md) | 1-nji madda. Türkmenistanyň paýtagty |
-| [art-002](art-002.md) | 2-nji madda. P aýtagtyň hukuk ýagdaýy |
-| [art-003](art-003.md) | 3-nji madda. Türkmenistanyň p aýtagty nyň hukuk ýagdaýy hakynda Türkmenistanyň kanunçylygy |
-| [art-004](art-004.md) | 4-nji madda. P aýtagty ň çägi we şäherýaka zolagy |
-| [art-005](art-005.md) | 5-nji madda. P aýtagtda howpsuzlygy we jemgyýetçilik tertibini üpjün etmegiň aýratynlyklary |
+| [art-002](art-002.md) | 2-nji madda. Paýtagtyň hukuk ýagdaýy |
+| [art-003](art-003.md) | 3-nji madda. Türkmenistanyň paýtagtynyň hukuk ýagdaýy hakynda Türkmenistanyň kanunçylygy |
+| [art-004](art-004.md) | 4-nji madda. Paýtagtyň çägi we şäherýaka zolagy |
+| [art-005](art-005.md) | 5-nji madda. Paýtagtda howpsuzlygy we jemgyýetçilik tertibini üpjün etmegiň aýratynlyklary |
 | [art-006](art-006.md) | 6-nji madda. Türkmenistanyň Ministrler Kabinetiniň ygtyýarlylygy |
 | [art-007](art-007.md) | 7-nji madda. Paýtagtyň halk maslahatlarynyň we häkimlikleriniň wezipeleri |
 | [art-008](art-008.md) | 8-nji madda. Paýtagtyň halk maslahatlarynyň we häkimlikleriniň ygtyýarlyklary |
