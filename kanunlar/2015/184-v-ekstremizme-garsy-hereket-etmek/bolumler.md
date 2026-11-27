@@ -1,0 +1,7 @@
+# Bölümler we baplar
+
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- II BAP. EKSTREMIZME GARŞY HEREKET ([art-006](art-006.md))
+- III BAP. EKSTREMIZME GARŞY HEREKET ([art-009](art-009.md))
+- IV BAP. EKSTREMIZME GARŞY HEREKET ETMEK ÇYGRYNDAKY IŞE GÖZEGÇILIK ([art-018](art-018.md))
+- V BAP. JEMLEÝJI DÜZGÜN ([art-020](art-020.md))
