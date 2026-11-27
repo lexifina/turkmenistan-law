@@ -1,6 +1,6 @@
 # Bölümler we baplar
 
-- I BAP. UMUMY DÜZGÜNLER
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
 - II BAP. MEJLISIŇ WE ONUŇ DÜZÜMLERINIŇ ([art-005](art-005.md))
 - III BAP. MEJLISIŇ WE MEJLISIŇ BAŞLYGYNYŇ ([art-013](art-013.md))
 - IV BAP. MEJLISIŇ KOMITETLERI WE TOPARLARY ([art-026](art-026.md))
