@@ -80,7 +80,7 @@ Gol çekilen (signed): 2004-10-25, № 245-II
 | [art-069](art-069.md) | 69-nji madda. Emlägiň hasabyna salgyt töletdirmek barada kazyýete talap arzasyny bermek we emlägi ýerlemegiň tertibi |
 | [art-070](art-070.md) | 70-nji madda. Puşmana tölegleri |
 | [art-071](art-071.md) | 71-nji madda. Türkmenistanyň salgyt edaralary |
-| [art-072](art-072.md) | 72-nji madda. Türkmenistanyň Maliýe we ykdysadyýet |
+| [art-072](art-072.md) | 72-nji madda. Türkmenistanyň Maliýe we ykdysadyýet ministrliginiň Salgyt müdiriýeti |
 | [art-073](art-073.md) | 73-nji madda. Salgyt edaralaryň wezipeli adamlarynyň we gullukçylarynyň derejeleri |
 | [art-074](art-074.md) | 74-nji madda. Salgyt edaralarynyň wezipeli adamlarynyň we gullukçylarynyň hukuklary |
 | [art-075](art-075.md) | 75-nji madda. Salgyt edaralarynyň wezipeli adamlarynyň we gullukçylarynyň borçlary |
@@ -92,7 +92,7 @@ Gol çekilen (signed): 2004-10-25, № 245-II
 | [art-081](art-081.md) | 81-nji madda. Kameral salgyt barlagy |
 | [art-082](art-082.md) | 82-nji madda. Resminamalaýyn salgyt barlagy |
 | [art-083](art-083.md) | 83-nji madda. Resminamalaýyn salgyt barlagynyň netijeleri boýunça çözgüt |
-| [art-084](art-084.md) | 84-nji madda. Salgyt gözden geçirmeleri we reýd salgyt |
+| [art-084](art-084.md) | 84-nji madda. Salgyt gözden geçirmeleri we reýd salgyt barlaglary |
 | [art-085](art-085.md) | 85-nji madda. Şikaýat etmek hukugy |
 | [art-086](art-086.md) | 86-nji madda. Şikaýatlary bermegiň we olara seretmegiň tertibi |
 | [art-087](art-087.md) | 87-nji madda. Kazyýete şikaýat etmek |
@@ -127,7 +127,7 @@ Gol çekilen (signed): 2004-10-25, № 245-II
 | [art-116](art-116.md) | 116-nji madda. Goşmaça töleg salynýan binýat |
 | [art-117](art-117.md) | 117-nji madda. Salgyt özeni |
 | [art-118](art-118.md) | 118-nji madda. Salgyt salynýan amallar üçin salgyt özenine düzediş girizmek |
-| [art-119](art-119.md) | 119-nji madda. Goşmaça töleg tölenmäge degişli harytlaryň |
+| [art-119](art-119.md) | 119-nji madda. Goşmaça töleg tölenmäge degişli harytlaryň sanawy we goşmaça tölegiň möçberi |
 | [art-120](art-120.md) | 120-nji madda. Goşmaça töleg nyşanlary |
 | [art-121](art-121.md) | 121-nji madda. Salgyt we hasabat döwri |
 | [art-122](art-122.md) | 122-nji madda. Goşmaça tölegler boýunça ýeňillikler |
@@ -226,13 +226,13 @@ Gol çekilen (signed): 2004-10-25, № 245-II
 | [art-215](art-215.md) | 215-nji madda. Salgyt beýannamasyny bermek awtoduralgalaryň eýelerinden alynýan ýygymy tölemegiň möhleti |
 | [art-216](art-216.md) | 216-nji madda. Awtomobilleriň ýerlenilmegi üçin ýygymy töleýjiler |
 | [art-217](art-217.md) | 217-nji madda. Awtomobilleriň ýerlenilmegi üçin ýygym salynýan binýat we ýygymy hasaplamagyň özeni |
-| [art-218](art-218.md) | 218-nji madda. Awtomobilleriň ýerlenilmegi üçin |
+| [art-218](art-218.md) | 218-nji madda. Awtomobilleriň ýerlenilmegi üçin ýygymyň möçberi |
 | [art-219](art-219.md) | 219-nji madda. Awtomobilleriň ýerlenilmegi üçin ýygymy hasaplamak we tölemek |
-| [art-220](art-220.md) | 220-nji madda. Awtoulag serişdeleriniň eýelerinden alynýan |
-| [art-221](art-221.md) | 221-nji madda. Awtoulag serişdeleriniň eýelerinden alynýan |
-| [art-222](art-222.md) | 222-nji madda. Awtoulag serişdeleriniň eýelerinden alynýan |
-| [art-223](art-223.md) | 223-nji madda. Awtoulag serişdeleriniň eýelerinden |
-| [art-224](art-224.md) | 224-nji madda. Awtoulag serişdeleriniň eýelerinden alynýan |
+| [art-220](art-220.md) | 220-nji madda. Awtoulag serişdeleriniň eýelerinden alynýan ýygymy töleýjiler |
+| [art-221](art-221.md) | 221-nji madda. Awtoulag serişdeleriniň eýelerinden alynýan ýygym salynýan binýat |
+| [art-222](art-222.md) | 222-nji madda. Awtoulag serişdeleriniň eýelerinden alynýan ýygymy hasaplamagyň özeni |
+| [art-223](art-223.md) | 223-nji madda. Awtoulag serişdeleriniň eýelerinden alynýan ýygymyň möçberleri |
+| [art-224](art-224.md) | 224-nji madda. Awtoulag serişdeleriniň eýelerinden alynýan ýygym boýunça ýeňillikler |
 | [art-225](art-225.md) | 225-nji madda. Salgyt döwri |
 | [art-226](art-226.md) | 226-nji madda. Ýygymy hasaplamak we tölemek |
 | [bolumler](bolumler.md) | Bölümler we baplar |
