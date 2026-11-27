@@ -1,6 +1,6 @@
 # Bölümler we baplar
 
-- I BAP. UMUMY DÜZGÜNLER
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
 - II BAP. WIRTUAL AKTIWLER ÇYGRYNDA IŞIŇ ([art-006](art-006.md))
 - III BAP. MAÝNINGIŇ AMALA AŞYRYLMAGY ([art-016](art-016.md))
 - IV BAP. WIRTUAL AKTIWLERIŇ EMISSIÝASY WE (ÝA-DA) JEMAGAT ÖŇÜNDE ÝERLEŞDIRILMEGI ([art-020](art-020.md))
