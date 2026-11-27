@@ -22,7 +22,7 @@ Gol çekilen (signed): 2021-03-13, № 331-VI
 | [art-011](art-011.md) | 11-nji madda. Kazyýet kararlarynyň hökmanylygy |
 | [art-012](art-012.md) | 12-nji madda. Kazyýet kararlarynyň kanunylygy we esaslylygy |
 | [art-013](art-013.md) | 13-nji madda. Kazyýet kararlaryna gaýtadan seretmek |
-| [art-014](art-014.md) | 14-nji madda. Arbitraž k azyýetiniň düzümi |
+| [art-014](art-014.md) | 14-nji madda. Arbitraž kazyýetiniň düzümi |
 | [art-015](art-015.md) | 15-nji madda. Işlere seredilende arbitraž kazyýeti tarapyndan meseleleri çözmegiň tertibi |
 | [art-016](art-016.md) | 16-nji madda. Kaza ynanmazlyk bildirmek |
 | [art-017](art-017.md) | 17-nji madda. Prokurora, bilermene, hünärmene we terjimeçä ynanmazlyk bildirilmegi |
@@ -36,7 +36,7 @@ Gol çekilen (signed): 2021-03-13, № 331-VI
 | [art-025](art-025.md) | 25-nji madda. Jogap berijiniň ýerleşýän ýeri we ýaşaýan ýeri boýunça hak islegini bildirmek |
 | [art-026](art-026.md) | 26-nji madda. Hak isleýjiniň saýlamagy boýunça arbitraž kazyýetine degişlilik |
 | [art-027](art-027.md) | 27-nji madda. Ýuridik ähmiýeti bolan faktlary takyklamak hakyndaky işleriň arbitraž kazyýetine degişliligi |
-| [art-028](art-028.md) | 28-nji madda. Arbitraž k azyýetine aýratyn degişlilik |
+| [art-028](art-028.md) | 28-nji madda. Arbitraž kazyýetine aýratyn degişlilik |
 | [art-029](art-029.md) | 29-nji madda. Şertnamalaýyn arbitraž kazyýetine degişlilik |
 | [art-030](art-030.md) | 30-nji madda. Öz arasynda baglanyşykly birnäçe işleriň arbitraž kazyýetine degişliligi |
 | [art-031](art-031.md) | 31-nji madda. Işleri bir arbitraž kazyýetinden başga arbitraž kazyýetine bermek |
@@ -159,7 +159,7 @@ Gol çekilen (signed): 2021-03-13, № 331-VI
 | [art-148](art-148.md) | 148-nji madda. Çözgüt kabul edilen halatynda çözülýän meseleler |
 | [art-149](art-149.md) | 149-nji madda. Çözgüdiň mazmuny |
 | [art-150](art-150.md) | 150-nji madda. Çözgüdi yglan etmek |
-| [art-151](art-151.md) | 151-nji madda. Arbitraž k azyýetiniň çözgüdiniň kanuny güýje girmegi |
+| [art-151](art-151.md) | 151-nji madda. Arbitraž kazyýetiniň çözgüdiniň kanuny güýje girmegi |
 | [art-152](art-152.md) | 152-nji madda. Arbitraž kazyýetiniň çözgüdiniň ýerine ýetirilmegini üpjün etmek |
 | [art-153](art-153.md) | 153-nji madda. Arbitraž kazyýetiniň çözgüdini ibermek |
 | [art-154](art-154.md) | 154-nji madda. Goşmaça çözgüt |
