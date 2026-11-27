@@ -11,12 +11,12 @@ Gol çekilen (signed): 2012-01-10, № 258-IV
 | [giris](giris.md) | TÜRKMENISTANYŇ KANUNY |
 | [art-001](art-001.md) | 1-nji madda. Esasy düşünjeler |
 | [art-002](art-002.md) | 2-nji madda. Türkmenistanyň maşgala kanunçylygy |
-| [art-003](art-003.md) | 3-nji madda. Türkmenistanyň maşgala kanunçylygynyň |
-| [art-004](art-004.md) | 4-nji madda. Türkmenistanyň maşgala kanunçylygy |
+| [art-003](art-003.md) | 3-nji madda. Türkmenistanyň maşgala kanunçylygynyň maksady we wezipeleri |
+| [art-004](art-004.md) | 4-nji madda. Türkmenistanyň maşgala kanunçylygy bilen düzgünleşdirilýän gatnaşyklar |
 | [art-005](art-005.md) | 5-nji madda. Türkmenistanyň raýat kanunçylygynyň maşgala gatnaşyklary babatda ulanylmagy |
 | [art-006](art-006.md) | 6-nji madda. Türkmenistanyň maşgala we raýat kanunçylygynyň meňzeşligi boýunça maşgala gatnaşyklary babatda ulanylmagy |
-| [art-007](art-007.md) | 7-nji madda. Türkmenistanda maşgala gatnaşyklarynyň |
-| [art-008](art-008.md) | 8-nji madda. Maşgala hukuklarynyň amala aşyrylmagy we |
+| [art-007](art-007.md) | 7-nji madda. Türkmenistanda maşgala gatnaşyklarynyň hukuk taýdan düzgünleşdirilmegi |
+| [art-008](art-008.md) | 8-nji madda. Maşgala hukuklarynyň amala aşyrylmagy we maşgala borçlarynyň ýerine ýetirilmegi |
 | [art-009](art-009.md) | 9-nji madda. Maşgala hukuklarynyň goralmagy |
 | [art-010](art-010.md) | 10-nji madda. Hak isleginiň wagt möhleti |
 | [art-011](art-011.md) | 11-nji madda. Hak isleginiň wagt möhletiniň geçip başlamagy |
@@ -27,20 +27,20 @@ Gol çekilen (signed): 2012-01-10, № 258-IV
 | [art-016](art-016.md) | 16-nji madda. Nika baglaşmagyň şertleri |
 | [art-017](art-017.md) | 17-nji madda. Nika baglaşmagyň tertibi |
 | [art-018](art-018.md) | 18-nji madda. RÝNÝ edaralarynyň nika baglaşmak isleýän adamlary olaryň hukuklary we borçlary, şeýle hem nika baglaşylmag |
-| [art-019](art-019.md) | 19-nji madda. Nika baglaşmagyň bellige alynýan gününiň |
+| [art-019](art-019.md) | 19-nji madda. Nika baglaşmagyň bellige alynýan gününiň bellenilmegi. Nika baglaşylmagynyň bellige alynmagy |
 | [art-020](art-020.md) | 20-nji madda. Nika baglaşylmagyna ýol bermeýän ýagdaýlar |
-| [art-021](art-021.md) | 21-nji madda. Nika baglaşmak isleýän adamlaryň |
+| [art-021](art-021.md) | 21-nji madda. Nika baglaşmak isleýän adamlaryň lukmançylyk taýdan barlanylmagy |
 | [art-022](art-022.md) | 22-nji madda. Nikanyň bozulmagy üçin esaslar. Nikanyň bes edilmegi |
 | [art-023](art-023.md) | 23-nji madda. Nikanyň bozulmagyna ýol berilmezligi |
 | [art-024](art-024.md) | 24-nji madda. Nikany bozmagyň tertibi we täze nika baglaşmaga hukuk |
 | [art-025](art-025.md) | 25-nji madda. Nikanyň RÝNÝ edarasy tarapyndan bozulmagy. Nikanyň bozulmagynyň döwlet tarapyndan bellige alynmagy we onuň |
 | [art-026](art-026.md) | 26-nji madda. Nikanyň kazyýet tarapyndan bozulmagy. Nikanyň bozulmagynyň bellige alynmagy |
-| [art-026-1](art-026-1.md) | 26¹-nji madda. Nikanyň bozulmagy hakynda işler boýunça |
+| [art-026-1](art-026-1.md) | 26¹-nji madda. Nikanyň bozulmagy hakynda işler boýunça psihologyň maslahatynyň bellenilmegi |
 | [art-027](art-027.md) | 27-nji madda. Nikanyň bozulmagy hakynda işe garalanda kazyýetiň borçlary |
-| [art-027-1](art-027-1.md) | 27¹-nji madda. Nikanyň kazyýet tarapyndan möhlet |
+| [art-027-1](art-027-1.md) | 27¹-nji madda. Nikanyň kazyýet tarapyndan möhlet bellenilmezden bozulmagy |
 | [art-028](art-028.md) | 28-nji madda. Nika bozulanda onuň bes edilýän wagty |
 | [art-029](art-029.md) | 29-nji madda. Kazyýet tarapyndan ölen diýlip yglan edilen ýa- da nam-nyşansyz giden diýlip ykrar edilen äri (aýaly) gele |
-| [art-030](art-030.md) | 30-nji madda. Nika bozulanda äriniň (aýalynyň) familiýasyny |
+| [art-030](art-030.md) | 30-nji madda. Nika bozulanda äriniň (aýalynyň) familiýasyny saýlamaga bolan hukugy |
 | [art-031](art-031.md) | 31-nji madda. Nikanyň bozulmagynyň bellige alnandygy hakynda habar bermek |
 | [art-032](art-032.md) | 32-nji madda. Nikany hakyky däl diýip ykrar etmegiň esaslary |
 | [art-033](art-033.md) | 33-nji madda. Nikany hakyky däl diýip ykrar etmegiň tertibi |
@@ -195,19 +195,19 @@ Gol çekilen (signed): 2012-01-10, № 258-IV
 | [art-182](art-182.md) | 182-nji madda. Alimentiň indeksirlenilmegi |
 | [art-183](art-183.md) | 183-nji madda. Raýat ýagdaýynyň namalarynyň döwlet tarapyndan bellige alynmagy |
 | [art-184](art-184.md) | 184-nji madda. RÝNÝ edaralarynyň ygtyýarlyklary |
-| [art-185](art-185.md) | 185-nji madda. Raýat ýagdaýynyň namalarynyň döwlet |
+| [art-185](art-185.md) | 185-nji madda. Raýat ýagdaýynyň namalarynyň döwlet tarapyndan bellige alynmagy |
 | [art-186](art-186.md) | 186-nji madda. Raýat ýagdaýynyň namalarynyň ýazgysy ýazylanda, gaýtadan şahadatnama we beýleki resminamalar berlende gör |
 | [art-187](art-187.md) | 187-nji madda. Raýat ýagdaýynyň namalarynyň ýazgysynyň ýazylmagy |
 | [art-188](art-188.md) | 188-nji madda. Raýat ýagdaýynyň namalarynyň ýazgysyna üýtgetmeler, goşmaçalar we (ýa-da) düzedişler girizmek üçin esasla |
 | [art-189](art-189.md) | 189-nji madda. Döwlet pajy we tölegler |
 | [art-190](art-190.md) | 190-nji madda. Familiýanyň, adyň we atasynyň adynyň üýtgedilmeginiň döwlet tarapyndan bellige alynýan ýeri we tertibi |
-| [art-191](art-191.md) | 191-nji madda. Ölümiň döwlet tarapyndan bellige |
+| [art-191](art-191.md) | 191-nji madda. Ölümiň döwlet tarapyndan bellige alynmagynyň tertibi |
 | [art-192](art-192.md) | 192-nji madda. 13.03.2021 ý. № 344-VI Türkmenistanyň Kanuny bilen güýjüni ýitiren diýip ykrar edilen. |
 | [art-193](art-193.md) | 193-nji madda. Ölümiň döwlet tarapyndan bellige alynmagy üçin berilýän resminamalar |
 | [art-194](art-194.md) | 194-nji madda. Daşary ýurt raýatlarynyň we raýatlygy bolmadyk adamlaryň maşgala gatnaşyklaryndaky hukuklary we borçlary |
 | [art-195](art-195.md) | 195-nji madda. Türkmenistanyň çäginde nika baglaşylmagy |
 | [art-196](art-196.md) | 196-nji madda. Diplomatik wekilhanalarda ýa-da konsullyk edaralarynda nika baglaşylmagy |
-| [art-197](art-197.md) | 197-nji madda. Türkmenistanyň çäginden daşarda baglaşylan |
+| [art-197](art-197.md) | 197-nji madda. Türkmenistanyň çäginden daşarda baglaşylan nikalaryň ykrar edilmegi |
 | [art-198](art-198.md) | 198-nji madda |
 | [art-199](art-199.md) | 199-nji madda. Türkmenistanyň çäginden daşarda geçirilen nikanyň bozulmagynyň Türkmenistanda hakyky diýlip ykrar edilmeg |
 | [art-200](art-200.md) | 200-nji madda. Är-aýalyň şahsy emläk däl we emläk hukuklary we borçlary |

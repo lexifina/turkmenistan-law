@@ -1,65 +1,35 @@
 # Bölümler we baplar
 
-- I BÖLÜM. UMUMY DÜZGÜNLER
-- 1-nji bap. Esasy düzgünler
-- 2-nji bap. Maşgala hukuklarynyň amala aşyrylmagy we olaryň goralmagy
-- 3-nji bap. Hak isleginiň wagt möhleti we möhletleriň hasaplanylmagy
-- II BÖLÜM. NIKA BAGLAŞMAGYŇ WE BOZMAGYŇ ŞERTLERI WE TERTIBI. NIKA BAGLAŞMAGYŇ WE BOZMAGYŇ DÖWLET TARAPYNDAN BELLIGE ALYNMAGY. NIKANYŇ BES EDILMEGI. NIKANYŇ HAKYKY DÄLDIGI
-- 4-nji bap. Nika baglaşmagyň şertleri we tertibi. Nika baglaşmagyň döwlet tarapyndan bellige alynmagy
-- 5-nji bap. Nikany bozmagyň tertibi. Nikanyň bozulmagynyň döwlet tarapyndan bellige alynmagy. Nikanyň bes edilmegi
-- 6-njy bap. Nikanyň hakyky däldigi
-- 7-nji bap. Nika şertnamasy
-- III BÖLÜM. ÄR-AÝALYŇ HUKUKLARY WE BORÇLARY
-- 8-nji bap. Är-aýalyň şahsy hukuklary we borçlary
-- 9-njy bap. Är-aýalyň emläk hukuklary we borçlary
-- 10-njy bap. Är-aýalyň (öňki är-aýalyň) biri-birini ekläp-saklamak borjy we ol borjundan boşadylmagy
-- IV BÖLÜM. ATA-ENELERIŇ, ÇAGALARYŇ WE BEÝLEKI GARYNDAŞLARYŇ ÖZARA GATNAŞYKLARY
-- 11-nji bap. Çaganyň gelip çykyşyny anyklamak. Dogluşy döwlet tarapyndan bellige almak
-- 12-nji bap. Çaganyň hukuklary
-- 13-nji bap. Ata-enäniň hukuklary we borçlary
-- V BÖLÜM. ATA-ENESINIŇ HOWANDARLYGYNDAN GALAN ÇAGALARY TERBIÝELEMEGIŇ GÖRNÜŞLERI
-- 14-nji bap. Ata-enesiniň howandarlygyndan galan çagalary ýüze çykarmak we ýerleşdirmek. Ata-enesiniň howandarlygyndan galan çagalaryň merkezleşdirilen hasaba alynmagy
-- 15-nji bap. Çaganyň perzentlige alynmagy. Çaganyňperzentlige alynmagynyň döwlet tarapyndanbellige alynmagy
-- 16-njy bap. Hossarlyk we howandarlyk
-- 17-nji bap. Ata-eneleriň we çagalaryň alimenttölemek borçlary
-- 18-nji bap. Maşgalanyň beýleki agzalarynyň alimenttölemek borçlary
-- 19-njy bap. Aliment tölemek hakynda şertnama
-- 20-nji bap. Aliment almagyň we tölemegiň tertibi
-- VII BÖLÜM. RAÝAT ÝAGDAÝYNYŇ NAMALARY
-- 21-nji bap. Umumy düzgünler
-- 22-nji bap. Familiýanyň, adyň we atasynyň adynyň üýtgedilmeginiň döwlet tarapyndan bellige alynmagy
-- 23-nji bap. Ölümiň döwlet tarapyndan bellige alynmagy
-- VIII BÖLÜM. DAŞARY ÝURT RAÝATLARYNYŇ WE RAÝATLYGY BOLMADYK ADAMLARYŇ GATNAŞMAGYNDAKY MAŞGALA GATNAŞYKLARY BABATDA TÜRKMENISTANYŇ MAŞGALA KANUNÇYLYGYNYŇ ULANYLMAGY
-- I BÖLÜM. UMUMY DÜZGÜNLER
-- 1-nji bap. Esasy düzgünler
-- 2-nji bap. Maşgala hukuklarynyň amala aşyrylmagy we ([art-007](art-007.md))
-- 3-nji bap. Hak isleginiň wagt möhleti we möhletleriň ([art-010](art-010.md))
+- I BÖLÜM. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- 1-nji bap. Esasy düzgünler ([art-001](art-001.md))
+- 2-nji bap. Maşgala hukuklarynyň amala aşyrylmagy we olaryň goralmagy ([art-007](art-007.md))
+- 3-nji bap. Hak isleginiň wagt möhleti we möhletleriň hasaplanylmagy ([art-010](art-010.md))
 - II BÖLÜM. NIKA BAGLAŞMAGYŇ WE BOZMAGYŇ ([art-014](art-014.md))
 - 4-nji bap. Nika baglaşmagyň şertleri we tertibi. ([art-014](art-014.md))
-- 5-nji bap. Nikany bozmagyň tertibi. Nikanyň bozulmagynyň ([art-022](art-022.md))
+- 5-nji bap. Nikany bozmagyň tertibi. Nikanyň bozulmagynyň döwlet tarapyndan bellige alynmagy. ([art-022](art-022.md))
 - 6 -njy bap. Nikanyň hakyky däldigi ([art-032](art-032.md))
 - 7-nji bap. Nika şertnamasy ([art-043](art-043.md))
 - III BÖLÜM. ÄR-AÝALYŇ HUKUKLARY WE BORÇLARY ([art-049](art-049.md))
 - 8-nji bap. Är-aýalyň şahsy hukuklary we borçlary ([art-049](art-049.md))
 - 9-njy bap. Är-aýalyň emläk hukuklary we borçlary ([art-052](art-052.md))
-- 10-njy bap. Är-aýalyň (öňki är-aýalyň) biri-birini ekläp- ([art-060](art-060.md))
+- 10-njy bap. Är-aýalyň (öňki är-aýalyň) biri-birini ekläp- saklamak borjy we ol borjundan boşadylmagy ([art-060](art-060.md))
 - IV BÖLÜM. ATA-ENELERIŇ, ÇAGALARYŇ WE ([art-065](art-065.md))
 - 11-nji bap. Çaganyň gelip çykyşyny anyklamak. Dogluşy döwlet tarapyndan bellige almak ([art-065](art-065.md))
 - 3-nji bölek 13.03.2021 ý. № 344-VI Türkmenistanyň Kanunynyň esasynda aýrylan. ([art-069](art-069.md))
 - 12-nji bap. Çaganyň hukuklary ([art-077](art-077.md))
 - 13-nji bap. Ata-enäniň hukuklary we borçlary ([art-086](art-086.md))
 - V BÖLÜM. ATA - ENESINIŇ HOWANDARLYGYNDAN ([art-103](art-103.md))
-- 14-nji bap. Ata - enesiniň howandarlygyndan galan çagalary ([art-103](art-103.md))
-- 15-nji bap. Çaganyň perzentlige alynmagy. Çaganyň ([art-106](art-106.md))
+- 14-nji bap. Ata - enesiniň howandarlygyndan galan çagalary ýüze çykarmak we ýerleşdirmek. Ata - enesiniň howandarlygyndan galan çagalaryň merkezleşdirilen hasaba alynmagy ([art-103](art-103.md))
+- 15-nji bap. Çaganyň perzentlige alynmagy. Çaganyň perzentlige alynmagynyň döwlet tarapyndan bellige alynmagy ([art-106](art-106.md))
 - 16-njy bap. Hossarlyk we howandarlyk ([art-129](art-129.md))
-- 17-nji bap. Ata-eneleriň we çagalaryň aliment ([art-142](art-142.md))
-- 18-nji bap. Maşgalanyň beýleki agzalarynyň aliment ([art-155](art-155.md))
+- 17-nji bap. Ata-eneleriň we çagalaryň aliment tölemek borçlary ([art-142](art-142.md))
+- 18-nji bap. Maşgalanyň beýleki agzalarynyň aliment tölemek borçlary ([art-155](art-155.md))
 - 19-njy bap. Aliment tölemek hakynda şertnama ([art-163](art-163.md))
 - 20-nji bap. Aliment almagyň we tölemegiň tertibi ([art-170](art-170.md))
 - VII BÖLÜM. RAÝAT ÝAGDAÝYNYŇ NAMALARY ([art-183](art-183.md))
 - 21-nji bap. Umumy düzgünler ([art-183](art-183.md))
 - 3-nji bölek 13.03.2021 ý. № 344-VI Türkmenistanyň Kanuny bilen güýjüni ýitiren diýip ykrar edilen. ([art-189](art-189.md))
-- 22-nji bap. Familiýanyň, adyň we atasynyň adynyň ([art-190](art-190.md))
+- 22-nji bap. Familiýanyň, adyň we atasynyň adynyň üýtgedilmeginiň döwlet tarapyndan bellige alynmagy ([art-190](art-190.md))
 - 3-nji bölek 13.03.2021 ý. № 344-VI Türkmenistanyň Kanunynyň esasynda aýrylan. ([art-191](art-191.md))
 - 23-nji bap. Ölümiň döwlet tarapyndan bellige alynmagy ([art-191](art-191.md))
 - VIII BÖLÜM. DAŞARY ÝURT RAÝATLARYNYŇ WE RAÝATLYGY BOLMADYK ADAMLARYŇ GATNAŞMAGYNDAKY MAŞGALA GATNAŞYKLARY BABATDA TÜRKMENISTANYŇ MAŞGALA ([art-194](art-194.md))
