@@ -7,13 +7,13 @@
 <img alt="Turkmen law in this repository: what it holds, changes by the year they took effect, completeness against the official sources, and the correctness of what is held" src="data/effort-light.svg" width="880">
 </picture>
 
-The law of Turkmenistan as a git history: one file per article (one per law for ten laws kept whole), one commit per version on the day it took effect, and the law that made each change as the commit's author (the publisher, for the oldest version available). `git blame` names the act behind every line; `git log` lists every change to an article; picking a date gives the text in force that day.
+The law of Turkmenistan as a git history: one file per article, one commit per version dated on the day it took effect, and the law as the commit's author when its own text gives that day (the publisher otherwise). `git blame` names the act behind every line; `git log` lists every change to an article; picking a date gives the text in force that day.
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Turkmenistan's national law, which global-law reads at `turkmenistan/national/acts/`.
 
-**What is in it now:** 12 acts from the Mejlis, each in one version so far: the Constitution (the 2016 revision as amended in 2017, 2020 and 2023), the Civil Code of 28 June 2025, in force from 1 January 2026, and ten laws that took effect between 2015 and 2026, among them those on countering extremism, personal data, narcotic drugs, blood donation and virtual assets. [`REPRODUCE.md`](REPRODUCE.md) lists them with their dates; [`data/laws.csv`](data/laws.csv) lists the two laws the record names.
+**What is in it now:** the Constitution, 22 codes (among them the Civil, Criminal, Civil Procedure, Criminal Procedure, Labour, Family and Administrative Offences Codes) and 284 laws from the Mejlis, each in its current text. [`REPRODUCE.md`](REPRODUCE.md) counts them and the texts held back.
 
-The Constitution is `konstitusiya/` and the Civil Code `rayat-kodeksi/`: one file per article (`art-050.md`; article 6¹ is `art-006-1.md`), `preambula.md`, the headings of their parts, sections and chapters in `bolumler.md`, and a `README.md` listing them. Each of the ten laws is the whole official text in one file, `mejlis-law-<id>/full-text.md`, by its page id on mejlis.gov.tm (`mejlis-law-378/` is Wirtual aktiwler hakynda, the Law on Virtual Assets).
+The Constitution is `konstitusiya/`, each code `kodeksler/<name>/` (`kodeksler/zahmet-kodeksi/` is the Labour Code) and each law `kanunlar/<year signed>/<number>-<name>/` (`kanunlar/2025/180-vii-wirtual-aktiwler/` is the Law on Virtual Assets): one file per article (`art-050.md`; article 6¹ is `art-006-1.md`), the text before the first article (an enacting law, a preamble) in `giris.md` (`preambula.md` in the Constitution), the headings of parts and chapters in `bolumler.md`, and a `README.md` listing them. [`STRUCTURE.md`](STRUCTURE.md) describes the layout.
 
 The text is in Turkmen, the state language (article 21 of the Constitution), as the Mejlis publishes it. Russian and English texts are not part of this record.
 
@@ -47,27 +47,25 @@ Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local M
 
 ## Dates
 
-Each commit is dated at noon, Asia/Ashgabat, on the day the version took effect, and carries it in its `In-force:` trailer:
+Each commit is dated at noon, Asia/Ashgabat, on the day the version took effect, and carries it in its `In-force:` trailer; `Date-basis:` says where the day comes from:
 
-- for the Constitution, 21 January 2023, the day Constitutional Law No. 531-VI, its latest amendment, was signed; its section II puts it into force on signature;
-- for the Civil Code, 1 January 2026, the day Kanun № 162-VII gives;
-- for each of the ten laws, the day its own final article gives (for the Law on the Chamber of Commerce and Industry, 1 January 2016, when its Chapter V also took effect).
+- `commencement`: the day the text's own clause names, or its signature day when it takes effect on signature (the Constitution: 21 January 2023, Constitutional Law No. 531-VI; the Civil Code: 1 January 2026, Kanun № 162-VII). Such commits are credited to the law;
+- `latest-amendment-signed`: a consolidated text with amendment notes (most codes), dated on the signature day of the latest amending law its notes name (`Amended-to:`). That law took effect then or on its official publication shortly after, which the Mejlis page does not print, so these commits are credited to the publisher;
+- `signature-publication`: an unamended law that takes effect on official publication, dated on its signature day, the earliest it can have taken effect; credited to the publisher.
 
-The ten laws were added on top of the first build, so commit order is not date order: ask for a date with `tools/on.py`, which reads `In-force:`, not with `git log --before`.
-
-The Civil Code is credited to the law that enacted it, Kanun № 162-VII. The Constitution and the ten laws are each the "oldest version available", credited to the publisher, Türkmenistanyň Mejlisi, which publishes only current texts. Later versions are credited to the law that made each change.
+Texts with no commencement clause and no amendment note (most treaty ratifications and budgets) are held. Acts were added on top of earlier builds, so commit order is not date order: ask for a date with `tools/on.py`, which reads `In-force:`, not with `git log --before`.
 
 ## How it is checked
 
-- Each text was fetched from the Mejlis twice and parsed twice; both runs gave the same provisions.
+- Each text is parsed by code from the Mejlis page as fetched; the same cache gives the same commits.
 - `tools/check_repo.py` reads every version back from git on the day it took effect and on the day before, and compares it with the corpus it was built from. [`REPRODUCE.md`](REPRODUCE.md) gives the corpus's sha256, and does not yet record a run of the check or a second build for it.
 - The same check requires every commit's trailers to parse, no merge commits, no commit dates going backwards and nothing dated in the future. History is append-only: no published commit is rewritten.
 - [vulnerabilities/](vulnerabilities/README.en.md): possible drafting mistakes in this law, found by global-law's detectors and checked by hand. Not run yet.
 
 ## What it does not show
 
-- **Most of the law.** The Mejlis lists 371 laws and 22 codes; 12 of those texts are here. The Labour Code is not; the Criminal Code is not yet parsed, and six other codes wait until the day their latest amendments took effect is confirmed.
-- **Earlier versions.** The Mejlis publishes only current texts, so each act has one; the Constitution as adopted in 2016 and its texts after the 2017 and 2020 amendments are not here.
+- **Texts with no printed day.** 86 of the 393 texts the Mejlis lists are held: most are treaty ratifications and budgets with no commencement clause (see [`REPRODUCE.md`](REPRODUCE.md)).
+- **Earlier versions.** The Mejlis publishes only current texts, so each act has one; the Constitution as adopted in 2016 and its texts after the 2017 and 2020 amendments are not here, nor the codes before their latest amendments.
 - **Article 1087 of the Civil Code** as a file of its own: its heading is misspelt in the source ("mada"), so its text is at the end of `art-1086.md`.
 - **Decrees, resolutions, case law, local acts and treaties**: none yet.
 

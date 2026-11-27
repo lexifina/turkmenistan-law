@@ -7,13 +7,13 @@
 <img alt="Bu repozitoriýadaky Türkmenistanyň hukugy: onda näme bar, güýje giren ýyly boýunça üýtgeşmeler, resmi çeşmelere görä dolulygy we mazmunyň dogrulygy" src="data/tk/effort-light.svg" width="880">
 </picture>
 
-Türkmenistanyň kanunçylygy git taryhy görnüşinde: her madda üçin bir faýl (bütinligine saklanýan on kanun üçin her kanuna bir faýl), her wersiýa üçin onuň güýje giren gününde bir kommit, kommitiň awtory bolsa her üýtgeşmäni girizen kanun (elýeterli iň irki wersiýa üçin — neşir ediji). `git blame` her setiriň aňyrsyndaky namany görkezýär; `git log` maddanyň ähli üýtgeşmelerini sanap görkezýär; bir sene saýlanyňda şol gün güýjünde bolan tekst alynýar.
+Türkmenistanyň kanunçylygy git taryhy görnüşinde: her madda üçin bir faýl, her wersiýa üçin onuň güýje giren güni bilen senelenen bir kommit, kommitiň awtory bolsa şol güni öz tekstinde görkezýän kanun (beýle bolmasa — neşir ediji). `git blame` her setiriň aňyrsyndaky namany görkezýär; `git log` maddanyň ähli üýtgeşmelerini sanap görkezýär; bir sene saýlanyňda şol gün güýjünde bolan tekst alynýar.
 
 Ähli ýurtlaryň hukugy üçin ýeke-täk git taryhy bolan [lexifina/global-law](https://github.com/lexifina/global-law) taslamasynyň bölegi: bu Türkmenistanyň milli hukugy bolup, global-law ony `turkmenistan/national/acts/` ýolundan okaýar.
 
-**Häzir onda näme bar:** Mejlisiň 12 namasy, häzirlikçe her biri bir wersiýada: Konstitusiýa (2017, 2020 we 2023-nji ýyllarda girizilen üýtgetmeler bilen 2016-njy ýylyň täze redaksiýasy), 2025-nji ýylyň 28-nji iýunyndaky, 2026-njy ýylyň 1-nji ýanwaryndan güýje giren Raýat kodeksi we 2015–2026-njy ýyllar aralygynda güýje giren on kanun, olaryň arasynda ekstremizme garşy göreş, şahsy maglumatlar, neşe serişdeleri, gan donorlygy we wirtual aktiwler hakyndaky kanunlar. [`REPRODUCE.md`](REPRODUCE.md) olary seneleri bilen sanap görkezýär; [`data/laws.csv`](data/laws.csv) ýazgyda agzalýan iki kanuny sanap görkezýär.
+**Häzir onda näme bar:** Mejlisden Konstitusiýa, 22 kodeks (olaryň arasynda Raýat, Jenaýat, Raýat iş ýörediş, Jenaýat iş ýörediş, Zähmet, Maşgala we Administratiw hukuk bozulmalary hakynda kodeksler) we 284 kanun, her biri häzirki teksti bilen. [`REPRODUCE.md`](REPRODUCE.md) olary we saklanyp galan tekstleri sanaýar.
 
-Konstitusiýa `konstitusiya/`, Raýat kodeksi bolsa `rayat-kodeksi/` bukjasynda ýerleşýär: her madda üçin bir faýl (`art-050.md`; 6¹-nji madda `art-006-1.md`), `preambula.md`, olaryň bölekleriniň, bölümleriniň we baplarynyň atlary `bolumler.md` faýlynda we olary sanap görkezýän `README.md`. On kanunyň her biri bir faýlda bütin resmi tekstdir: `mejlis-law-<id>/full-text.md`, bu ýerde id — kanunyň mejlis.gov.tm saýtyndaky sahypasynyň belgisi (`mejlis-law-378/` — Wirtual aktiwler hakynda Kanun).
+Konstitusiýa `konstitusiya/`, her kodeks `kodeksler/<ady>/` (`kodeksler/zahmet-kodeksi/` — Zähmet kodeksi), her kanun bolsa `kanunlar/<gol çekilen ýyly>/<belgisi>-<ady>/` bukjasynda (`kanunlar/2025/180-vii-wirtual-aktiwler/` — Wirtual aktiwler hakynda Kanun): her madda üçin bir faýl (`art-050.md`; 6¹-nji madda `art-006-1.md`), birinji maddadan öňki tekst (tassyklaýjy kanun, preambula) `giris.md` faýlynda (Konstitusiýada `preambula.md`), bölekleriň we baplaryň atlary `bolumler.md` faýlynda we olary sanap görkezýän `README.md`. Gurluşy [`STRUCTURE.md`](STRUCTURE.md) beýan edýär.
 
 Tekst döwlet dili bolan türkmen dilinde (Konstitusiýanyň 21-nji maddasy), Mejlisiň neşir edişi ýaly berilýär. Rus we iňlis dillerindäki tekstler bu ýazga girmeýär.
 
@@ -47,27 +47,25 @@ Claude Code, Cursor, VS Code ýa-da Codex-de açylanda, klon şol bir gurallar b
 
 ## Seneler
 
-Her kommit wersiýanyň güýje giren gününiň günortan wagty (Asia/Ashgabat) bilen senelenýär we şol güni `In-force:` treýlerinde saklaýar:
+Her kommit wersiýanyň güýje giren gününiň günortan wagty (Asia/Ashgabat) bilen senelenýär we şol güni `In-force:` treýlerinde saklaýar; `Date-basis:` güniň nireden alnandygyny görkezýär:
 
-- Konstitusiýa üçin — 2023-nji ýylyň 21-nji ýanwary, onuň iň soňky üýtgetmesi bolan 531-VI belgili Konstitusion Kanunyň gol çekilen güni; onuň II bölümi ony gol çekilen gününden güýje girizýär;
-- Raýat kodeksi üçin — 2026-njy ýylyň 1-nji ýanwary, Kanun № 162-VII-de görkezilen gün;
-- on kanunyň her biri üçin — onuň öz jemleýji maddasynda görkezilen gün (Söwda-senagat edarasy hakyndaky Kanun üçin — 2016-njy ýylyň 1-nji ýanwary, onuň V baby hem şol gün güýje girdi).
+- `commencement`: tekstiň öz maddasynda görkezilen gün ýa-da, gol çekilen pursadyndan güýje girýän bolsa, gol çekilen güni (Konstitusiýa: 2023-nji ýylyň 21-nji ýanwary, 531-VI belgili Konstitusion Kanun; Raýat kodeksi: 2026-njy ýylyň 1-nji ýanwary, Kanun № 162-VII). Bu kommitler kanuna degişli edilýär;
+- `latest-amendment-signed`: üýtgetme bellikleri bolan jemlenen tekst (kodeksleriň köpüsi), bellikleriň atlandyrýan iň soňky üýtgediji kanunynyň gol çekilen güni bilen senelenýär (`Amended-to:`). Ol kanun şol gün ýa-da ondan biraz soň resmi taýdan çap edilen güni güýje girdi; Mejlisiň sahypasy muny görkezmeýär, şonuň üçin bu kommitler neşir edijä degişli edilýär;
+- `signature-publication`: resmi taýdan çap edilen gününden güýje girýän üýtgedilmedik kanun, gol çekilen güni, ýagny güýje girip biljek iň irki güni bilen senelenýär; neşir edijä degişli edilýär.
 
-On kanun ilkinji gurluşyň üstünden goşuldy, şonuň üçin kommitleriň tertibi seneleriň tertibine gabat gelmeýär: senäni `git log --before` bilen däl-de, `In-force:` treýlerini okaýan `tools/on.py` bilen soraň.
-
-Raýat kodeksi ony kabul eden kanuna, Kanun № 162-VII-ä degişli edilýär. Konstitusiýa we on kanunyň her biri "elýeterli iň irki wersiýa" (oldest version available) bolup, diňe häzirki tekstleri neşir edýän neşir ediji Türkmenistanyň Mejlisine degişli edilýär. Soňraky wersiýalar her üýtgeşmäni girizen kanuna degişli ediler.
+Güýje giriş maddasy hem, üýtgetme belligi hem bolmadyk tekstler (halkara şertnamalary tassyklamak hakyndaky kanunlaryň we býujetleriň köpüsi) saklanyp galýar. Namalar öňki gurluşlaryň üstünden goşuldy, şonuň üçin kommitleriň tertibi seneleriň tertibine gabat gelmeýär: senäni `git log --before` bilen däl-de, `In-force:` treýlerini okaýan `tools/on.py` bilen soraň.
 
 ## Nähili barlanýar
 
-- Her tekst Mejlisden iki gezek alyndy we iki gezek derňeldi; iki gezek hem şol bir düzgünler alyndy.
+- Her tekst Mejlisiň alnan sahypasyndan kod bilen derňelýär; şol bir keş şol bir kommitleri berýär.
 - `tools/check_repo.py` her wersiýany güýje giren gününde we ondan öňki günde git-den yzyna okaýar we ony özünden gurlan korpus bilen deňeşdirýär. [`REPRODUCE.md`](REPRODUCE.md) korpusyň sha256-syny berýär, emma onuň üçin barlagyň işledilişini ýa-da ikinji gurluşy entek ýazga geçirmeýär.
 - Şol bir barlag her kommitiň treýlerleriniň derňelmegini, birleşdiriji (merge) kommitleriň bolmazlygyny, kommit seneleriniň yza gitmezligini we geljekki sene bilen hiç zadyň bolmazlygyny talap edýär. Taryh diňe goşulýar: neşir edilen hiç bir kommit täzeden ýazylmaýar.
 - [vulnerabilities/](vulnerabilities/): bu hukukda bolup biljek redaksiýa ýalňyşlyklary, global-law detektorlary tapýar we el bilen barlanýar. Entek işledilmedi.
 
 ## Nämäni görkezmeýär
 
-- **Hukugyň köp bölegini.** Mejlis 371 kanuny we 22 kodeksi sanap görkezýär; olaryň 12-siniň teksti şu ýerde. Zähmet kodeksi ýok; Jenaýat kodeksi entek derňelmedi, beýleki alty kodeks bolsa iň soňky üýtgetmeleriniň güýje giren güni tassyklanýança garaşýar.
-- **Öňki wersiýalary.** Mejlis diňe häzirki tekstleri neşir edýär, şonuň üçin her namanyň bir wersiýasy bar; 2016-njy ýylda kabul edilen Konstitusiýa we onuň 2017 we 2020-nji ýyllardaky üýtgetmelerden soňky tekstleri şu ýerde ýok.
+- **Güni görkezilmedik tekstleri.** Mejlisiň sanap görkezýän 393 tekstinden 86-si saklanyp galýar: olaryň köpüsi güýje giriş maddasy bolmadyk halkara şertnamalary tassyklamak hakyndaky kanunlar we býujetler (seret: [`REPRODUCE.md`](REPRODUCE.md)).
+- **Öňki wersiýalary.** Mejlis diňe häzirki tekstleri neşir edýär, şonuň üçin her namanyň bir wersiýasy bar; 2016-njy ýylda kabul edilen Konstitusiýa we onuň 2017 we 2020-nji ýyllardaky üýtgetmelerden soňky tekstleri, şeýle hem kodeksleriň iň soňky üýtgetmelerden öňki tekstleri şu ýerde ýok.
 - **Raýat kodeksiniň 1087-nji maddasyny** aýratyn faýl hökmünde: onuň ady çeşmede ýalňyş ýazylan ("mada"), şonuň üçin onuň teksti `art-1086.md` faýlynyň ahyrynda.
 - **Permanlary, kararlary, kazyýet tejribesini, ýerli namalary we halkara şertnamalary**: entek hiç biri ýok.
 

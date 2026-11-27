@@ -4,7 +4,7 @@
   "name": "Turkmenistan",
   "level": "country",
   "repo": "https://github.com/lexifina/turkmenistan-law",
-  "build": "Partial: two existing acts plus ten official law texts with verified express commencement; six consolidated codes and other commencement evidence held; earlier history incomplete.",
+  "build": "Current texts from the Mejlis: the Constitution, 22 codes and 284 laws, one version each; texts with no commencement clause and no amendment note held; earlier history not held.",
   "register": "https://github.com/lexifina/world-law",
   "register_date": "2026-10-28"
 }
