@@ -1,6 +1,6 @@
 # Bölümler we baplar
 
-- I BAP. UMUMY DÜZGÜNLER
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
 - II BAP. TÜRKMENISTANDA TELERADIOÝAÝRADYŞYŇ GÖRNÜŞLERI ([art-005](art-005.md))
 - III BAP. TÜRKMENISTANDA TELERADIOÝAÝRADYŞ ([art-014](art-014.md))
 - IV BAP. TELERADIOÝAÝRADYŞYŇ GURALYŞY ([art-020](art-020.md))
