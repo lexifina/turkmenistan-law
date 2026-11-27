@@ -1,6 +1,6 @@
 # Bölümler we baplar
 
-- I BAP. UMUMY DÜZGÜNLER
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
 - II BAP. RAÝAT ÝAGDAÝYNYŇ NAMALARYNYŇ DÖWLET BELLIGINE ALYNMAGY BABATDA DÖWLET DÜZGÜNLEŞDIRIŞI, DÖWLET GÖZEGÇILIGI WE ([art-017](art-017.md))
 - III BAP. DOGLUŞY DÖWLET BELLIGINE ALMAK ([art-026](art-026.md))
 - IV BAP. Nikanyň baglaşylmagyny DÖWLET BELLIGINE ALMAK ([art-038](art-038.md))
