@@ -30,7 +30,7 @@ Gol çekilen (signed): 2015-08-18, № 264-V
 | [art-019](art-019.md) | 19-nji madda. Bilim we ylym babatda gender deňliginiň üpjün edilmeginiň döwlet |
 | [art-020](art-020.md) | 20-nji madda. Medeniýet babatda gender deňliginiň üpjün edilmeginiň döwlet kepillikleri |
 | [art-021](art-021.md) | 21-nji madda. Aýallaryň we erkekleriň zähmet çygryndaky deň hukuklarynyň üpjün edilmeginiň döwlet kepillikleri |
-| [art-022](art-022.md) | 22-nji madda. Aýallaryň we erkekleriň n ika-maşgala gatnaşyklaryndaky deň hukuklarynyň üpjün edilmeginiň döwlet kepillik |
+| [art-022](art-022.md) | 22-nji madda. Aýallaryň we erkekleriň nika-maşgala gatnaşyklaryndaky deň hukuklarynyň üpjün edilmeginiň döwlet kepillikl |
 | [art-023](art-023.md) | 23-nji madda. Durmuş goraglylygy babatda gender deňliginiň üpjün edilmeginiň döwlet kepillikleri |
 | [art-024](art-024.md) | 24-nji madda. Aýallaryň we erkekleriň jyns gatnaşyklary häsiýetli zorluklardan, ogurlanmadan we olaryň söwdasyndan goral |
 | [art-025](art-025.md) | 25-nji madda. Gender deňliginiň üpjün edilmegi çygrynda statistik hasabatlylygyň emele getirilmegi |
