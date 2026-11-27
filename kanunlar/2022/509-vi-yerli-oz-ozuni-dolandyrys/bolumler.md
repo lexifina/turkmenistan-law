@@ -1,6 +1,6 @@
 # Bölümler we baplar
 
-- I BAP. UMUMY DÜZGÜNLER
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
 - II BAP. GEŇEŞIŇ IŞINIŇ GURALYŞY ([art-009](art-009.md))
 - III BAP. ARÇYNY, ARÇYNYŇ ORUNBASARYNY WEZIPÄ ([art-014](art-014.md))
 - IV BAP. GEŇEŞ AGZALARYNYŇ ([art-020](art-020.md))
