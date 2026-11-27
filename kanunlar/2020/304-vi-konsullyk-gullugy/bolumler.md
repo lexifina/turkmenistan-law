@@ -1,6 +1,6 @@
 # Bölümler we baplar
 
-- I BAP. UMUMY DÜZGÜNLER
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
 - II BAP. KONSULLYK EDARALARYNYŇ IŞI ([art-006](art-006.md))
 - III BAP. KONSULLYK WEZIPELI ADAMLARY WEZIPÄ ([art-014](art-014.md))
 - IV BAP. KONSULLYK WEZIPELERINI ÝERINE ([art-022](art-022.md))
