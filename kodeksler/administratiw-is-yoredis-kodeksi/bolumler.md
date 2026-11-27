@@ -1,7 +1,7 @@
 # Bölümler we baplar
 
-- I BÖLÜM. UMUMY DÜZGÜNLER
-- I BAP. ESASY DÜZGÜNLER
+- I BÖLÜM. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- I BAP. ESASY DÜZGÜNLER ([art-001](art-001.md))
 - II BAP. ADMINISTRATIW IŞ ÝÖREDIŞIŇ ([art-006](art-006.md))
 - III BAP. ADMINISTRATIW IŞ ÝÖREDIŞE ([art-016](art-016.md))
 - IV BAP. IŞ ÝÖREDIŞ MÖHLETLERI ([art-022](art-022.md))
