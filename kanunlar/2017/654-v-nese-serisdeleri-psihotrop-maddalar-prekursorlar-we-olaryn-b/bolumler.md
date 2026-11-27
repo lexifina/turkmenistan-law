@@ -1,6 +1,6 @@
 # Bölümler we baplar
 
-- I BAP. UMUMY DÜZGÜNLER
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
 - II BAP. NEŞE SERIŞDELERINIŇ, PSIHOTROP ([art-005](art-005.md))
 - III BAP. NEŞE SERIŞDELERINI WE PSIHOTROP ([art-008](art-008.md))
 - IV BAP. NEŞE SERIŞDELERINIŇ WE PSIHOTROP ([art-013](art-013.md))
