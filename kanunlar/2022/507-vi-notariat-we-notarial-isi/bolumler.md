@@ -1,7 +1,7 @@
 # Bölümler we baplar
 
-- I bölüm. NOTARIATYŇ IŞINIŇ GURAMAÇYLYK
-- I BAP. UMUMY DÜZGÜNLER
+- I bölüm. NOTARIATYŇ IŞINIŇ GURAMAÇYLYK ([art-001](art-001.md))
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
 - II BAP. NOTARIUSYŇ HUKUK ÝAGDAÝY ([art-019](art-019.md))
 - III BAP. HUSUSY NOTARIUSYŇ IŞINI DÜZGÜNLEŞDIRMEK ([art-031](art-031.md))
 - IV BAP. NOTARIAL IŞINI MALIÝELEŞDIRMEK. ([art-038](art-038.md))
