@@ -1,6 +1,6 @@
 # Bölümler we baplar
 
-- I BÖLÜM. UMUMY DÜZGÜNLER
+- I BÖLÜM. UMUMY DÜZGÜNLER ([art-001](art-001.md))
 - II BÖLÜM. KAZYÝET ULGAMY ([art-015](art-015.md))
 - I BAP. TÜRKMENISTANYŇ KAZYÝETLERI ([art-015](art-015.md))
 - II BAP. ETRAP KAZYÝETLERI WE ETRAP HUKUKLY ([art-017](art-017.md))
