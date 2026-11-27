@@ -36,7 +36,7 @@ Gol çekilen (signed): 2022-11-20, № 508-VI
 | [art-025](art-025.md) | 25-nji madda. Sirk prodýuseriniň borçlary |
 | [art-026](art-026.md) | 26-nji madda. Sirk eserine intellektual eýeçilik hukuklarynyň we intellektual eýeçiligiň |
 | [art-027](art-027.md) | 27-nji madda. Sirk işiniň maliýe üpjünçiligi |
-| [art-028](art-028.md) | 28-nji madda. Sirkleriň maddy - enjamlaýyn üpjünçiligi |
+| [art-028](art-028.md) | 28-nji madda. Sirkleriň maddy-enjamlaýyn üpjünçiligi |
 | [art-029](art-029.md) | 29-nji madda. Sirkleriň hojalyk işi |
 | [art-030](art-030.md) | 30-nji madda. Döwlet sirkleriniň emlägi |
 | [art-031](art-031.md) | 31-nji madda. Sirkleriň halkara işi |
