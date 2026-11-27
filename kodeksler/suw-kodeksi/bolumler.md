@@ -1,7 +1,7 @@
 # Bölümler we baplar
 
-- I bölüm. UMUMY DÜZGÜNLER
-- I BAP. ESASY DÜZGÜNLER
+- I bölüm. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- I BAP. ESASY DÜZGÜNLER ([art-001](art-001.md))
 - II bölüm. SUWLARY PEÝDALANMAK WE GORAMAK ([art-010](art-010.md))
 - II BAP. SUWLARY PEÝDALANMAK WE GORAMAK ([art-010](art-010.md))
 - III BAP. SUWLARY PEÝDALANMAK WE GORAMAK ([art-020](art-020.md))
