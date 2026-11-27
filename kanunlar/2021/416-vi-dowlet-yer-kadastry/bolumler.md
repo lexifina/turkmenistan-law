@@ -1,6 +1,6 @@
 # Bölümler we baplar
 
-- I BAP. UMUMY DÜZGÜNLER
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
 - II BAP. DÖWLET ÝER KADASTRY BABATDA ([art-006](art-006.md))
 - III BAP. DÖWLET ÝER KADASTRYNY ÝÖRETMEK ([art-012](art-012.md))
 - IV BAP. DÖWLET ÝER KADASTR RESMINAMALARY ([art-019](art-019.md))
