@@ -26,7 +26,7 @@ Gol çekilen (signed): 2016-03-26, № 365-V
 | [art-015](art-015.md) | 15-nji madda. Dini guramanyň ady |
 | [art-016](art-016.md) | 16-nji madda. Dini guramalary döwlet belligine almak |
 | [art-017](art-017.md) | 17-nji madda. Dini guramany döwlet belligine almakdan ýüz döndermek |
-| [art-018](art-018.md) | 18-nji madda. Dini guramany döwlet belligine almakdan ýüz dönderilmegine we boýun gaçyrylmagyn a |
+| [art-018](art-018.md) | 18-nji madda. Dini guramany döwlet belligine almakdan ýüz dönderilmegine we boýun gaçyrylmagyna |
 | [art-019](art-019.md) | 19-nji madda. Dini guramanyň işini togtatmak |
 | [art-020](art-020.md) | 20-nji madda. Dini guramanyň işini bes etmegi |
 | [art-021](art-021.md) | 21-nji madda. Dini guramanyň ýatyrylmagy |
