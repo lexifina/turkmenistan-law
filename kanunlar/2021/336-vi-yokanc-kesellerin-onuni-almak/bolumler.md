@@ -1,6 +1,6 @@
 # Bölümler we baplar
 
-- I BAP. UMUMY DÜZGÜNLER
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
 - II BAP. ÝOKANÇ KESELLERIŇ ÖŇÜNI ALMAK ([art-006](art-006.md))
 - III BAP. ÝOKANÇ KESELLERIŇ ÖŇÜNI ALMAK ÇYGRYNDAKY IŞIŇ GURAMAÇYLYK ESASLARY ([art-010](art-010.md))
 - IV BAP. ÝOKANÇ KESELLERIŇ ÖŇÜNI ALMAK ([art-015](art-015.md))
