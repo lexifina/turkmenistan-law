@@ -1,6 +1,6 @@
 # Bölümler we baplar
 
-- I BAP. UMUMY DÜZGÜNLER
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
 - II BAP. ELEKTRON RESMINAMA ([art-004](art-004.md))
 - III BAP. ELEKTRON RESMINAMA DOLANYŞYGY ([art-018](art-018.md))
 - IV BAP. ELEKTRON RESMINAMA DOLANYŞYGYNYŇ GURALYŞY WE IŞLEÝŞI ([art-023](art-023.md))
