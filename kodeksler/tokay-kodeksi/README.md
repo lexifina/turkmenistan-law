@@ -74,7 +74,7 @@ Gol çekilen (signed): 2011-03-25, № 166-IV
 | [art-063](art-063.md) | 63-nji madda |
 | [art-064](art-064.md) | 64-nji madda. Tokaýlaryň goralmagyna, üznüksiz köpeldilip durulmagyna we tygşytly peýdalanylmagyna bolan ykdysady höwesl |
 | [art-065](art-065.md) | 65-nji madda. Tokaýlary abat saklamak, goramak, peýdalanmak we üznüksiz köpeldip durmak babatda jedelleri çözmek |
-| [art-066](art-066.md) | 66-nji madda. Türkmenistanyň tokaý kanunçylygynyň |
+| [art-066](art-066.md) | 66-nji madda. Türkmenistanyň tokaý kanunçylygynyň bozulandygy üçin jogapkärçilik |
 | [art-067](art-067.md) | 67-nji madda. Tokaý kanunçylygynyň bozulmagy netijesinde tokaýlara ýetirilen zyýanyň öwezini dolmak |
 | [art-068](art-068.md) | 68-nji madda. Tokaýlary abat saklamak, goramak, peýdalanmak we üznüksiz köpeldip durmak babatda halkara hyzmatdaşlygy |
 | [bolumler](bolumler.md) | Bölümler we baplar |

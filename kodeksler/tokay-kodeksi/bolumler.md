@@ -1,6 +1,6 @@
 # Bölümler we baplar
 
-- I BAP. UMUMY DÜZGÜNLER
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
 - II BAP. TÜRKMENISTANYŇ TOKAÝ GAZNASY ([art-008](art-008.md))
 - III BAP. TOKAÝLARY DEREJELERI BOÝUNÇA ([art-011](art-011.md))
 - IV BAP. TOKAÝ HOJALYGY BABATDA DÖWLET DÜZGÜNLEŞDIRILIŞI ([art-015](art-015.md))
