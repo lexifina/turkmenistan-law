@@ -26,7 +26,7 @@ Gol çekilen (signed): 2016-10-15, № 456-V
 | [art-015](art-015.md) | 15-nji madda. Ýerli we sebitleýin döwlet suw hojalyk guramalary |
 | [art-016](art-016.md) | 16-nji madda. Agyz suwy peýdalanmak we içimlik suw bilen üpjünçilik babatda |
 | [art-017](art-017.md) | 17-nji madda. Ýerine ýetiriji häkimiýetiň ýerli edaralarynyň ygtyýarlylygy |
-| [art-018](art-018.md) | 18-nji madda. Ýerli öz - özüňi dolandyryş edaralarynyň ygtyýarlylygy |
+| [art-018](art-018.md) | 18-nji madda. Ýerli öz-özüňi dolandyryş edaralarynyň ygtyýarlylygy |
 | [art-019](art-019.md) | 19-nji madda. Suw hojalygy babatda çäreleriň amala aşyrylmagyna raýatlaryň we jemgyýetçilik |
 | [art-020](art-020.md) | 20-nji madda. Suwlary peýdalanmak we goramak babatda döwlet gözegçiliginiň wezipeleri |
 | [art-021](art-021.md) | 21-nji madda. Suw serişdelerine döwlet gözegçiligini amala aşyrýan edaralar |
@@ -55,7 +55,7 @@ Gol çekilen (signed): 2016-10-15, № 456-V
 | [art-044](art-044.md) | 44-nji madda. Suwdan peýdalanmak hukugynyň bes edilmegi |
 | [art-045](art-045.md) | 45-nji madda. Suwdan ýörite peýdalanmak hukugynyň bes edilmeginiň esaslary we tertibi |
 | [art-046](art-046.md) | 46-nji madda. Suw obýektlerini aýrybaşga peýdalanmakdan almak |
-| [art-047](art-047.md) | 47-nji madda. Suw obýektlerini agyz suw we hojalyk - durmuş suw üpjünçiligi üçin peýdalanmak |
+| [art-047](art-047.md) | 47-nji madda. Suw obýektlerini agyz suw we hojalyk-durmuş suw üpjünçiligi üçin peýdalanmak |
 | [art-048](art-048.md) | 48-nji madda. Ilatyň merkezleşdirilen suw üpjünçiligi |
 | [art-049](art-049.md) | 49-nji madda. Ilatyň merkezleşdirilmedik suw üpjünçiligi |
 | [art-050](art-050.md) | 50-nji madda. Suw obýektlerini bejeriş we sagaldyş maksatlary üçin peýdalanmak |

@@ -30,7 +30,7 @@ Aşgabat şäheri.
 
 TÜRKMENISTANYŇ SUW KODEKSI
 
-Şu kodeks ýuridik we fiziki şahslaryň suw serişdelerine bolan zerurlyklaryny kanagatlandyrmak maksady bilen suwlary durnukly hem - de rejeli peýdalanmak babatda gatnaşyklary düzgünleşdirýär we suw serişdeleriniň ähmiýetini ýokarlandyrmaga, suwlary hapalanmakdan, zibillenmekden we egsilmekden goramagy üpjün etmäge, suwlaryň ýaramaz täsiriniň öňüni almaga we ýok etmäge, suw obýektleriniň ýagdaýyny dikeltmäge we gowulandyrmaga gönükdirilendir.
+Şu kodeks ýuridik we fiziki şahslaryň suw serişdelerine bolan zerurlyklaryny kanagatlandyrmak maksady bilen suwlary durnukly hem-de rejeli peýdalanmak babatda gatnaşyklary düzgünleşdirýär we suw serişdeleriniň ähmiýetini ýokarlandyrmaga, suwlary hapalanmakdan, zibillenmekden we egsilmekden goramagy üpjün etmäge, suwlaryň ýaramaz täsiriniň öňüni almaga we ýok etmäge, suw obýektleriniň ýagdaýyny dikeltmäge we gowulandyrmaga gönükdirilendir.
 
 I bölüm. UMUMY DÜZGÜNLER
 
