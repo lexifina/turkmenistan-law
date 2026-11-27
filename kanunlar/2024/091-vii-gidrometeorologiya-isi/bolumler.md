@@ -1,6 +1,6 @@
 # Bölümler we baplar
 
-- I BAP. UMUMY DÜZGÜNLER
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
 - II BAP. GIDROMETEOROLIGIÝA IŞI BABATDA ([art-008](art-008.md))
 - III BAP. GIDROMETEOROLOGIÝA IŞINI GURAMAK ([art-013](art-013.md))
 - IV BAP. GIDROMETEOROLOGIÝA IŞI BABATDA ([art-024](art-024.md))
