@@ -20,7 +20,7 @@ Gol çekilen (signed): 2020-03-14, № 226-VI
 | [art-009](art-009.md) | 9-nji madda. Elektron resminamanyň nusgasy |
 | [art-010](art-010.md) | 10-nji madda. Elektron resminamanyň, kagyz göterijidäki resminamanyň we olaryň nusgalarynyň |
 | [art-011](art-011.md) | 11-nji madda. Elektron resminamalaryň goragy |
-| [art-012](art-012.md) | 12-nji madda. Ýaýradylmagy gadagan edilen ýa-da çäklendirilen maglumat lar y özünde |
+| [art-012](art-012.md) | 12-nji madda. Ýaýradylmagy gadagan edilen ýa-da çäklendirilen maglumatlary özünde |
 | [art-013](art-013.md) | 13-nji madda. Elektron resminamalary saklamak we elektron resminamalaryň arhiwleri |
 | [art-014](art-014.md) | 14-nji madda. Elektron resminamalaryň kazyýetde ýa-da beýleki ygtyýarly edaralarda subutnama |
 | [art-015](art-015.md) | 15-nji madda. Döwlet belligine alynmagyny talap edýän hereketler amala aşyrylanda elektron |
