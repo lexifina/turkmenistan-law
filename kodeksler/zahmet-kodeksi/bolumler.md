@@ -1,29 +1,8 @@
 # Bölümler we baplar
 
-- I bölüm. Umumy düzgünler
-- II bölüm. Zähmet gatnaşyklary, zähmet gatnaşyklarynyň taraplary, olaryň hukuklary we borçlary
-- III bölüm. Zähmet gatnaşyklarynyň döremegi, üýtgedilmegi we bes edilmegi
-- IV bölüm. Iş wagty. Iş wagtynyň düzgüni
-- V bölüm. Dynç alyş wagty
-- VI bölüm. Rugsatlar
-- VII bölüm. Zähmete hak tölemek
-- VIII bölüm. Zähmet kadalary we potratlaýyn bahalar
-- IX bölüm. Kepillikler we öwezini dolmalar
-- X bölüm. Zähmet düzgün-nyzamy
-- XI bölüm. Zähmeti goramak
-- XII bölüm. Zähmet şertnamasynyň taraplarynyň maddy jogapkärçiligi
-- XIII bölüm. Işgärleriň aýry-aýry toparlarynyň zähmetini düzgünleşdirmegiň aýratynlyklary
-- XIV bölüm. Işgärleriň hünär taýýarlygy, olary gaýtadan taýýarlamak we hünärini ýokarlandyrmak. Iş orunlarynyň we işgärleriň hünär synagy
-- XV bölüm. Zähmet çygrynda durmuş hyzmatdaşlygy
-- XVI bölüm. Zähmet jedelleri
-- XVII bölüm. Kärdeşler arkalaşyklary guramalary
-- XVIII bölüm. Durmuş üpjünçiligi
-- XIX bölüm. Türkmenistanyň zähmet kanunçylygynyň berjaý edilişine gözegçilik barlagy we gözegçilik
-- XX bölüm. Türkmenistanyň zähmet kanunçylygynyň bozulmagy üçin jogapkärçilik
-- XXI bölüm. Jemleýji düzgünler
-- I bölüm. Umumy düzgünler
-- II bölüm. Zähmet gatnaşyklary, zähmet gatnaşyklarynyň ([art-010](art-010.md))
-- III bölüm. Zähmet gatnaşyklarynyň döremegi, ([art-015](art-015.md))
+- I bölüm. Umumy düzgünler ([art-001](art-001.md))
+- II bölüm. Zähmet gatnaşyklary, zähmet gatnaşyklarynyň taraplary, olaryň hukuklary we borçlary ([art-010](art-010.md))
+- III bölüm. Zähmet gatnaşyklarynyň döremegi, üýtgedilmegi we bes edilmegi ([art-015](art-015.md))
 - IV bölüm. Iş wagty. Iş wagtynyň düzgüni ([art-058](art-058.md))
 - V bölüm. Dynç alyş wagty ([art-073](art-073.md))
 - VI bölüm. Rugsatlar ([art-083](art-083.md))
@@ -34,11 +13,11 @@
 - XI bölüm. Zähmeti goramak ([art-171](art-171.md))
 - XII bölüm. Zähmet şertnamasynyň taraplarynyň maddy jogapkärçiligi ([art-206](art-206.md))
 - XIII bölüm. Işgärleriň aýry-aýry toparlarynyň zähmetini düzgünleşdirmegiň aýratynlyklary ([art-241](art-241.md))
-- XIV bölüm. Işgärleriň hünär taýýarlygy, olary gaýtadan ([art-318](art-318.md))
+- XIV bölüm. Işgärleriň hünär taýýarlygy, olary gaýtadan taýýarlamak we hünärini ýokarlandyrmak. Iş orunlarynyň we işgärleriň hünär synagy ([art-318](art-318.md))
 - XV bölüm. Zähmet çygrynda durmuş hyzmatdaşlygy ([art-332](art-332.md))
 - XVI bölüm. Zähmet jedelleri ([art-367](art-367.md))
 - XVII bölüm. Kärdeşler arkalaşyklary guramalary ([art-398](art-398.md))
 - XVIII bölüm. Durmuş üpjünçiligi ([art-402](art-402.md))
-- XIX bölüm. Türkmenistanyň zähmet kanunçylygynyň ([art-404](art-404.md))
+- XIX bölüm. Türkmenistanyň zähmet kanunçylygynyň berjaý edilişine gözegçilik barlagy we gözegçilik ([art-404](art-404.md))
 - XX bölüm. Türkmenistanyň zähmet kanunçylygynyň bozulmagy üçin jogapkärçilik ([art-409](art-409.md))
 - XXI bölüm. Jemleýji düzgünler ([art-410](art-410.md))

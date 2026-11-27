@@ -31,7 +31,7 @@ Gol çekilen (signed): 2009-04-18, № 29-IV
 | [art-020](art-020.md) | 20-nji madda. Zähmet şertnamasynyň güýje girmegi |
 | [art-021](art-021.md) | 21-nji madda. Zähmet şertnamasynyň hakyky däldigi |
 | [art-022](art-022.md) | 22-nji madda. Garyndaşlaryň bilelikdäki işiniň (gullugynyň) çäklendirmeleri |
-| [art-023](art-023.md) | 23-nji madda. Zähmet şertnamasynyň baglaşylmagyna |
+| [art-023](art-023.md) | 23-nji madda. Zähmet şertnamasynyň baglaşylmagyna ýol berilýän ýaş |
 | [art-024](art-024.md) | 24-nji madda. Zähmet şertnamasy baglaşylanda kepillendirmeler |
 | [art-025](art-025.md) | 25-nji madda. Zähmet şertnamasy baglaşylanda talap edilýän resminamalar |
 | [art-026](art-026.md) | 26-nji madda. Işe kabul etmegi resmileşdirmek |
@@ -98,7 +98,7 @@ Gol çekilen (signed): 2009-04-18, № 29-IV
 | [art-087](art-087.md) | 87-nji madda. Her ýylky esasy rugsady bermegiň tertibi |
 | [art-088](art-088.md) | 88-nji madda. Iş ýylyna goşulýan döwürler |
 | [art-089](art-089.md) | 89-nji madda. Her ýylky esasy rugsady başga wagta geçirmek we uzaltmak |
-| [art-090](art-090.md) | 90-nji madda. Zyýanly we (ýa-da) howply (aýratyn zyýanly |
+| [art-090](art-090.md) | 90-nji madda. Zyýanly we (ýa-da) howply (aýratyn zyýanly we (ýa-da) aýratyn howply) zähmet şertleri |
 | [art-091](art-091.md) | 91-nji madda. Işiň aýratyn häsiýeti üçin goşmaça rugsat |
 | [art-091-1](art-091-1.md) | 91¹-nji madda. Radiasiýa betbagtçylygynyň netijesinde ejir çeken adama goşmaça rugsat |
 | [art-092](art-092.md) | 92-nji madda. Her ýylky esasy we goşmaça rugsatlaryň dowamlylygyny hasaplamak |
@@ -128,7 +128,7 @@ Gol çekilen (signed): 2009-04-18, № 29-IV
 | [art-118](art-118.md) | 118-nji madda. Işçileriň zähmetine hak tölemek |
 | [art-119](art-119.md) | 119-nji madda. Zähmete hak tölemegiň şertleriniň üýtgedilmegi |
 | [art-120](art-120.md) | 120-nji madda. Iş wagtyndan daşary ýerine ýetirilen işe hak tölemek |
-| [art-121](art-121.md) | 121-nji madda. Dynç alyş, işlenilmeýän baýramçylyk we |
+| [art-121](art-121.md) | 121-nji madda. Dynç alyş, işlenilmeýän baýramçylyk we hatyra günlerindäki ýerine ýetirilen işe |
 | [art-122](art-122.md) | 122-nji madda. Zähmet şertleri boýunça goşmaça hak |
 | [art-123](art-123.md) | 123-nji madda. Gijeki wagtdaky işe hak tölemek |
 | [art-124](art-124.md) | 124-nji madda. Boş durlan wagtynda we täze önümçilikler (önümler) özleşdirilende hak tölenişiň tertibi |
@@ -165,7 +165,7 @@ Gol çekilen (signed): 2009-04-18, № 29-IV
 | [art-155](art-155.md) | 155-nji madda. Önümçilikde bolan betbagtçylykly hadysa we hünär keseli sebäpli berilýän kepillikler we öwezini dolmalar |
 | [art-156](art-156.md) | 156-nji madda. Donor bolup durýan işgärler üçin kepillikler |
 | [art-157](art-157.md) | 157-nji madda. Iş beriji tarapyndan hünärini ýokarlandyrmak üçin iberilýän işgärlere kepillikler we öwezini dolmalar |
-| [art-158](art-158.md) | 158-nji madda. Işgärleriň önümçilikden aýrylmak şerti bilen |
+| [art-158](art-158.md) | 158-nji madda. Işgärleriň önümçilikden aýrylmak şerti bilen okaýan döwründäki kepillikleri |
 | [art-159](art-159.md) | 159-nji madda. Kärhananyň eýesiniň çalyşmagy bilen baglanyşykly kärhananyň ýolbaşçysyna, onuň orunbasarlaryna we baş has |
 | [art-160](art-160.md) | 160-nji madda. Kärhananyň zähmet düzgün-nyzamy we içerki zähmet tertip-düzgün kadalary |
 | [art-161](art-161.md) | 161-nji madda. Kärhananyň içerki zähmet düzgün-tertip kadalaryny tassyklamagyň tertibi |
