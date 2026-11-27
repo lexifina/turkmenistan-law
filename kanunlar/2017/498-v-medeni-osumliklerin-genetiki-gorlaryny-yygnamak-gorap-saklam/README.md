@@ -15,7 +15,7 @@ Gol çekilen (signed): 2017-02-04, № 498-V
 | [art-004](art-004.md) | 4-nji madda. Medeni ösümlikleriň genetiki gorlarynyň obýektleri |
 | [art-005](art-005.md) | 5-nji madda. Medeni ösümlikleriň genetiki gorlaryny ýygnamak, gorap saklamak we rejeli |
 | [art-006](art-006.md) | 6-nji madda. Medeni ösümlikleriň genetiki gorlaryny ýygnamak, gorap saklamak we rejeli |
-| [art-007](art-007.md) | 7-nji madda. Medeni ösümlikleriň genetiki gorlar y ny ýygnamak, gorap saklamak we rejeli |
+| [art-007](art-007.md) | 7-nji madda. Medeni ösümlikleriň genetiki gorlaryny ýygnamak, gorap saklamak we rejeli |
 | [art-008](art-008.md) | 8-nji madda. Medeni ösümlikleriň genetiki gorlaryny ýygnamak, gorap saklamak we rejeli |
 | [art-009](art-009.md) | 9-nji madda. Raýatlaryň, jemgyýetçilik birleşikleriniň, oba hojalyk we beýleki önümleri öndürijileriň |
 | [art-010](art-010.md) | 10-nji madda. Medeni ösümlikleriň genetiki gorlaryny ýygnamagyň, gorap saklamagyň we rejeli |
