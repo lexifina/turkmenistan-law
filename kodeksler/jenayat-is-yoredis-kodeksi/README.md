@@ -207,7 +207,7 @@ Gol çekilen (signed): 2009-04-18, № 28-IV
 | [art-196](art-196.md) | 196-nji madda. Jenaýatyň netijesinde ýetirilen maddy zyýanyň öweziniň dolunmagyny üpjün etmek |
 | [art-197](art-197.md) | 197-nji madda. Raýat hak isleginden ýüz döndermek |
 | [art-198](art-198.md) | 198-nji madda. Raýat hak islegini çözmek |
-| [art-199](art-199.md) | 199-nji madda. Kazyýetiň höküminiň raýat hak islegi |
+| [art-199](art-199.md) | 199-nji madda. Kazyýetiň höküminiň raýat hak islegi babatyndaky bölegini ýerine ýetirmek |
 | [art-200](art-200.md) | 200-nji madda. Adwokatyň hukuk kömeginiň tölegi |
 | [art-201](art-201.md) | 201-nji madda. Terjimeçiniň, hünärmeniň, bilermeniň ýerine ýetiren işi üçin hak almagy |
 | [art-202](art-202.md) | 202-nji madda. Jenaýat kazyýet önümçiligine gatnaşýan adamlaryň çykaran çykdajylarynyň öwezini dolmak |
@@ -403,7 +403,7 @@ Gol çekilen (signed): 2009-04-18, № 28-IV
 | [art-391](art-391.md) | 391-nji madda. Kazyýetde işi seredilýäniň görkezmelerini yglan etmek |
 | [art-392](art-392.md) | 392-nji madda. Jebir çekeni sorag etmek |
 | [art-393](art-393.md) | 393-nji madda. Şaýatlary sorag etmek |
-| [art-393-1](art-393-1.md) | 393¹-nji madda. Sanly wideoaragatnaşyk ulgamyny |
+| [art-393-1](art-393-1.md) | 393¹-nji madda. Sanly wideoaragatnaşyk ulgamyny peýdalanmak arkaly şaýady sorag |
 | [art-394](art-394.md) | 394-nji madda. Kämillik ýaşyna ýetmedik jebir çekeni, şaýady sorag etmek |
 | [art-395](art-395.md) | 395-nji madda. Jebir çekeniň we şaýadyň görkezmelerini yglan etmek |
 | [art-396](art-396.md) | 396-nji madda. Kazyýet mejlisinde bilermenler seljermesini geçirmek |
@@ -558,7 +558,7 @@ Gol çekilen (signed): 2009-04-18, № 28-IV
 | [art-545](art-545.md) | 545-nji madda. Iş ýörediş hereketlerini geçirmek hakynda tabşyrygyň mazmuny |
 | [art-546](art-546.md) | 546-nji madda. Hukuk kömegini bermek hakyndaky tabşyrygy ýerine ýetirmek |
 | [art-547](art-547.md) | 547-nji madda. Şaýady, jebir çekeni, raýat hak isleýjisini, raýat jogap berijisini, olaryň wekillerini, bilermeni çagyrm |
-| [art-548](art-548.md) | 548-nji madda. Jenaýat yzarlaýyşyny dowam etmek üçin |
+| [art-548](art-548.md) | 548-nji madda. Jenaýat yzarlaýyşyny dowam etmek üçin jenaýat işini ibermek |
 | [art-549](art-549.md) | 549-nji madda. Jenaýat işini gozgamak ýa-da jenaýat yzarlaýyşyny dowam etmek hakynda haýyşnamany ýerine ýetirmek |
 | [art-550](art-550.md) | 550-nji madda. Jenaýat jogapkärçiligine çekmek ýa-da hökümi ýerine ýetirmek üçin adamy gaýdyp bermek hakyndaky talapnama |
 | [art-551](art-551.md) | 551-nji madda. Gaýdyp berlen adamyň jenaýat jogapkärçiliginiň çäkleri |

@@ -1,110 +1,56 @@
 # Bölümler we baplar
 
-- UMUMY BÖLEK
-- 1-nji bap. Türkmenistanyň jenaýat iş ýörediş kanunçylygy
-- 2-nji bap. Jenaýat iş ýöredişiň wezipeleri we ýörelgeleri
-- 3-nji bap. Jenaýat yzarlaýyş, iş kesmek we aklamak
-- 4-nji bap. Bozulan hukuklary dikeltmek. Jenaýat iş ýöredişi alyp barýan edaranyň bikanun hereketleriniň ýetiren zyýanynyň öwezini dolmak
-- 5-nji bap. Jenaýat işi boýunça önümçilik
-- 6-njy bap. Iş ýörediş möhletleri
-- 7-nji bap. Kazyýet we kazyýete degişlilik
-- 8-nji bap. Jenaýat yzarlaýyş wezipesini amala aşyrýan edaralar we wezipeli adamlar
-- 9-njy bap. Özüniň ýa-da wekilçilik edýänleriniň hukuklaryny we bähbitlerini goraýan iş ýöredişe gatnaşyjylar
-- 10-njy bap. Jenaýat iş ýöredişe gatnaşýan beýleki adamlar
-- 11-nji bap. Jenaýat işi boýunça önümçilige gatnaşmak mümkinçiligini aradan aýyrýan ýagdaýlar. Ynanmazlyk bildirmek
-- 12-nji bap. Jenaýat iş ýöredişe gatnaşýan adamlaryň howpsuzlygyny üpjün etmek
-- 13-nji bap. Haýyşlar. Jenaýat işi boýunça önümçiligi amala aşyrýan edaralaryň, wezipeli adamlaryň hereketleri we çözgütleri barada şikaýat etmek
-- 14-nji bap. Teswirnamalar
-- 15-nji bap. Subutnamalar
-- 16-njy bap. Subut etmek
-- 17-nji bap. Tutup saklamak
-- 18-nji bap. Ätiýaçsyzlandyryş çäreleri
-- 19-njy bap. Iş ýörediş taýdan mejbur ediş çäreleriniň beýleki görnüşleri
-- 20-nji bap. Deslapky tussag etmek
-- 21-nji bap. Jenaýat kazyýet önümçiliginde raýat hak islegi
-- 22-nji bap. Jenaýat işi boýunça önümçiligiň dowamynda zähmete hak tölemek we çykarylan çykdajylaryň öwezini dolmak
-- 23-nji bap. Iş ýörediş harajatlary
-- AÝRATYN BÖLEK
-- 24-nji bap. Jenaýat işini gozgamak
-- 25-nji bap. Anyklaýyş we deslapky derňew. Deslapky derňewi geçirmegiň umumy şertleri
-- 26-njy bap. Aýyplanýan hökmünde jenaýat jogapkärçiligine çekmek
-- 27-nji bap. Sorag etmek we ýüzleşdirmek
-- 28-nji bap. Gözden geçiriş, jesedi gabyrdan çykarmak, synany gözden geçirmek
-- 29-njy bap. Tanamak üçin görkezmek
-- 30-njy bap. Öý dökmek, jenaýat işi üçin gerekli zatlary almak, emlägi gozgamasyz etmek
-- 31-nji bap. Hat-habarlary gozgamasyz etmek we habarlary ele salmak
-- 32-nji bap. Görkezmeleri ýerinde barlamak. Derňew synagy
-- 33-nji bap. Bilermenler seljermesi
-- 34-nji bap. Deňeşdirip barlamak üçin nusgalary almak
-- 35-nji bap. Deslapky derňewi togtatmak we täzeden başlamak
-- 36-njy bap. Jenaýat işi boýunça önümçiligi ýatyrmak
-- 37-nji bap. Aýyplaw netijenamasyny düzmek we jenaýat işini kazyýete ibermek
-- 38-nji bap. Aýyplanýanyň işi boýunça kazyýet seljerişini bellemek
-- 39-njy bap. Kazyýet seljerişiniň umumy şertleri
-- 40-njy bap. Kazyýet seljerişiniň taýýarlyk bölegi
-- 41-nji bap. Kazyýet derňewi
-- 42-nji bap. Kazyýetde çykyp geplemeler we kazyýetdeişi seredilýäniň ahyrky sözi
-- 43-nji bap. Höküm çykarmak
-- 44-nji bap. Kazyýetiň kanuny güýje girmedik çözgütlerine şikaýat etmek we teklipnama getirmek
-- 45-nji bap. Jenaýat işine ikinji basgançakly kazyýetde seretmek
-- 46-njy bap. Kazyýetiň çözgütlerini ýerine ýetirmek
-- 47-nji bap. Gözegçilik basgançakly kazyýetde önümçilik
-- 48-nji bap.Täze ýüze çykan ýagdaýlar boýunça işleriň önümçiligini dikeltmek
-- 49-njy bap. Kämillik ýaşyna ýetmedikleriň jenaýat işleri boýunça önümçilik
-- 50-nji bap. Jenaýat yzarlaýyşyndan ýeňilliklere we ýörite goraglylyk hukugyna eýe bolan adamlaryň işleri boýunça önümçiligiň aýratynlyklary
-- 51-nji bap. Akyly ýerinde dällere lukmançylyk häsiýetli mejbury çäreleri ulanmak hakyndaky işler boýunça önümçilik
-- 52-nji bap. Jenaýat işleri boýunça hukuk kömegini bermek
-- UMUMY BÖLEK
-- 1-nji bap. Türkmenistanyň jenaýat iş ýörediş kanunçylygy
+- UMUMY BÖLEK ([art-001](art-001.md))
+- 1-nji bap. Türkmenistanyň jenaýat iş ýörediş kanunçylygy ([art-001](art-001.md))
 - 2-nji bap. Jenaýat iş ýöredişiň wezipeleri we ýörelgeleri ([art-007](art-007.md))
 - 3-nji bap. Jenaýat yzarlaýyş, iş kesmek we aklamak ([art-030](art-030.md))
 - 4-nji bap. Bozulan hukuklary dikeltmek. Jenaýat iş ýöredişi alyp barýan edaranyň bikanun hereketleriniň ýetiren zyýanynyň öwezini dolmak ([art-035](art-035.md))
 - 5-nji bap. Jenaýat işi boýunça önümçilik ([art-044](art-044.md))
 - 6-njy bap. Iş ýörediş möhletleri ([art-050](art-050.md))
 - 7-nji bap. Kazyýet we kazyýete degişlilik ([art-052](art-052.md))
-- 8-nji bap. Jenaýat yzarlaýyş wezipesini amala aşyrýan ([art-071](art-071.md))
+- 8-nji bap. Jenaýat yzarlaýyş wezipesini amala aşyrýan edaralar we wezipeli adamlar ([art-071](art-071.md))
 - 9-njy bap. Özüniň ýa-da wekilçilik edýänleriniň hukuklaryny we bähbitlerini goraýan iş ýöredişe gatnaşyjylar ([art-079](art-079.md))
 - 10-njy bap. Jenaýat iş ýöredişe gatnaşýan beýleki adamlar ([art-091](art-091.md))
 - 11-nji bap. Jenaýat işi boýunça önümçilige gatnaşmak mümkinçiligini aradan aýyrýan ýagdaýlar. ([art-103](art-103.md))
-- 12-nji bap. Jenaýat iş ýöredişe gatnaşýan adamlaryň ([art-107](art-107.md))
-- 13-nji bap. Haýyşlar. Jenaýat işi boýunça önümçiligi ([art-110](art-110.md))
+- 12-nji bap. Jenaýat iş ýöredişe gatnaşýan adamlaryň howpsuzlygyny üpjün etmek ([art-107](art-107.md))
+- 13-nji bap. Haýyşlar. Jenaýat işi boýunça önümçiligi amala aşyrýan edaralaryň, wezipeli adamlaryň hereketleri we çözgütleri barada şikaýat etmek ([art-110](art-110.md))
 - 14-nji bap. Teswirnamalar ([art-116](art-116.md))
 - 15-nji bap. Subutnamalar ([art-124](art-124.md))
 - 16-njy bap. Subut etmek ([art-132](art-132.md))
 - 17-nji bap. Tutup saklamak ([art-139](art-139.md))
 - 18-nji bap. Ätiýaçsyzlandyryş çäreleri ([art-146](art-146.md))
-- 19-njy bap. Iş ýörediş taýdan mejbur ediş çäreleriniň ([art-164](art-164.md))
+- 19-njy bap. Iş ýörediş taýdan mejbur ediş çäreleriniň beýleki görnüşleri ([art-164](art-164.md))
 - 20-nji bap. Deslapky tussag etmek ([art-170](art-170.md))
 - 21-nji bap. Jenaýat kazyýet önümçiliginde raýat hak islegi ([art-188](art-188.md))
-- 22-nji bap. Jenaýat işi boýunça önümçiligiň dowamynda ([art-200](art-200.md))
+- 22-nji bap. Jenaýat işi boýunça önümçiligiň dowamynda zähmete hak tölemek we çykarylan çykdajylaryň öwezini dolmak ([art-200](art-200.md))
 - 23-nji bap. Iş ýörediş harajatlary ([art-203](art-203.md))
 - AÝRATYN BÖLEK ([art-206](art-206.md))
 - 24-nji bap. Jenaýat işini gozgamak ([art-206](art-206.md))
 - 25-nji bap. Anyklaýyş we deslapky derňew. ([art-222](art-222.md))
 - 26-njy bap. Aýyplanýan hökmünde jenaýat jogapkärçiligine çekmek ([art-244](art-244.md))
 - 27-nji bap. Sorag etmek we ýüzleşdirmek ([art-250](art-250.md))
-- 28-nji bap. Gözden geçiriş, jesedi gabyrdan çykarmak, ([art-259](art-259.md))
+- 28-nji bap. Gözden geçiriş, jesedi gabyrdan çykarmak, synany gözden geçirmek ([art-259](art-259.md))
 - 29-njy bap. Tanamak üçin görkezmek ([art-267](art-267.md))
-- 30-njy bap. Öý dökmek, jenaýat işi üçin gerekli zatlary almak, ([art-270](art-270.md))
-- 31-nji bap. Hat-habarlary gozgamasyz etmek we ([art-281](art-281.md))
+- 30-njy bap. Öý dökmek, jenaýat işi üçin gerekli zatlary almak, emlägi gozgamasyz etmek ([art-270](art-270.md))
+- 31-nji bap. Hat-habarlary gozgamasyz etmek we habarlary ele salmak ([art-281](art-281.md))
 - 32-nji bap. Görkezmeleri ýerinde barlamak. Derňew synagy ([art-285](art-285.md))
 - 33-nji bap. Bilermenler seljermesi ([art-287](art-287.md))
 - 34-nji bap. Deňeşdirip barlamak üçin nusgalary almak ([art-303](art-303.md))
 - 35-nji bap. Deslapky derňewi togtatmak we täzeden başlamak ([art-308](art-308.md))
 - 36-njy bap. Jenaýat işi boýunça önümçiligi ýatyrmak ([art-313](art-313.md))
-- 37-nji bap. Aýyplaw netijenamasyny düzmek we jenaýat işini ([art-317](art-317.md))
+- 37-nji bap. Aýyplaw netijenamasyny düzmek we jenaýat işini kazyýete ibermek ([art-317](art-317.md))
 - 38-nji bap. Aýyplanýanyň işi boýunça kazyýet seljerişini bellemek ([art-330](art-330.md))
 - 39-njy bap. Kazyýet seljerişiniň umumy şertleri ([art-350](art-350.md))
 - 40-njy bap. Kazyýet seljerişiniň taýýarlyk bölegi ([art-373](art-373.md))
 - 41-nji bap. Kazyýet derňewi ([art-387](art-387.md))
-- 42-nji bap. Kazyýetde çykyp geplemeler we kazyýetde ([art-407](art-407.md))
+- 42-nji bap. Kazyýetde çykyp geplemeler we kazyýetde işi seredilýäniň ahyrky sözi ([art-407](art-407.md))
 - 43-nji bap. Höküm çykarmak ([art-411](art-411.md))
-- 44-nji bap. Kazyýetiň kanuny güýje girmedik çözgütlerine ([art-436](art-436.md))
+- 44-nji bap. Kazyýetiň kanuny güýje girmedik çözgütlerine şikaýat etmek we teklipnama getirmek ([art-436](art-436.md))
 - 45-nji bap. Jenaýat işine ikinji basgançakly kazyýetde seretmek ([art-445](art-445.md))
 - 46-njy bap. Kazyýetiň çözgütlerini ýerine ýetirmek ([art-471](art-471.md))
 - 47-nji bap. Gözegçilik basgançakly kazyýetde önümçilik ([art-485](art-485.md))
 - 48-nji bap. Täze ýüze çykan ýagdaýlar boýunça işleriň önümçiligini dikeltmek ([art-498](art-498.md))
-- 49-njy bap. Kämillik ýaşyna ýetmedikleriň jenaýat ([art-507](art-507.md))
-- 50-nji bap. Jenaýat yzarlaýyşyndan ýeňilliklere we ([art-522](art-522.md))
+- 49-njy bap. Kämillik ýaşyna ýetmedikleriň jenaýat işleri boýunça önümçilik ([art-507](art-507.md))
+- 50-nji bap. Jenaýat yzarlaýyşyndan ýeňilliklere we ýörite goraglylyk hukugyna eýe bolan adamlaryň işleri boýunça önümçiligiň aýratynlyklary ([art-522](art-522.md))
 - 51-nji bap. Akyly ýerinde dällere lukmançylyk häsiýetli mejbury çäreleri ulanmak hakyndaky işler boýunça önümçilik ([art-526](art-526.md))
 - 52-nji bap. Jenaýat işleri boýunça hukuk kömegini bermek ([art-542](art-542.md))
