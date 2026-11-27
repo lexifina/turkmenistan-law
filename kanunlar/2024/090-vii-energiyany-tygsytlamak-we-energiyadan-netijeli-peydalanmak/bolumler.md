@@ -1,6 +1,6 @@
 # Bölümler we baplar
 
-- I BAP. UMUMY DÜZGÜNLER
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
 - II BAP. ENERGIÝANY TYGŞYTLAMAK WE ([art-007](art-007.md))
 - III BAP. ENERGIÝANY TYGŞYTLAMAK WE ENERGIÝADAN ([art-011](art-011.md))
 - IV BAP. ENERGIÝANY TYGŞYTLAMAK WE ([art-018](art-018.md))
