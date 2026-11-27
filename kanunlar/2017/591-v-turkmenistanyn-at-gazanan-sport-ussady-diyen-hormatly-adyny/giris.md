@@ -1,8 +1,8 @@
 TÜRKMENISTANYŇ KANUNY
 
-Türkmenistanyň « Türkmenistanyň at gazanan
+Türkmenistanyň «Türkmenistanyň at gazanan
 
-sport ussady » diýen hormatly adyny
+sport ussady» diýen hormatly adyny
 
 döretmek hakynda
 
