@@ -1,6 +1,6 @@
 # Bölümler we baplar
 
-- I BAP. UMUMY DÜZGÜNLER
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
 - II BAP. TERRORÇYLYGA GARŞY HEREKET ETMEGI ([art-005](art-005.md))
 - 9-njy bölek 02.03.2019 ý. № 127-VI Türkmenistanyň Kanuny bilen güýjüni ýitiren diýip ykrar edilen. ([art-008](art-008.md))
 - III BAP. TERRORÇYLYKLY KAST ETMELERE ([art-013](art-013.md))
