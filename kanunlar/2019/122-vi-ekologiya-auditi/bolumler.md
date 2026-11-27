@@ -1,6 +1,6 @@
 # Bölümler we baplar
 
-- I BAP. UMUMY DÜZGÜNLER
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
 - II BAP. EKOLOGIÝA AUDITI BABATDA DÖWLET ([art-009](art-009.md))
 - III BAP. EKOLOGIÝA AUDITINIŇ SUBÝEKTLERINIŇ ([art-012](art-012.md))
 - IV BAP. EKOLOGIÝA AUDITINI GEÇIRMEGIŇ ([art-022](art-022.md))
