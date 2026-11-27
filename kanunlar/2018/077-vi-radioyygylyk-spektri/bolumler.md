@@ -1,6 +1,6 @@
 # Bölümler we baplar
 
-- I BAP. UMUMY DÜZGÜNLER
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
 - II BAP. RADIOÝYGYLYK SPEKTRINIŇ ([art-007](art-007.md))
 - III BAP. TÜRKMENISTANYŇ ÇÄGINDE ([art-009](art-009.md))
 - IV BAP. RADIOÝYGYLYK SPEKTRINI ([art-019](art-019.md))
