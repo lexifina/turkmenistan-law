@@ -18,7 +18,7 @@ Gol çekilen (signed): 2012-01-10, № 255-IV
 | [art-007](art-007.md) | 7-nji madda. Howa giňişliginden peýdalanmak we awiasiýanyň işini dolandyrmak çygrynda ygtyýarly edaralar |
 | [art-008](art-008.md) | 8-nji madda. Howa giňişliginden peýdalanmak we awiasiýanyň işi çygrynda döwlet dolandyryşy |
 | [art-009](art-009.md) | 9-nji madda. Türkmenistanyň döwlet awiasiýa kadalary |
-| [art-010](art-010.md) | 10-nji madda. A wiasiýa işini sertifikatlaşdyrmak |
+| [art-010](art-010.md) | 10-nji madda. Awiasiýa işini sertifikatlaşdyrmak |
 | [art-011](art-011.md) | 11-nji madda. Awiasiýa işini ygtyýarlylandyrmak |
 | [art-012](art-012.md) | 12-nji madda. Awiasiýanyň çygryndaky işe döwlet gözegçiligi |
 | [art-013](art-013.md) | 13-nji madda. Howa giňişliginden peýdalanmak bilen baglanyşykly iş |
