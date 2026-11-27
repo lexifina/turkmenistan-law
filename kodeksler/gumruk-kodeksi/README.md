@@ -82,7 +82,7 @@ Gol çekilen (signed): 2010-09-25, № 137-IV
 | [art-071](art-071.md) | 71-nji madda. Harytlaryň ulag serişdesinde wagtlaýyn saklanylmagy |
 | [art-072](art-072.md) | 72-nji madda. Harytlary alyjynyň ammarynda wagtlaýyn saklamak |
 | [art-073](art-073.md) | 73-nji madda. Harytlaryň gümrük edaralary tarapyndan wagtlaýyn saklanylýan ammara ýerleşdirilmegi |
-| [art-073-1](art-073-1.md) | 73¹-nji madda. Gümrük işi babatda hukuk |
+| [art-073-1](art-073-1.md) | 73¹-nji madda. Gümrük işi babatda hukuk bozulmalarynyň amala aşyrylan |
 | [art-073-2](art-073-2.md) | 73²-nji madda. Gümrük işi babatdaky ygtyýarly döwlet edarasynyň harytlary wagtlaýyn saklamaga rugsat bermekden ýüz öwürm |
 | [art-074](art-074.md) | 74-nji madda. Deklarirlenilmäge degişli harytlar |
 | [art-075](art-075.md) | 75-nji madda. Harytlaryň deklarirlenilmegi |
@@ -268,13 +268,13 @@ Gol çekilen (signed): 2010-09-25, № 137-IV
 | [art-255](art-255.md) | 255-nji madda. Türkmen harytlarynyň Türkmenistanyň gümrük çäginde ýerleşýän iki ýeriň arasynda daşary ýurt döwletiniň çä |
 | [art-255-1](art-255-1.md) | 255¹-nji madda. Ygtyýarly ykdysady operator |
 | [art-255-2](art-255-2.md) | 255²-nji madda. Ygtyýarly ykdysady operatorlaryň sanawy |
-| [art-255-3](art-255-3.md) | 255³-nji madda. Ygtyýarly ykdysady operatoryň |
-| [art-255-4](art-255-4.md) | 255⁴-nji madda. Ygtyýarly ykdysady operatoryň |
-| [art-255-5](art-255-5.md) | 255⁵-nji madda. Ygtyýarly ykdysady operatora |
-| [art-255-6](art-255-6.md) | 255⁶-nji madda. Ygtyýarly ykdysady operator |
+| [art-255-3](art-255-3.md) | 255³-nji madda. Ygtyýarly ykdysady operatoryň harytlary hasaba alyş ulgamy |
+| [art-255-4](art-255-4.md) | 255⁴-nji madda. Ygtyýarly ykdysady operatoryň borçnamalarynyň ýerine |
+| [art-255-5](art-255-5.md) | 255⁵-nji madda. Ygtyýarly ykdysady operatora berilýän ýörite ýönekeýleşdirmeler |
+| [art-255-6](art-255-6.md) | 255⁶-nji madda. Ygtyýarly ykdysady operator tarapyndan harytlary wagtlaýyn |
 | [art-255-7](art-255-7.md) | 255⁷-nji madda. Ygtyýarly ykdysady operatoryň borçlary |
-| [art-255-8](art-255-8.md) | 255⁸-nji madda. Gümrük edaralary bilen ygtyýarly |
-| [art-255-9](art-255-9.md) | 255⁹-nji madda. Ygtyýarly ykdysady operatorlary |
+| [art-255-8](art-255-8.md) | 255⁸-nji madda. Gümrük edaralary bilen ygtyýarly ykdysady operatorlaryň özara hereketi |
+| [art-255-9](art-255-9.md) | 255⁹-nji madda. Ygtyýarly ykdysady operatorlary özara ykrar etmek |
 | [art-256](art-256.md) | 256-nji madda. Gümrük tölegleriniň görnüşleri |
 | [art-257](art-257.md) | 257-nji madda. Gümrük paçlaryny, salgytlary tölemek boýunça borçlaryň döremegi we bes edilmegi. Gümrük paçlarynyň, salgy |
 | [art-258](art-258.md) | 258-nji madda. Gümrük paçlarynyň, salgytlaryň tölenilmegi üçin jogapkär şahslar |
@@ -384,6 +384,6 @@ Gol çekilen (signed): 2010-09-25, № 137-IV
 | [art-359-2](art-359-2.md) | 359²-nji madda. Gümrük işinde ulanylýan maglumat gorlary |
 | [art-359-3](art-359-3.md) | 359³-nji madda. Şahslar tarapyndan ulanylýan maglumat ulgamlary, maglumat tehnologiýalary we olaryň üpjünçilik serişdele |
 | [art-359-4](art-359-4.md) | 359⁴-nji madda. Gümrük edaralarynyň maglumat alyş-çalşygyna gatnaşmagy |
-| [art-359-5](art-359-5.md) | 359⁵-nji madda. «Eksport-import amallary üçin bir penjire» |
+| [art-359-5](art-359-5.md) | 359⁵-nji madda. «Eksport-import amallary üçin bir penjire» ulgamynyň ornaşdyrylmagy |
 | [art-360](art-360.md) | 360-nji madda. Şu Kodeksde bellenilen möhletleri hasaplamagyň tertibi |
 | [bolumler](bolumler.md) | Bölümler we baplar |

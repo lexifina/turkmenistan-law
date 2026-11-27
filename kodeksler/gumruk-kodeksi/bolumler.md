@@ -1,7 +1,7 @@
 # Bölümler we baplar
 
-- I BÖLÜM. UMUMY DÜZGÜNLER
-- 1-nji bap. ESASY DÜZGÜNLER
+- I BÖLÜM. UMUMY DÜZGÜNLER ([art-001](art-001.md))
+- 1-nji bap. ESASY DÜZGÜNLER ([art-001](art-001.md))
 - 2-nji bap. TÜRKMENISTANYŇ GÜMRÜK SERHEDINDEN ([art-006](art-006.md))
 - 3-nji bap. MAGLUMAT WE MASLAHAT BERLIŞI ([art-010](art-010.md))
 - 4-nji bap. HARYTLARYŇ GELIP ÇYKAN ÝURDY ([art-012](art-012.md))
