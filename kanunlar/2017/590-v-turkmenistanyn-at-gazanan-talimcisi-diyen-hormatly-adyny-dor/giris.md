@@ -1,6 +1,6 @@
 TÜRKMENISTANYŇ KANUNY
 
-Türkmenistanyň « Türkmenistanyň at gazanan tälimçisi »
+Türkmenistanyň «Türkmenistanyň at gazanan tälimçisi»
 
 diýen hormatly adyny döretmek hakynda
 
