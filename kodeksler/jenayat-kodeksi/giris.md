@@ -18,6 +18,6 @@ Prezidenti Berdimuhamedow
 
 Aşgabat şäheri.
 
-2022 -nji ýylyň 17-nji apreli.
+2022-nji ýylyň 17-nji apreli.
 
 № 456-VI.
