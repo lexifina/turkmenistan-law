@@ -1,7 +1,8 @@
 # Bölümler we baplar
 
-- I BÖLEK ([art-005](art-005.md))
-- I BAP. RAÝAT KANUNÇYLYG Y ([art-005](art-005.md))
+- I BÖLEK ([art-001](art-001.md))
+- I BÖLÜM. ESASY DÜZGÜNLER ([art-001](art-001.md))
+- I BAP. RAÝAT KANUNÇYLYGY ([art-001](art-001.md))
 - II BAP. RAÝAT HUKUKLARYNYŇ WE BORÇLARYNYŇ ([art-008](art-008.md))
 - II BÖLÜM. ŞAHSLAR ([art-019](art-019.md))
 - I BAP. FIZIKI ŞAHSLAR ([art-019](art-019.md))

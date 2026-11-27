@@ -9,10 +9,10 @@ Gol çekilen (signed): 2025-06-28, № 162-VII
 | Faýl | Madda |
 | --- | --- |
 | [giris](giris.md) | TÜRKMENISTANYŇ KANUNY |
-| [art-001](art-001.md) | 1-nji madda. Türkmenistanyň Raýat kodeksini tassyklamaly. |
-| [art-002](art-002.md) | 2-nji madda. Türkmenistanyň Raýat kodeksini 2026-njy ýylyň 1-nji ýanwaryndan herekete girizmeli. |
-| [art-003](art-003.md) | 3-nji madda. Şu Kanunyň herekete girizilen gününden şulary güýjüni ýitiren diýip ykrar etmeli: |
-| [art-004](art-004.md) | 4-nji madda. Türkmenistanyň Raýat kodeksi şu Kodeks herekete girizilenden soň ýüze çykan gatnaşyklara degişli edilýär. |
+| [art-001](art-001.md) | 1-nji madda. Raýat kanunçylygynyň esasy ýörelgeleri |
+| [art-002](art-002.md) | 2-nji madda. Raýat kanunçylygy bilen düzgünleşdirilýän gatnaşyklar |
+| [art-003](art-003.md) | 3-nji madda. Raýat kanunçylygynyň namalary |
+| [art-004](art-004.md) | 4-nji madda. Raýat kanunçylygynyň wagt boýunça hereketi |
 | [art-005](art-005.md) | 5-nji madda. Iş dolanyşygynyň adatlary |
 | [art-006](art-006.md) | 6-nji madda. Raýat kanunçylygynyň analogiýa boýunça ulanylmagy |
 | [art-007](art-007.md) | 7-nji madda. Raýat kanunçylygy we halkara şertnamalary |
@@ -241,7 +241,7 @@ Gol çekilen (signed): 2025-06-28, № 162-VII
 | [art-230](art-230.md) | 230-nji madda. Umumy eýeçilikdäki paýy kesgitlemek |
 | [art-231](art-231.md) | 231-nji madda. Umumy eýeçilikdäki degişli paýy hasaba almazdan, hususy eýeçiligiň |
 | [art-232](art-232.md) | 232-nji madda. Ýaşaýyş jaýyna eýeçilik hukugyny |
-| [art-233](art-233.md) | 233-nji madda. Ylalaşyklary Gozgalmaýan emläge bolan hukuklaryň d öwlet sanawynda bellige almak |
+| [art-233](art-233.md) | 233-nji madda. Ylalaşyklary Gozgalmaýan emläge bolan hukuklaryň döwlet sanawynda bellige almak |
 | [art-234](art-234.md) | 234-nji madda. Ýaşaýyş jaý eýeleriniň şereketi |
 | [art-235](art-235.md) | 235-nji madda. Ýaşaýyş jaý eýesiniň hukuklary |
 | [art-236](art-236.md) | 236-nji madda. Ýaşaýyş jaý eýesiniň borçlary |
