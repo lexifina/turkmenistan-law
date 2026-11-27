@@ -1,6 +1,6 @@
 # Bölümler we baplar
 
-- I BAP. UMUMY DÜZGÜNLER
+- I BAP. UMUMY DÜZGÜNLER ([art-001](art-001.md))
 - II BAP. OÝLAP TAPYŞLARYŇ HUKUK ([art-005](art-005.md))
 - III BAP. AWTORLAR WE PATENT EÝELERI ([art-008](art-008.md))
 - IV BAP. OÝLAP TAPYŞ ÜÇIN AÝRATYN HUKUK ([art-011](art-011.md))
