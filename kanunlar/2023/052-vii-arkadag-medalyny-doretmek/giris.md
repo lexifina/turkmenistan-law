@@ -1,6 +1,6 @@
 Türkmenistanyň KANUNY
 
-Türkmenistanyň «Arkadag » medalyny
+Türkmenistanyň «Arkadag» medalyny
 
 döretmek hakynda
 
