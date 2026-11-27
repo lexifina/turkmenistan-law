@@ -35,7 +35,7 @@ Gol çekilen (signed): 2004-10-25, № 243-II
 | [art-024](art-024.md) | 24-nji madda. Ýere hususy eýeçilik hukugynyň ýüze çykmagy |
 | [art-025](art-025.md) | 25-nji madda. Şahsy kömekçi hojalygyny alyp barmak-mellek ýeri üçin Türkmenistanyň raýatlaryna hususy eýeçilige ýer böle |
 | [art-026](art-026.md) | 26-nji madda. Özbaşdak ýaşaýyş jaýyny gurmak üçin Türkmenistanyň raýatlaryna hususy eýeçilige ýer böleklerini bermek |
-| [art-027](art-027.md) | 27-nji madda. Oba hojalyk önümlerini öndürmek üçin |
+| [art-027](art-027.md) | 27-nji madda. Oba hojalyk önümlerini öndürmek üçin kärendeçilere-Türkmenistanyň raýatlaryna |
 | [art-028](art-028.md) | 28-nji madda. Ýer bölekleriniň eýeleriniň hukuklary |
 | [art-029](art-029.md) | 29-nji madda. Ýer bölekleriniň eýeleriniň borçlary |
 | [art-030](art-030.md) | 30-nji madda. Ýer böleklerine hususy eýeçilik hukugynyň bes edilmegi |
@@ -60,20 +60,20 @@ Gol çekilen (signed): 2004-10-25, № 243-II
 | [art-049](art-049.md) | 49-nji madda. Ýer kärende şertnamasyny kärendä berijiniň haýyşy boýunça möhletinden öň ýatyrmak |
 | [art-050](art-050.md) | 50-nji madda. Ýer kärende şertnamasyny kärendeçiniň haýyşy boýunça möhletinden öň ýatyrmak |
 | [art-051](art-051.md) | 51-nji madda. Garaşly kärende |
-| [art-051-1](art-051-1.md) | 51¹-nji madda. Ýer böleklerine bolan kärende |
+| [art-051-1](art-051-1.md) | 51¹-nji madda. Ýer böleklerine bolan kärende hukugynyň geçmegi |
 | [art-051-2](art-051-2.md) | 51²-nji madda. Ýerleriň kärendesiniň aýratynlyklary |
 | [art-052](art-052.md) | 52-nji madda. Ýer bölekleriniň eýeleriniň, ýerden peýdalanyjylaryň we ýer kärendeçileriniň hukuklaryny goramak |
 | [art-053](art-053.md) | 53-nji madda. Ýer bölekleriniň eýeleriniň, ýerden peýdalanyjylaryň we ýer kärendeçileriniň hukuklarynyň çäklendirilmegi |
-| [art-053-1](art-053-1.md) | 53¹-nji madda. Eýeçilikde bolan gurluşyk edilen |
-| [art-054](art-054.md) | 54-nji madda. Ýer böleklerine eýeçilik, ýerden |
+| [art-053-1](art-053-1.md) | 53¹-nji madda. Eýeçilikde bolan gurluşyk edilen ýer bölegini peýdalanmak |
+| [art-054](art-054.md) | 54-nji madda. Ýer böleklerine eýeçilik, ýerden peýdalanmak hukugynyň geçmegi |
 | [art-055](art-055.md) | 55-nji madda. Ýer üçin töleg we ýer üçin kärende tölegi |
-| [art-055-1](art-055-1.md) | 55¹-nji madda. Salgyt edarasynyň ýer gatnaşyklary |
+| [art-055-1](art-055-1.md) | 55¹-nji madda. Salgyt edarasynyň ýer gatnaşyklary babatda wezipeleri |
 | [art-056](art-056.md) | 56-nji madda. Ýer üçin tölegden we ýer üçin kärende töleginden alynýan serişdeleri peýdalanmak |
 | [art-057](art-057.md) | 57-nji madda. Oba hojalyk maksatly ýerler we olaryň düzümi |
 | [art-058](art-058.md) | 58-nji madda. Suwarymly ýerler |
 | [art-059](art-059.md) | 59-nji madda. Öri meýdanlary |
 | [art-060](art-060.md) | 60-nji madda. Türkmenistanyň raýatlaryna we edara görnüşindäki taraplaryna oba hojalyk maksatly ýerleri bermek |
-| [art-061](art-061.md) | 61-nji madda. Türkmenistanyň raýatlaryna oba hojalyk |
+| [art-061](art-061.md) | 61-nji madda. Türkmenistanyň raýatlaryna oba hojalyk maksatly ýerleri bermek |
 | [art-062](art-062.md) | 62-nji madda. Daýhan birleşiklerine, oba hojalyk paýdarlar jemgyýetlerine we Türkmenistanyň beýleki oba hojalyk edara gö |
 | [art-063](art-063.md) | 63-nji madda. Türkmenistanyň edara görnüşindäki taraplaryna kömekçi oba hojalygy alyp barmak üçin oba hojalyk maksatly ý |
 | [art-064](art-064.md) | 64-nji madda. Daýhan hojalyklaryna oba hojalyk maksatly ýerleri bermek |
@@ -106,7 +106,7 @@ Gol çekilen (signed): 2004-10-25, № 243-II
 | [art-091](art-091.md) | 91-nji madda. Döwlet ýer gurluşygynyň mazmuny |
 | [art-092](art-092.md) | 92-nji madda. Döwlet ýer gurluşygyny ýöretmegiň tertibi |
 | [art-093](art-093.md) | 93-nji madda. Döwlet ýer gurluşygyny guramak |
-| [art-094](art-094.md) | 94-nji madda. Döwlet ýer kadastry düşünjesi we onuň |
+| [art-094](art-094.md) | 94-nji madda. Döwlet ýer kadastry düşünjesi we onuň niýetlenilişi |
 | [art-095](art-095.md) | 95-nji madda. Döwlet ýer kadastryny ýöretmek |
 | [art-100](art-100.md) | 100-nji madda. Ýerleri goramagyň maksatlary we wezipeleri |
 | [art-101](art-101.md) | 101-nji madda. Ýerleri goramagyň mazmuny we tertibi |
