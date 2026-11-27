@@ -1,0 +1,27 @@
+{
+  "corpus": "tm/national/acts",
+  "name": "Turkmenistan law: the Constitution, codes and laws of Turkmenistan as the Mejlis publishes them (mejlis.gov.tm), in Turkmen",
+  "label": "Turkmenistan",
+  "language": "tk",
+  "dates": {
+    "commit": "in-force",
+    "other_trailers": [
+      "Date-basis",
+      "Source",
+      "Kind",
+      "Amended-to"
+    ],
+    "time": "12:00 Asia/Ashgabat (UTC+5)"
+  },
+  "in_force_trailer": "In-force",
+  "has_future_branch": false,
+  "author": "the law itself when it is unamended and its own clause gives the day; else \"Türkmenistanyň Mejlisi (mejlis.gov.tm)\"",
+  "citation": {
+    "file": "((?:kodeksler/[^/]+)|(?:kanunlar/[0-9]{4}/[^/]+)|konstitusiya)/art-0*([0-9]+[0-9-]*)\\.md",
+    "cites": "(^|[^0-9]){n}\\s*-?\\s*n[jy][iy]\\s+madda"
+  },
+  "sources": [
+    "https://mejlis.gov.tm/codes?lang=tm",
+    "https://mejlis.gov.tm/laws?lang=tm"
+  ]
+}
