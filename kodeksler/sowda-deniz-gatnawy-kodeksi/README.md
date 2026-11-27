@@ -17,7 +17,7 @@ Gol çekilen (signed): 2008-10-23, № 222-III
 | [art-006](art-006.md) | 6-nji madda. Söwda deňiz gatnawy çygrynda döwlet dolandyryşyny amala aşyrýan edaralar |
 | [art-006-1](art-006-1.md) | 6¹-nji madda. Deňizde milli daşaýjy (gatnadyjy) |
 | [art-007](art-007.md) | 7-nji madda. Söwda deňiz gatnawyna döwlet gözegçiligi |
-| [art-007-1](art-007-1.md) | 7¹-nji madda. Söwda deňiz gatnawyna döwlet gözegçiliginiň |
+| [art-007-1](art-007-1.md) | 7¹-nji madda. Söwda deňiz gatnawyna döwlet gözegçiliginiň amala aşyrylmagy |
 | [art-008](art-008.md) | 8-nji madda. Söwda deňiz gatnawy çygrynda ygtyýarnama berlişi |
 | [art-009](art-009.md) | 9-nji madda. Gämä eýeçilik hukugynyň subýektleri |
 | [art-010](art-010.md) | 10-nji madda. Gäminiň eýesiniň hukuklary |
