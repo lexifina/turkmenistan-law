@@ -79,7 +79,7 @@ Texts with no commencement clause and no amendment note (most treaty ratificatio
 
 See [`LICENSE`](LICENSE). Laws and other official documents are not objects of copyright in Turkmenistan (Law on Copyright and Related Rights, No. 257-IV of 10 January 2012, article 7); Lexifina's arrangement, commit messages, tables and tools are dedicated to the public domain under CC0 1.0.
 
-No AI model wrote, translated or corrected legal text, and none runs when the history is built; the scripts were written by Claude Code running Claude Opus 5.5, and GPT-6 wrote extraction and verification code (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or corrected legal text, and none runs when the history is built; the scripts were written by an AI model, and GPT-6 wrote extraction and verification code (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 

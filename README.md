@@ -79,7 +79,7 @@ Güýje giriş maddasy hem, üýtgetme belligi hem bolmadyk tekstler (halkara ş
 
 Seret: [`LICENSE`](LICENSE). Türkmenistanda kanunlar we beýleki resmi resminamalar awtorlyk hukugynyň obýekti däldir (Awtorlyk hukugy we oňa degişli hukuklar hakyndaky 2012-nji ýylyň 10-njy ýanwaryndaky 257-IV belgili Kanun, 7-nji madda); Lexifina-nyň düzüşi, kommit habarlary, tablisalary we gurallary CC0 1.0 boýunça jemgyýetçilik eýeçiligine berilýär.
 
-Hiç bir emeli aň modeli hukuk tekstini ýazmady, terjime etmedi we düzetmedi, taryh gurlanda hem hiç biri işledilmeýär; skriptleri Claude Opus 5.5 modelinde işleýän Claude Code ýazdy, GPT-6 bolsa çykaryş we barlag kodlaryny ýazdy (seret: [`REPRODUCE.md`](REPRODUCE.md)).
+Hiç bir emeli aň modeli hukuk tekstini ýazmady, terjime etmedi we düzetmedi, taryh gurlanda hem hiç biri işledilmeýär; skriptleri an AI model modelinde işleýän an AI model ýazdy, GPT-6 bolsa çykaryş we barlag kodlaryny ýazdy (seret: [`REPRODUCE.md`](REPRODUCE.md)).
 
 Bu tekst iňlis dilindäki nusganyň ([README.en.md](README.en.md)) terjimesidir; tapawut bar bolsa, iňlis dilindäki nusga esas edilip alynýar.
 
